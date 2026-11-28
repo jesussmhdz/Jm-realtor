@@ -369,6 +369,23 @@
     return "https://wa.me/971526259218?text=" + encodeURIComponent(lines.join("\n"));
   }
 
+  document.querySelectorAll(".currency-toggle").forEach(function (toggle) {
+    var form = toggle.closest("form") || toggle.parentElement;
+    var hidden = (form && form.querySelector("input[name=currency]")) || toggle.querySelector("input[name=currency]");
+    toggle.addEventListener("click", function (event) {
+      var btn = event.target.closest("[data-currency]");
+      if (!btn) return;
+      event.preventDefault();
+      var cur = btn.getAttribute("data-currency");
+      if (hidden) hidden.value = cur;
+      toggle.querySelectorAll("[data-currency]").forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    });
+  });
+
   document.querySelectorAll("form.lead-form").forEach(function (form) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();
@@ -388,16 +405,22 @@
         return;
       }
       var isCommunity = form.classList.contains("community-form");
+      var currency = (data.get("currency") || "AED").toUpperCase();
+      if (currency !== "USD") currency = "AED";
       var budget = data.get("budget") || "";
       if (isCommunity && budget === "Otro") {
         var extra = (data.get("budget_other") || "").trim();
         budget = extra ? ("Otro: " + extra) : "Otro";
+      }
+      if (budget && budget !== "Not sure yet") {
+        budget = budget + " (currency chosen: " + currency + ")";
       }
       var payload = {
         from_name: (data.get("name") || "").trim(),
         phone: isCommunity ? "Not provided (community request)" : (data.get("phone") || "").trim(),
         from_email: (data.get("email") || "").trim(),
         budget: budget,
+        currency: currency,
         area: isCommunity ? (data.get("timeline") || "") : (data.get("area") || ""),
         project: isCommunity ? "Comunidad inversores hispanos" : ((data.get("project") || "").trim() || "Not specified"),
         consent: isCommunity ? "Yes, contact me about this community request" : "Yes, contact me about this enquiry",
