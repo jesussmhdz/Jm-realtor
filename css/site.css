@@ -808,3 +808,103 @@ dialog p { color: var(--muted); }
 .dev-group-title:first-of-type { margin-top: 18px; }
 .dev-logo.on-dark { background: #0e1116; }
 .dev-logo.no-logo .dev-name { color: #1a1208; font-family: var(--sans); font-weight: 700; font-size: 0.82rem; line-height: 1.15; text-align: center; }
+
+/* Area guides and project image slider (.project-slider). Shared naming with the Dubai area work.
+   Layout idea: area cards -> area guide with intro, current projects, new launches. Original code. */
+#projects-grid { display: grid; gap: 40px; }
+.city-block { display: grid; gap: 24px; }
+.city-block > .city-title { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.city-lede { margin: -12px 0 0; max-width: 70ch; }
+.area-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.area-card { position: relative; display: block; border-radius: 14px; overflow: hidden; min-height: 230px; color: #f4efe8; text-decoration: none; border: 1px solid var(--line); background: var(--bg-raise-2); }
+.area-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.area-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 17, 22, 0) 15%, rgba(14, 17, 22, 0.55) 45%, rgba(14, 17, 22, 0.94) 100%); }
+.area-card__body { position: absolute; inset: auto 0 0 0; z-index: 1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); display: grid; gap: 4px; padding: 14px 16px 16px; }
+.area-card__body strong { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; }
+.area-card__body span { font-size: 0.9rem; color: rgba(244, 239, 232, 0.86); }
+.area-card__body em { font-style: normal; font-size: 0.85rem; font-weight: 700; color: var(--gold-2); }
+.area-card:hover, .area-card:focus-visible { color: #f4efe8; border-color: var(--gold); }
+.area-card:hover img { transform: scale(1.04); }
+.area-section { display: grid; gap: 20px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
+.area-intro { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px 28px; align-items: start; }
+.area-intro__text h2 { margin: 0 0 8px; }
+.area-intro__text p { max-width: 68ch; }
+.area-intro__text .eyebrow { margin: 0 0 4px; }
+.area-data { display: grid; gap: 0; margin: 0; background: var(--bg-raise); border: 1px solid var(--line); border-radius: 14px; padding: 6px 16px; }
+.area-data div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 0.93rem; }
+.area-data div:first-child { border-top: 0; }
+.area-data dt { color: var(--muted); }
+.area-data dd { margin: 0; font-weight: 700; text-align: right; }
+.area-sources { grid-column: 1 / -1; color: var(--muted); font-size: 0.88rem; }
+.area-sources summary { cursor: pointer; color: var(--gold-2); }
+.source-list { margin: 8px 0; padding-left: 18px; display: grid; gap: 4px; }
+.source-list a { color: var(--gold-2); }
+.area-sub { display: grid; gap: 12px; }
+.area-sub__title { margin: 0; font-size: 1.25rem; }
+.area-sub__note { margin: -8px 0 0; font-size: 0.88rem; }
+.card-link { color: inherit; text-decoration: none; display: flex; flex-direction: column; flex: 1; }
+.card-link:hover { color: inherit; }
+.card .card-title { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; letter-spacing: -0.02em; margin: 0 0 4px; }
+.card-more { display: inline-block; margin-top: 12px; color: var(--gold-2); font-size: 0.88rem; font-weight: 700; }
+.project-card:focus-within { border-color: var(--gold); }
+
+.project-slider { position: relative; }
+.card .project-slider div, .card .card-media > .project-slider { padding: 0; }
+.project-slider__viewport { overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: inherit; outline-offset: -3px; }
+.project-slider__viewport::-webkit-scrollbar { display: none; }
+.project-slider__track { display: flex; margin: 0; padding: 0; list-style: none; }
+.project-slider__slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.project-slider__slide img { display: block; width: 100%; height: 200px; object-fit: cover; background: var(--bg-raise-2); }
+.page-hero-media .project-slider__slide img { height: min(560px, 62vw); }
+.project-slider__btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(244, 239, 232, 0.35); background: rgba(14, 17, 22, 0.72); color: #f4efe8; font-size: 1.5rem; line-height: 1; display: grid; place-items: center; cursor: pointer; opacity: 0; transition: opacity 0.2s ease; }
+.page-hero-media .project-slider__btn { top: calc(min(560px, 62vw) / 2); }
+.project-slider__btn--prev { left: 10px; }
+.project-slider__btn--next { right: 10px; }
+.project-slider:hover .project-slider__btn, .project-slider:focus-within .project-slider__btn { opacity: 1; }
+.project-slider__btn:hover { background: var(--gold); color: var(--gold-ink); }
+.project-slider__btn:disabled { opacity: 0 !important; pointer-events: none; }
+.project-slider__count { position: absolute; top: 12px; right: 12px; z-index: 2; background: rgba(14, 17, 22, 0.78); color: #f4efe8; border-radius: 999px; padding: 3px 10px; font-size: 0.75rem; font-weight: 700; }
+.project-slider__count::before { content: attr(data-current) " / " attr(data-total); }
+.project-slider__dots { position: absolute; left: 0; right: 0; bottom: 10px; z-index: 2; display: flex; justify-content: center; gap: 6px; pointer-events: none; }
+.card .project-slider__dots { padding: 0; }
+.project-slider__dots span { width: 7px; height: 7px; border-radius: 50%; background: rgba(244, 239, 232, 0.5); }
+.project-slider__dots span.is-on { background: #f4efe8; }
+.project-slider__thumbs { display: flex; gap: 8px; padding: 10px; overflow-x: auto; background: var(--bg-raise); }
+.project-slider__thumbs button { flex: 0 0 auto; padding: 0; border: 2px solid transparent; border-radius: 8px; overflow: hidden; background: none; cursor: pointer; opacity: 0.65; }
+.project-slider__thumbs button[aria-current="true"] { border-color: var(--gold); opacity: 1; }
+.project-slider__thumbs img { display: block; width: 96px; height: 64px; object-fit: cover; }
+.project-slider__credit { margin: 0; padding: 8px 12px; color: var(--muted); font-size: 0.8rem; background: var(--bg-raise); }
+.table-scroll { overflow-x: auto; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-top: 1px solid var(--line); }
+.facts-table thead th { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; border-top: 0; }
+.facts-table td strong { display: block; }
+.facts-table td .muted { display: block; font-size: 0.88rem; margin-top: 2px; }
+.facts-table .src-cell a { display: inline-block; margin-right: 8px; color: var(--gold-2); white-space: nowrap; }
+@media (hover: none) { .project-slider__btn { opacity: 1; } .card .project-slider__btn { display: none; } }
+@media (max-width: 900px) {
+  .area-intro { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .facts-table thead { display: none; }
+  .facts-table tr { display: grid; grid-template-columns: 1fr; padding: 8px 0; border-top: 1px solid var(--line); }
+  .facts-table th, .facts-table td { border-top: 0; padding: 3px 0; }
+  .area-card { min-height: 190px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-slider__viewport { scroll-behavior: auto; }
+  .area-card img { transition: none; }
+}
+.area-data__src { grid-column: 2; margin: -6px 0 0; color: var(--muted); font-size: 0.8rem; }
+@media (max-width: 900px) { .area-data__src { grid-column: 1; } }
+.area-sub .project-card .card-media { padding: 0; }
+.area-sub .project-card .fact-list div { padding: 6px 0 0; }
+.city-stat { margin: -14px 0 0; }
+.area-data dd { white-space: nowrap; }
+@media (max-width: 600px) {
+  .area-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .area-card { min-height: 170px; }
+  .area-card__body { padding: 10px 12px 12px; }
+  .area-card__body strong { font-size: 1.05rem; }
+  .area-card__body span { font-size: 0.8rem; }
+}
