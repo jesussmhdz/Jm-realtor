@@ -955,7 +955,7 @@ dialog p { color: var(--muted); }
 .city-stat { margin: -14px 0 0; }
 .area-data dd { white-space: nowrap; }
 @media (max-width: 600px) {
-  .area-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .area-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .area-card { min-height: 170px; }
   .area-card__body { padding: 10px 12px 12px; }
   .area-card__body strong { font-size: 1.05rem; }
@@ -1194,3 +1194,8 @@ dialog p { color: var(--muted); }
   .tour3d__btn { width: 100%; }
   .tour3d__frame iframe { height: 72vh; }
 }
+
+/* Keep city blocks inside the viewport on narrow screens (grid items default to min-width:auto). */
+.city-block { min-width: 0; max-width: 100%; }
+.city-block > * { min-width: 0; }
+@media (max-width: 900px) { .area-intro { grid-template-columns: minmax(0, 1fr); } .area-data dd { white-space: normal; } }
