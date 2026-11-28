@@ -305,12 +305,12 @@ Project: Yas Living (Aldar)
 Project: STELLAR by ELIE SAAB (Emirates Developments)
 
 - `card.webp` (800x500) — crop of `01.webp`
-- `01.webp` (1600x896) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-29.jpeg
-- `02.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-23.jpeg
-- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-26.jpeg
-- `04.webp` (1600x898) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-25.jpeg
-- `05.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-28.jpg
-- `06.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Property-Types-Gallery-Common-Areas-Lounge-Living.jpg
+- `01.webp` (1600x1357) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-stellar-tower-front-day-full.c79c0397.jpg
+- `02.webp` (1600x726) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-stellar-facade-waterfront-view-full6000.25c09796.jpg
+- `03.webp` (1600x1040) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-stellar-aerial-yas-island-full6000.00ef518e.jpg
+- `04.webp` (1600x898) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-stellar-penthouse-terrace-aerial-full.759c0e91.jpg
+- `05.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-stellar-common-lobby-full.ca43b84b.jpg
+- `06.webp` (1600x941) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-stellar-ph-living-room-full.a130ae36.jpg
 
 ## sama-yas
 
@@ -421,36 +421,48 @@ Project: Fay Alreeman II (Aldar)
 Project: Waterfront by Missoni (Emirates Developments)
 
 - `card.webp` (800x500) — crop of `01.webp`
-- `01.webp` (1600x1131) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Amenity-Deck.jpg
-- `02.webp` (1600x1132) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Padel-Court.jpg
-- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Living-Room.jpg
-- `04.webp` (1600x941) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Kitchen.jpg
-- `05.webp` (1600x1231) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Master-Bedroom.jpg
-- `06.webp` (1600x903) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Entrance.jpg
+- `01.webp` (1600x1131) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-01-beach-and-tower-from-the-sea-full6000.542bd80e.jpg
+- `02.webp` (1600x1132) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-02-aerial-view-tower-canal-and-community-full6000.4493386c.jpg
+- `03.webp` (1600x899) — Emirates Developments official marketing materials hub (renders, Nov 2026): amenities-02-pool-deck-at-golden-hour-full6000.1768a78e.jpg
+- `04.webp` (1600x1131) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-05-terrace-over-the-canal-and-mangroves-full6000.6af119ae.jpg
+- `05.webp` (1600x903) — Emirates Developments official marketing materials hub (renders, Nov 2026): lobby-01-lobby-reception-full6000.fe78d42f.jpg
+- `06.webp` (1600x941) — Emirates Developments official marketing materials hub (renders, Nov 2026): residences-01-living-room-full6000.d4ba9d9c.jpg
 
 ## jumeirah-residences-al-maryah
 
 Project: Jumeirah Residences Al Maryah Island (Emirates Developments)
 
 - `card.webp` (800x500) — crop of `01.webp`
-- `01.webp` (1600x1046) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-7.jpg
-- `02.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-5.jpg
-- `03.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-2.jpg
-- `04.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-3.jpg
-- `05.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-4.jpg
-- `06.webp` (1600x964) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Interiors-FINAL-Living-Room-1.jpg
+- `01.webp` (1600x965) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-jr-ext-tower-waterfront-full.bfe42f3a.jpg
+- `02.webp` (1600x965) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-jr-ext-aerial-marina-full.c2e0b971.jpg
+- `03.webp` (1600x965) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-jr-ext-infinity-pool-sunset-full.9ef91e18.jpg
+- `04.webp` (1600x965) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-jr-ext-podium-pool-deck-full.a97f95dd.jpg
+- `05.webp` (1600x650) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-jr-int-grand-lobby-full.09a6ca36.jpg
+- `06.webp` (1600x964) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-jr-int-living-room-full.6541b0ae.jpg
 
 ## hilton-residences-al-raha
 
 Project: Hilton Residences Al Raha (Emirates Developments)
 
 - `card.webp` (800x500) — crop of `01.webp`
-- `01.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-1.jpeg
-- `02.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-2.jpeg
-- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-8.jpeg
-- `04.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-9.jpeg
-- `05.webp` (1600x960) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Interior-Bedroom.jpg
-- `06.webp` (1600x960) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Interior-Living-1.jpg
+- `01.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-ext-waterfront-full-day-full.02f21c6d.jpg
+- `02.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-ext-aerial-island-day-full.fbac6b30.jpg
+- `03.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-ext-pool-deck-sunset-full6000.b118906f.jpg
+- `04.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): exterior-ext-main-facade-dusk-full6000.c227f7b6.jpg
+- `05.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-int-hotel-lobby-full6000.b5f31901.jpg
+- `06.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-int-living-dining-sea-view-full6000.58f10cfc.jpg
+
+## al-deem-townhomes
+
+Project: Al Deem Townhomes (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI01_StreetView 3BR-TH_02.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI02_StreetView 4BR-TH_02.jpg
+- `03.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI07_BackYard 3BR_02.jpg
+- `04.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI34_GreenArea_02.jpg
+- `05.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI12_Living&Dining 3BR-TH_02.jpg
+- `06.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI15_Kitchen 3BR-TH_02.jpg
 
 ## gardenia
 
@@ -507,6 +519,7 @@ Project: Gardenia Bay (Aldar)
 - Aldar — Yas Riva Residences (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-riva-residences
 - Aldar — Yas Living factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-living
 - Aldar — Yas Living (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-living
+- Emirates Developments — STELLAR by ELIE SAAB factsheet and payment plan (official sales materials hub, Nov 2026; not linked) — https://materials.emiratesdevelopments.tech/
 - Emirates Developments — STELLAR by ELIE SAAB (official project page) — https://emiratesdevelopments.com/community/stellar-by-elie-saab/
 - Aldar — Sama Yas factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/sama-yas
 - Aldar — Sama Yas (official project page) — https://www.aldar.com/properties/en/uae/yas-island/sama-yas
@@ -524,10 +537,15 @@ Project: Gardenia Bay (Aldar)
 - Aldar — Al Ghadeer Gardens, Phase 1 (official project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/alghadeer-gardens
 - Aldar — Fay Alreeman II factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/al-shamkha/fay-al-reeman-2
 - Aldar — Fay Alreeman II (official project page) — https://www.aldar.com/properties/en/uae/al-shamkha/fay-al-reeman-2
+- Emirates Developments — Waterfront by Missoni factsheet and payment plan (official sales materials hub, Nov 2026; not linked) — https://materials.emiratesdevelopments.tech/
 - Emirates Developments — Waterfront by Missoni (official project page) — https://emiratesdevelopments.com/community/waterfront-by-missoni/
+- Emirates Developments — Jumeirah Residences factsheet and payment plan (official sales materials hub, Nov 2026; not linked) — https://materials.emiratesdevelopments.tech/
 - Emirates Developments — Jumeirah Residences Al Maryah Island (official project page) — https://emiratesdevelopments.com/community/jumeirah-residence/
 - Emirates Developments — Jumeirah Residences launch event, 28 Jan 2026 — https://emiratesdevelopments.com/event/jumeirah-residences-al-maryah-island-official-launch-event/
 - Emirates Developments — Hilton Residences Al Raha (official project page) — https://emiratesdevelopments.com/community/hilton-residences-al-raha/
+- Aldar — Al Deem Townhomes factsheet (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Al Deem Townhomes sell-out news, 15 Sep 2025 (official) — https://www.aldar.com/en/news-and-media/aldar-sells-out-al-deem-townhomes-to-uae-nationals
+- Aldar — Al Deem Townhomes launch press release, 2 Sep 2025 (official) — https://www.aldar.com/en/news-and-media/aldar-launches-al-deem-townhomes
 - Aldar — Gardenia Bay (official project page) — https://www.aldar.com/properties/en/gardeniabay
 - ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF) — https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf
 - Forbes — Yas Island and the planned Disney park, 13 Aug 2026 — https://www.forbes.com/sites/carolinereid/2026/08/13/revealed-the-worlds-closest-residential-complex-to-a-disney-theme-park/
@@ -703,3 +721,132 @@ Official stills from explore.alainam.ae (no videos). Converted to WebP.
 - `04.webp` (1600x956) — https://explore.alainam.ae/images/gallery/almaryah/Full/04%20Swimming%20Pool%201.jpg
 - `05.webp` (1600x900) — https://explore.alainam.ae/images/gallery/almaryah/Full/12%20Building%20Entrance.jpg
 - `06.webp` (1600x1067) — https://explore.alainam.ae/images/gallery/almaryah/Full/27%202BR%20Living%20Room.jpg
+
+# Dubai projects: Aldar, Emirates Developments and BEYOND (added 29 Nov 2026)
+
+Images: official developer renders from the developers’ own sales materials (Aldar sales kit, Emirates Developments project page, BEYOND sales kit), converted to WebP (max 1600 px). Same rights caveat as above. No agency photos.
+
+## the-wilds-residences
+
+Project: The Wilds Residences (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x993) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-009.jpg
+- `02.webp` (1600x996) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-056.jpg
+- `03.webp` (1600x971) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-060.jpg
+- `04.webp` (1600x996) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-029.jpg
+- `05.webp` (1600x1041) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-036.jpg
+- `06.webp` (1600x996) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds Residences brochure: i-079.jpg
+
+## rise-by-athlon
+
+Project: Rise by Athlon (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x994) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-020.jpg
+- `02.webp` (1600x992) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-018.jpg
+- `03.webp` (1600x992) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-019.jpg
+- `04.webp` (1600x990) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-016.jpg
+- `05.webp` (1600x992) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-023.jpg
+- `06.webp` (1600x992) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Rise by Athlon brochure: i-038.jpg
+
+## athlon-premium-villas
+
+Project: Athlon Premium Villas (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x903) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-126.ppm
+- `02.webp` (1600x903) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-121.ppm
+- `03.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-131.ppm
+- `04.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-133.ppm
+- `05.webp` (1600x909) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-147.ppm
+- `06.webp` (1600x909) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-149.ppm
+
+## the-wilds
+
+Project: The Wilds (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x802) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-040.jpg
+- `02.webp` (1600x801) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-052.jpg
+- `03.webp` (1600x801) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-031.jpg
+- `04.webp` (1600x801) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-019.jpg
+- `05.webp` (1600x801) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-035.jpg
+- `06.webp` (1600x802) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): The Wilds, Moringa Mansions brochure: i-057.jpg
+
+## verdes-by-haven
+
+Project: Verdes by Haven (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-040.ppm
+- `02.webp` (1600x902) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-013.ppm
+- `03.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-037.ppm
+- `04.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-028.ppm
+- `05.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-002.ppm
+- `06.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-043.ppm
+
+## athlon
+
+Project: Athlon (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AthlonResidential02_CGI24_03_NoPPL.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AthlonResidential02_CGI26_05_NoPPL.jpg
+- `03.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-000.ppm
+- `04.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-007.ppm
+- `05.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-044.ppm
+- `06.webp` (1600x899) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Athlon brochure: i-146.ppm
+
+## haven
+
+Project: Haven by Aldar (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): DEWAN_HavenResidential01_CGI01_03.jpg
+- `02.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): DEWAN_HavenResidential01_CGI02_03.jpg
+- `03.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): DEWAN_HavenResidential01_CGI03_03.jpg
+- `04.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-041.ppm
+- `05.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): Verdes by Haven brochure: i-030.ppm
+
+## hilton-residences-jlt
+
+Project: Hilton Residences Dubai JLT (Emirates Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1133) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-14.jpg
+- `02.webp` (1600x978) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-22.jpeg
+- `03.webp` (1600x1133) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-21.jpg
+- `04.webp` (1600x1128) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-16.jpg
+- `05.webp` (1600x1133) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-19.jpg
+- `06.webp` (1600x973) — Emirates Developments official project page image: Emirates-Developments-Projects-Hilton-Residence-JLT-4.jpg
+
+## shione-by-beyond
+
+Project: SHIONE by BEYOND (BEYOND Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x901) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-014.jpg
+- `02.webp` (1600x901) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-054.jpg
+- `03.webp` (1600x1077) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-009.jpg
+- `04.webp` (1600x724) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-017.jpg
+- `05.webp` (1600x901) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-036.jpg
+- `06.webp` (1600x1033) — BEYOND Developments official sales kit (via the developer QR link page, Nov 2026): brochure: b-046.jpg
+
+## Data sources for these Dubai projects (not linked on the site)
+
+- Aldar — The Wilds Residences factsheet (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Rise by Athlon factsheets for Azul, Teal, Cyan and Magenta (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Athlon Premium Villas factsheet (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — The Wilds factsheets: Cassia Villas, Ravenna Residences and Moringa Mansions (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Verdes by Haven factsheet (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Athlon factsheet and payment plan (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
+- Aldar — Haven sell-out press release, 1 Nov 2023 (official) — https://vazeno.files.cmp.optimizely.com/download/assets/Aldar+-+Haven+Sell-Out+Press+Release+-+EN+-+FINAL+FINAL/9a88c0fe5d6411f0b10f3e6907f554f2
+- Emirates Developments — Hilton Residences Dubai JLT brochure (official, from the project page) — https://emiratesdevelopments.com/community/hilton-residences-jlt/
+- Emirates Developments — Hilton Residences JLT (official project page) — https://emiratesdevelopments.com/community/hilton-residences-jlt/
+- BEYOND Developments — SHIONE fact sheet and payment plan (official sales kit, via the developer’s QR link page, Nov 2026) — https://lp.uniqo.de/ShionebyBeyond
+- BEYOND Developments — SHIONE (official project page) — https://beyonddevelopments.ae/Projects/shione/
+- BEYOND Developments — SHIONE launch press release, 10 Nov 2026 (official, via Zawya) — https://www.zawya.com/en/press-release/companies-news/beyond-developments-launches-shione-an-aed-3-billion-twin-building-residential-community-at-siora-on-dubai-islands-2144682
+- SHIONE launch prices (1-bed from AED 2.75M, 2-bed AED 4.7M, 3-bed AED 7.1M): reported from BEYOND’s sales team at launch, 10 Nov 2026; BEYOND has not published an official price list. Shown with “confirm with Jesús”.
+- Hilton Residences JLT price (from AED 2.8M): indicative market figure, not published by Emirates Developments. Shown with “confirm with Jesús”.
+
