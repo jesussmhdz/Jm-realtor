@@ -1289,7 +1289,8 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
 
 @media (max-width: 900px) {
   .currency-switch { padding: 0; }
-  .currency-switch__now { min-height: 32px; font-size: 0.7rem; }
+  .currency-switch__now { display: inline-grid; min-height: 32px; font-size: 0.7rem; }
+  .currency-switch:not(.is-open) .currency-switch__opts { display: none; }
   .currency-switch.is-open .currency-switch__opts {
     display: flex;
     position: absolute;
