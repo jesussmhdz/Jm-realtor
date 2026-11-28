@@ -145,6 +145,8 @@
       [/^Show photo (\d+)$/, "Mostrar foto $1"],
       [/^See all (\d+) projects →$/, "Ver los $1 proyectos →"],
       [/^See the project →$/, "Ver el proyecto →"],
+      [/^AED ([\d,]+)\/sq ft · (\d+) units recorded$/, "AED $1/pie² · $2 unidades registradas"],
+      [/^Best for: (.+)$/, "Ideal para: $1"],
       [/^AED (\d+)\.(\d+) million$/, "AED $1,$2 millones"],
       [/^AED (\d+) million$/, "AED $1 millones"]
     ];
