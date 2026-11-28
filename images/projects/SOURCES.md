@@ -242,3 +242,17 @@ Area sale prices: DXB Interact bed-type pages, which publish median prices from 
 - DXB Interact — 2-bed apartment prices in Palm Jumeirah (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-palm-jumeirah
 - DXB Interact — 1-bed apartment prices in Expo City (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-expo-city
 - DXB Interact — 2-bed apartment prices in Expo City (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-expo-city
+
+## address-residences-al-maryah
+
+Page: ALAIN — https://www.alainam.ae/address-residences-al-maryah-island/
+Gallery: ALAIN Interactive explorer — https://explore.alainam.ae/?state=abu_dhabi&vr=VR01&color=light
+
+Official stills from explore.alainam.ae (no videos). Converted to WebP.
+
+- `card.webp` (800x500) and `01.webp` (1600x957) — https://explore.alainam.ae/images/gallery/almaryah/Full/11%20Building%20Exterior%201.jpg
+- `02.webp` (1600x956) — https://explore.alainam.ae/images/gallery/almaryah/Full/02%20Masterplan%20Bird%20View.jpg
+- `03.webp` (1600x957) — https://explore.alainam.ae/images/gallery/almaryah/Full/11%20Building%20Exterior%205.jpg
+- `04.webp` (1600x956) — https://explore.alainam.ae/images/gallery/almaryah/Full/04%20Swimming%20Pool%201.jpg
+- `05.webp` (1600x900) — https://explore.alainam.ae/images/gallery/almaryah/Full/12%20Building%20Entrance.jpg
+- `06.webp` (1600x1067) — https://explore.alainam.ae/images/gallery/almaryah/Full/27%202BR%20Living%20Room.jpg
