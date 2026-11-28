@@ -139,7 +139,15 @@
       [/^(.+) · off plan · Launch (.+)$/, "$1 · sobre plano · Lanzamiento en $2"],
       [/^(.+) · off plan$/, "$1 · sobre plano"],
       [/^(.+) · ready$/, "$1 · lista"],
-      [/^(.+) · resale$/, "$1 · reventa"]
+      [/^(.+) · resale$/, "$1 · reventa"],
+      [/^(.+) — photo (\d+) of (\d+)$/, "$1 — foto $2 de $3"],
+      [/^(.+) photos$/, "Fotos de $1"],
+      [/^(\d+) of (\d+)$/, "$1 de $2"],
+      [/^Show photo (\d+)$/, "Mostrar foto $1"],
+      [/^See all (\d+) projects →$/, "Ver los $1 proyectos →"],
+      [/^See the project →$/, "Ver el proyecto →"],
+      [/^AED (\d+)\.(\d+) million$/, "AED $1,$2 millones"],
+      [/^AED (\d+) million$/, "AED $1 millones"]
     ];
     var months = { January: "enero", February: "febrero", March: "marzo", April: "abril", May: "mayo", June: "junio", July: "julio", August: "agosto", September: "septiembre", October: "octubre", November: "noviembre", December: "diciembre" };
     for (var i = 0; i < rules.length; i++) {
@@ -546,6 +554,15 @@
         if (visible) shown += 1;
       });
       if (empty) empty.hidden = shown !== 0;
+      // Hide area sub-groups, area guides, area cards and city blocks left with no visible project.
+      grid.querySelectorAll(".area-sub, .area-section, .city-block").forEach(function (group) {
+        var any = Array.prototype.some.call(group.querySelectorAll("[data-status]"), function (card) { return !card.hidden; });
+        group.hidden = !any;
+      });
+      grid.querySelectorAll("[data-area-card]").forEach(function (link) {
+        var section = grid.querySelector('[data-area-section="' + link.getAttribute("data-area-card") + '"]');
+        link.hidden = !section || section.hidden;
+      });
     }
     buttons.forEach(function (button) {
       button.addEventListener("click", function () {
@@ -562,6 +579,56 @@
     if (areaSelect) areaSelect.addEventListener("change", applyFilters);
     applyFilters();
   }
+
+  // Image slider: native horizontal scroll with snap (swipe on touch), buttons, thumbs and arrow keys.
+  document.querySelectorAll("[data-slider]").forEach(function (slider) {
+    var viewport = slider.querySelector(".project-slider__viewport");
+    var slides = slider.querySelectorAll(".project-slider__slide");
+    var prev = slider.querySelector("[data-slider-prev]");
+    var next = slider.querySelector("[data-slider-next]");
+    var count = slider.querySelector("[data-slider-count]");
+    var dots = slider.querySelectorAll(".project-slider__dots span");
+    var thumbs = slider.querySelectorAll("[data-slider-go]");
+    if (!viewport || slides.length < 2) return;
+    var index = 0;
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      viewport.scrollTo({ left: i * viewport.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+    function paint() {
+      if (count) count.setAttribute("data-current", String(index + 1));
+      if (prev) prev.disabled = index === 0;
+      if (next) next.disabled = index === slides.length - 1;
+      dots.forEach(function (dot, i) { dot.classList.toggle("is-on", i === index); });
+      thumbs.forEach(function (thumb, i) {
+        if (i === index) thumb.setAttribute("aria-current", "true");
+        else thumb.removeAttribute("aria-current");
+      });
+    }
+    var ticking = false;
+    viewport.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        ticking = false;
+        var i = Math.round(viewport.scrollLeft / Math.max(1, viewport.clientWidth));
+        if (i !== index) { index = i; paint(); }
+      });
+    }, { passive: true });
+    if (prev) prev.addEventListener("click", function (event) { event.preventDefault(); go(index - 1); });
+    if (next) next.addEventListener("click", function (event) { event.preventDefault(); go(index + 1); });
+    thumbs.forEach(function (thumb) {
+      thumb.addEventListener("click", function () { go(Number(thumb.getAttribute("data-slider-go"))); });
+    });
+    viewport.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowRight") { event.preventDefault(); go(index + 1); }
+      else if (event.key === "ArrowLeft") { event.preventDefault(); go(index - 1); }
+      else if (event.key === "Home") { event.preventDefault(); go(0); }
+      else if (event.key === "End") { event.preventDefault(); go(slides.length - 1); }
+    });
+    window.addEventListener("resize", function () { viewport.scrollLeft = index * viewport.clientWidth; });
+    paint();
+  });
 
   var floatBtn = document.getElementById("wa-float");
   function placeFloat() {

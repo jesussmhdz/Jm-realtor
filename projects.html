@@ -71,138 +71,451 @@
       <button type="button" class="filter-btn" data-filter="launches" aria-pressed="false">New launches</button>
       <button type="button" class="filter-btn" data-filter="off-plan" aria-pressed="false">Off-plan</button>
       <button type="button" class="filter-btn" data-filter="ready" aria-pressed="false">Ready</button>
-      <button type="button" class="filter-btn" data-filter="resale" aria-pressed="false">Resale</button>
       <div class="filter-field"><label for="location-select">Area</label><select id="location-select"><option value="all">All areas</option><option value="Dubai">Dubai</option><option value="Abu Dhabi">Abu Dhabi</option><option value="Saadiyat Island">Saadiyat Island</option><option value="Yas Island">Yas Island</option><option value="Al Reem Island">Al Reem Island</option><option value="Hudayriyat Island">Hudayriyat Island</option><option value="Zayed City">Zayed City</option></select></div>
     </div>
     <div class="area-row" style="margin-bottom:22px">
       <a class="area-chip" href="/projects.html?city=Dubai"><strong>Dubai</strong><span>Marina, Downtown, Expo City and more</span></a>
-      <a class="area-chip" href="/projects.html?area=Saadiyat%20Island"><strong>Saadiyat</strong><span>Cultural District and Marsa</span></a>
-      <a class="area-chip" href="/projects.html?area=Yas%20Island"><strong>Yas</strong><span>Yas Point, ICON and Gardenia Bay</span></a>
-      <a class="area-chip" href="/projects.html?area=Al%20Reem%20Island"><strong>Al Reem</strong><span>Makers District</span></a>
-      <a class="area-chip" href="/projects.html?area=Hudayriyat%20Island"><strong>Hudayriyat</strong><span>Golf and island living</span></a>
+      <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-saadiyat-island"><strong>Saadiyat</strong><span>Cultural District and Marsa</span></a>
+      <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-yas-island"><strong>Yas</strong><span>Yas Point, ICON and Gardenia Bay</span></a>
+      <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-al-reem-island"><strong>Al Reem</strong><span>Makers District</span></a>
+      <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-hudayriyat-island"><strong>Hudayriyat</strong><span>Golf and island living</span></a>
+      <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-zayed-city"><strong>Zayed City</strong><span>Bloom Living, Alhambra</span></a>
     </div>
     <p id="projects-empty" class="empty" hidden>No projects match these filters.</p>
-    <div id="projects-grid" class="cards"><article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Saadiyat Island" data-launch="yes">
-      <a href="/projects/sei-saadiyat.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Sei Saadiyat — Photo to be supplied"><div><strong>Sei Saadiyat</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Saadiyat Island</p>
-          <h2 style="font-size:1.35rem">Sei Saadiyat</h2>
-          <p>Aldar · Saadiyat Cultural District</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 2.95 million</dd></div>
-      <div><dt>Handover</dt><dd>Q4 2030</dd></div>
-      <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
+    <div id="projects-grid">
+<section class="city-block" id="abu-dhabi" data-city-block="Abu Dhabi" aria-labelledby="abu-dhabi-title">
+  <h2 id="abu-dhabi-title" class="city-title">Abu Dhabi by area</h2>
+  <p class="muted city-lede">Pick an area to read what it is like to live there, then compare its current projects and new launches. Figures come from developer pages first, then from the top Abu Dhabi agencies; each one links to its source.</p>
+  <p class="source-note city-stat">Market context: ADREC recorded AED 117 billion of real estate transactions in Abu Dhabi in H1 2026. <a href="https://adrec.gov.ae/en/Market_Reports" rel="noopener">ADREC market reports</a></p>
+  <div class="area-cards">
+    <a class="area-card" href="#area-saadiyat-island" data-area-card="Saadiyat Island">
+      <img src="/images/projects/sei-saadiyat/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Saadiyat Island</strong><span>Museums, beaches and the city’s newest waterfront</span><em>See all 3 projects →</em></span>
+    </a>
+    <a class="area-card" href="#area-yas-island" data-area-card="Yas Island">
+      <img src="/images/projects/yas-riva-reserve/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Yas Island</strong><span>The capital’s leisure island, now with canal-side homes</span><em>See all 4 projects →</em></span>
+    </a>
+    <a class="area-card" href="#area-al-reem-island" data-area-card="Al Reem Island">
+      <img src="/images/projects/the-artery/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Al Reem Island</strong><span>Waterfront towers next to the business district</span><em>See the project →</em></span>
+    </a>
+    <a class="area-card" href="#area-hudayriyat-island" data-area-card="Hudayriyat Island">
+      <img src="/images/projects/hudayriyat-golf-estates/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Hudayriyat Island</strong><span>Golf, sport and nature, close to the city</span><em>See the project →</em></span>
+    </a>
+    <a class="area-card" href="#area-zayed-city" data-area-card="Zayed City">
+      <img src="/images/projects/alhambra-bloom-living/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Zayed City</strong><span>Lake-side community homes near the airport</span><em>See the project →</em></span>
+    </a>
+  </div>
+  <section class="area-section" id="area-saadiyat-island" data-area-section="Saadiyat Island" aria-labelledby="area-saadiyat-island-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Culture and beach living</p>
+        <h2 id="area-saadiyat-island-title">Saadiyat Island</h2>
+        <p>Saadiyat is Abu Dhabi’s cultural island. Its Cultural District holds Louvre Abu Dhabi, Zayed National Museum and Berklee Abu Dhabi, with Guggenheim Abu Dhabi and the Natural History Museum on the way. Homes range from apartments near the museums to villas by the beach.</p><p>The last big piece is Marsa Al Saadiyat, which Aldar presents as an AED 100 billion waterfront destination with a 350-berth marina, 8 km of beach and a 1 km promenade. Talay is its first residential release.</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 42,000/m² (≈ 3,900/sq ft)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 23,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd>AED 13.3bn (+63%)</dd></div>
+        <div><dt>Average rent</dt><dd>TBC</dd></div>
+        <div><dt>City centre and Corniche</dt><dd>12 min</dd></div>
+        <div><dt>Zayed International Airport</dt><dd>25 min</dd></div>
+        <div><dt>Dubai International Airport</dt><dd>85 min</dd></div>
+        <div><dt>Marsa Al Saadiyat marina</dt><dd>350 berths</dd></div>
+      </dl>
+      <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
+      <details class="area-sources"><summary>Sources for this area</summary><ul class="source-list"><li><a href="https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf" rel="noopener">ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF)</a></li><li><a href="https://www.aldar.com/properties/en/seisaadiyat" rel="noopener">Aldar — Sei Saadiyat (official project page)</a></li><li><a href="https://www.khaleejtimes.com/business/property/abu-dhabi-new-baccarat-residences-saadiyat-announcement" rel="noopener">Khaleej Times — Baccarat Residences Saadiyat announcement</a></li><li><a href="https://www.aldar.com/properties/en/talay" rel="noopener">Aldar — Talay (official project page)</a></li><li><a href="https://vazeno.files.cmp.optimizely.com/download/assets/260917+Aldar+Talay+Press+Release+En.pdf/fb34d9d4b28f11f18e6f8e7f8cce680b" rel="noopener">Aldar — Talay launch press release, 17 Sep 2026 (PDF)</a></li><li><a href="https://abu-dhabi.realestate/saadiyat-island/" rel="noopener">Metropolitan Capital Real Estate — Saadiyat Island area guide</a></li></ul><p class="source-note">Checked 28 Nov 2026. Drive times are the developers’ published estimates. Average rent is TBC because ADREC publishes rents by project, not one area average.</p></details>
+    </div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><p class="area-sub__note muted">Newest first.</p><div class="cards">
 <article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Saadiyat Island" data-launch="yes">
-      <a href="/projects/talay-saadiyat.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Talay and Talay Beach — Photo to be supplied"><div><strong>Talay and Talay Beach</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Saadiyat Island</p>
-          <h2 style="font-size:1.35rem">Talay and Talay Beach</h2>
-          <p>Aldar · Marsa Al Saadiyat</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 13.5 million</dd></div>
-      <div><dt>Handover</dt><dd>Q4 2029 – Q4 2030</dd></div>
-      <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Talay and Talay Beach photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/talay-saadiyat/card.webp" alt="Talay and Talay Beach — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/talay-saadiyat/02.webp" alt="Talay and Talay Beach — photo 2 of 4" width="1600" height="703" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/talay-saadiyat/03.webp" alt="Talay and Talay Beach — photo 3 of 4" width="1600" height="845" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/talay-saadiyat/04.webp" alt="Talay and Talay Beach — photo 4 of 4" width="1600" height="845" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/talay-saadiyat.html">
+    <div class="card-body">
+      <p class="card-kicker">Saadiyat Island</p>
+      <h4 class="card-title">Talay and Talay Beach</h4>
+      <p>Aldar · Marsa Al Saadiyat</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 13.5 million</dd></div>
+        <div><dt>Handover</dt><dd>Q4 2029 – Q4 2030</dd></div>
+        <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Saadiyat Island" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Sei Saadiyat photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/sei-saadiyat/card.webp" alt="Sei Saadiyat — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/sei-saadiyat/02.webp" alt="Sei Saadiyat — photo 2 of 4" width="1396" height="1736" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/sei-saadiyat/03.webp" alt="Sei Saadiyat — photo 3 of 4" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/sei-saadiyat/04.webp" alt="Sei Saadiyat — photo 4 of 4" width="1600" height="900" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/sei-saadiyat.html">
+    <div class="card-body">
+      <p class="card-kicker">Saadiyat Island</p>
+      <h4 class="card-title">Sei Saadiyat</h4>
+      <p>Aldar · Saadiyat Cultural District</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 2.95 million</dd></div>
+        <div><dt>Handover</dt><dd>Q4 2030</dd></div>
+        <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Saadiyat Island" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Baccarat Residences Saadiyat photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/baccarat-saadiyat/card.webp" alt="Baccarat Residences Saadiyat — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/baccarat-saadiyat/02.webp" alt="Baccarat Residences Saadiyat — photo 2 of 4" width="1600" height="884" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/baccarat-saadiyat/03.webp" alt="Baccarat Residences Saadiyat — photo 3 of 4" width="1600" height="762" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/baccarat-saadiyat/04.webp" alt="Baccarat Residences Saadiyat — photo 4 of 4" width="1600" height="900" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/baccarat-saadiyat.html">
+    <div class="card-body">
+      <p class="card-kicker">Saadiyat Island</p>
+      <h4 class="card-title">Baccarat Residences Saadiyat</h4>
+      <p>Aldar · Saadiyat Cultural District</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>TBC</dd></div>
+        <div><dt>Handover</dt><dd>Q3 2029</dd></div>
+        <div><dt>Plan</dt><dd>TBC</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+  </section>
+  <section class="area-section" id="area-yas-island" data-area-section="Yas Island" aria-labelledby="area-yas-island-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Leisure and family living</p>
+        <h2 id="area-yas-island-title">Yas Island</h2>
+        <p>Yas is where Abu Dhabi goes out: Ferrari World, Yas Waterworld, SeaWorld, Warner Bros. World, Yas Mall, Etihad Arena, Yas Links and Yas Bay all sit on one island. A Disney theme park has also been announced for Yas.</p><p>Away from the attractions, the island has quiet residential pockets: canal-side villas at Yas Riva Reserve, apartments around the park at Yas Point and waterfront buildings at Gardenia Bay.</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 25,000/m² (≈ 2,320/sq ft)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 18,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd>AED 7.3bn (+91%)</dd></div>
+        <div><dt>Average rent</dt><dd>TBC</dd></div>
+        <div><dt>Island area</dt><dd>2,500 ha</dd></div>
+        <div><dt>Coastline</dt><dd>32 km</dd></div>
+        <div><dt>Abu Dhabi airport</dt><dd>about 10 min</dd></div>
+        <div><dt>Al Reem Island</dt><dd>20 min</dd></div>
+      </dl>
+      <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
+      <details class="area-sources"><summary>Sources for this area</summary><ul class="source-list"><li><a href="https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf" rel="noopener">ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF)</a></li><li><a href="https://www.aldar.com/properties/en/yasrivareserve" rel="noopener">Aldar — Yas Riva Reserve (official project page)</a></li><li><a href="https://www.forbes.com/sites/carolinereid/2026/08/13/revealed-the-worlds-closest-residential-complex-to-a-disney-theme-park/" rel="noopener">Forbes — Yas Island and the planned Disney park, 13 Aug 2026</a></li><li><a href="https://abu-dhabi.realestate/yas-island/" rel="noopener">Metropolitan Capital Real Estate — Yas Island area guide</a></li><li><a href="https://www.aldar.com/properties/en/seisaadiyat" rel="noopener">Aldar — Sei Saadiyat (official project page)</a></li></ul><p class="source-note">Checked 28 Nov 2026. Drive times are the developers’ published estimates. Average rent is TBC because ADREC publishes rents by project, not one area average.</p></details>
+    </div>
+    <div class="area-sub" data-sub="current"><h3 class="area-sub__title">Current projects</h3><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Gardenia Bay photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 3"><img src="/img/projects_html/gardenia/Gallery-images-1.jpg" alt="Gardenia Bay — photo 1 of 3" width="1290" height="800" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 3"><img src="/img/projects_html/gardenia/Gallery-images-2.jpg" alt="Gardenia Bay — photo 2 of 3" width="1290" height="800" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 3"><img src="/img/projects_html/gardenia/Gallery-images-3.jpg" alt="Gardenia Bay — photo 3 of 3" width="1290" height="800" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="3" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/gardenia.html">
+    <div class="card-body">
+      <p class="card-kicker">Yas Island</p>
+      <h4 class="card-title">Gardenia Bay</h4>
+      <p>Aldar · Yas Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 805,000</dd></div>
+        <div><dt>Handover</dt><dd>Q3 2027 – Oct 2028</dd></div>
+        <div><dt>Plan</dt><dd>30/70 (phase 1)</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><p class="area-sub__note muted">Newest first.</p><div class="cards">
 <article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="yes">
-      <a href="/projects/yas-riva-reserve.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Yas Riva Reserve — Photo to be supplied"><div><strong>Yas Riva Reserve</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Yas Island</p>
-          <h2 style="font-size:1.35rem">Yas Riva Reserve</h2>
-          <p>Aldar · Northeast Yas Island</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 7.9 million</dd></div>
-      <div><dt>Handover</dt><dd>Q3 2030</dd></div>
-      <div><dt>Plan</dt><dd>50/50</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Yas Riva Reserve photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/yas-riva-reserve/card.webp" alt="Yas Riva Reserve — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/yas-riva-reserve/02.webp" alt="Yas Riva Reserve — photo 2 of 4" width="1600" height="773" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/yas-riva-reserve/03.webp" alt="Yas Riva Reserve — photo 3 of 4" width="1600" height="773" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/yas-riva-reserve/04.webp" alt="Yas Riva Reserve — photo 4 of 4" width="1600" height="1545" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/yas-riva-reserve.html">
+    <div class="card-body">
+      <p class="card-kicker">Yas Island</p>
+      <h4 class="card-title">Yas Riva Reserve</h4>
+      <p>Aldar · Northeast Yas Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 7.9 million</dd></div>
+        <div><dt>Handover</dt><dd>Q3 2030</dd></div>
+        <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
 <article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="yes">
-      <a href="/projects/canopies-yas-point.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="The Canopies at Yas Point — Photo to be supplied"><div><strong>The Canopies at Yas Point</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Yas Island</p>
-          <h2 style="font-size:1.35rem">The Canopies at Yas Point</h2>
-          <p>Aldar · Yas Point</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 1.65 million</dd></div>
-      <div><dt>Handover</dt><dd>2030</dd></div>
-      <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Zayed City" data-launch="yes">
-      <a href="/projects/alhambra-bloom-living.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Alhambra at Bloom Living — Photo to be supplied"><div><strong>Alhambra at Bloom Living</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Zayed City</p>
-          <h2 style="font-size:1.35rem">Alhambra at Bloom Living</h2>
-          <p>Bloom Holding · Bloom Living</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 865,000</dd></div>
-      <div><dt>Handover</dt><dd>[TBC]</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="The Canopies at Yas Point photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/canopies-yas-point/card.webp" alt="The Canopies at Yas Point — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/canopies-yas-point/02.webp" alt="The Canopies at Yas Point — photo 2 of 4" width="1365" height="1700" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/canopies-yas-point/03.webp" alt="The Canopies at Yas Point — photo 3 of 4" width="1365" height="1700" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/canopies-yas-point/04.webp" alt="The Canopies at Yas Point — photo 4 of 4" width="1365" height="1700" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/canopies-yas-point.html">
+    <div class="card-body">
+      <p class="card-kicker">Yas Island</p>
+      <h4 class="card-title">The Canopies at Yas Point</h4>
+      <p>Aldar · Yas Point</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 1.65 million</dd></div>
+        <div><dt>Handover</dt><dd>2030</dd></div>
+        <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="ICON at Yas Island photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 3"><img src="/img/opt/projects_html/icon/1.webp" alt="ICON at Yas Island — photo 1 of 3" width="1200" height="601" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 3"><img src="/img/opt/projects_html/icon/2.webp" alt="ICON at Yas Island — photo 2 of 3" width="1600" height="801" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 3"><img src="/img/opt/projects_html/icon/3.webp" alt="ICON at Yas Island — photo 3 of 3" width="1400" height="699" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="3" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/icon.html">
+    <div class="card-body">
+      <p class="card-kicker">Yas Island</p>
+      <h4 class="card-title">ICON at Yas Island</h4>
+      <p>Advanced Properties · Yas Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 1.64 million</dd></div>
+        <div><dt>Handover</dt><dd>Q1 2027</dd></div>
+        <div><dt>Plan</dt><dd>10/40/50 and other options</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+  </section>
+  <section class="area-section" id="area-al-reem-island" data-area-section="Al Reem Island" aria-labelledby="area-al-reem-island-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Urban waterfront living</p>
+        <h2 id="area-al-reem-island-title">Al Reem Island</h2>
+        <p>Al Reem is the city-living option: high-rise apartments on an island that sits between downtown Abu Dhabi and the mainland, a short bridge from the business towers of Al Maryah Island.</p><p>Makers District, by IMKAN, is the island’s creative waterfront quarter, and The Artery Residences is its newest tower.</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 18,000/m² (≈ 1,670/sq ft)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 14,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026 (ADGM: Al Reem + Al Maryah)</dt><dd>AED 10.5bn (+153%)</dd></div>
+        <div><dt>Average rent</dt><dd>TBC</dd></div>
+        <div><dt>Downtown Abu Dhabi</dt><dd>20 min</dd></div>
+        <div><dt>Louvre Abu Dhabi</dt><dd>20 min</dd></div>
+        <div><dt>Abu Dhabi airport</dt><dd>30 min</dd></div>
+        <div><dt>Al Maktoum International Airport</dt><dd>50 min</dd></div>
+      </dl>
+      <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
+      <details class="area-sources"><summary>Sources for this area</summary><ul class="source-list"><li><a href="https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf" rel="noopener">ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF)</a></li><li><a href="https://www.imkan.ae/projects/makers-district/the-artery" rel="noopener">IMKAN — The Artery Residences (official project page)</a></li><li><a href="https://psinv.net/en/projects/abu-dhabi/abu-dhabi-district/al-reem-island/the-artery-residences-508648" rel="noopener">PSI — The Artery Residences</a></li></ul><p class="source-note">Checked 28 Nov 2026. Drive times are the developers’ published estimates. Average rent is TBC because ADREC publishes rents by project, not one area average.</p></details>
+    </div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><p class="area-sub__note muted">Newest first.</p><div class="cards">
 <article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Al Reem Island" data-launch="yes">
-      <a href="/projects/the-artery.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="The Artery Residences — Photo to be supplied"><div><strong>The Artery Residences</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Al Reem Island</p>
-          <h2 style="font-size:1.35rem">The Artery Residences</h2>
-          <p>Imkan · Makers District</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>[TBC]</dd></div>
-      <div><dt>Handover</dt><dd>[TBC]</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="The Artery Residences photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/the-artery/card.webp" alt="The Artery Residences — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/the-artery/02.webp" alt="The Artery Residences — photo 2 of 4" width="1600" height="1158" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/the-artery/03.webp" alt="The Artery Residences — photo 3 of 4" width="1600" height="1074" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/the-artery/04.webp" alt="The Artery Residences — photo 4 of 4" width="1600" height="1067" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/the-artery.html">
+    <div class="card-body">
+      <p class="card-kicker">Al Reem Island</p>
+      <h4 class="card-title">The Artery Residences</h4>
+      <p>IMKAN · Makers District</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 1.9 million</dd></div>
+        <div><dt>Handover</dt><dd>Q4 2029</dd></div>
+        <div><dt>Plan</dt><dd>40/60, 10% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+  </section>
+  <section class="area-section" id="area-hudayriyat-island" data-area-section="Hudayriyat Island" aria-labelledby="area-hudayriyat-island-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Sport and outdoor living</p>
+        <h2 id="area-hudayriyat-island-title">Hudayriyat Island</h2>
+        <p>Modon presents Hudayriyat as Abu Dhabi’s island for sport, wellness and outdoor living: a low-density masterplan of 51 million m², about 10 minutes from the city, with a 220 km cycling network. Its first large residential release, Hudayriyat Golf Estates, wraps around an 18-hole course.</p><p>Modon reported more than AED 13 billion in sales within days of that launch.</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 24,000/m² (≈ 2,230/sq ft)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 15,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd>AED 19.0bn, 27% of the emirate</dd></div>
+        <div><dt>Average rent</dt><dd>TBC</dd></div>
+        <div><dt>Abu Dhabi city</dt><dd>10 min</dd></div>
+        <div><dt>Cycling network</dt><dd>220 km</dd></div>
+        <div><dt>Zayed International Airport</dt><dd>about 30 min</dd></div>
+        <div><dt>Golf course</dt><dd>18 holes, 95 ha</dd></div>
+      </dl>
+      <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
+      <details class="area-sources"><summary>Sources for this area</summary><ul class="source-list"><li><a href="https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf" rel="noopener">ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF)</a></li><li><a href="https://www.modon.com/real-estate/hudayriyat-island" rel="noopener">Modon — Hudayriyat Island masterplan</a></li><li><a href="https://www.modon.com/real-estate/hudayriyat-golf-estates" rel="noopener">Modon — Hudayriyat Golf Estates factsheet (official)</a></li><li><a href="https://www.businesswire.com/news/home/20260707126559/en/Modons-Hudayriyat-Golf-Estates-Sets-UAE-Record-With-More-Than-AED-13-Billion-in-Sales-Within-Days-of-Launch" rel="noopener">Business Wire — Modon launch announcement, July 2026</a></li></ul><p class="source-note">Checked 28 Nov 2026. Drive times are the developers’ published estimates. Average rent is TBC because ADREC publishes rents by project, not one area average.</p></details>
+    </div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><p class="area-sub__note muted">Newest first.</p><div class="cards">
 <article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Hudayriyat Island" data-launch="yes">
-      <a href="/projects/hudayriyat-golf-estates.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Hudayriyat Golf Estates — Photo to be supplied"><div><strong>Hudayriyat Golf Estates</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Hudayriyat Island</p>
-          <h2 style="font-size:1.35rem">Hudayriyat Golf Estates</h2>
-          <p>Modon · Hudayriyat Island</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>[TBC]</dd></div>
-      <div><dt>Handover</dt><dd>[TBC]</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Saadiyat Island" data-launch="yes">
-      <a href="/projects/baccarat-saadiyat.html">
-        <div class="card-media"><div class="ph-frame" role="img" aria-label="Baccarat Residences Saadiyat — Photo to be supplied"><div><strong>Baccarat Residences Saadiyat</strong>Photo to be supplied<br><span class="placeholder">[owner image]</span></div></div><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Saadiyat Island</p>
-          <h2 style="font-size:1.35rem">Baccarat Residences Saadiyat</h2>
-          <p>Aldar · Saadiyat Cultural District</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>[TBC]</dd></div>
-      <div><dt>Handover</dt><dd>Q3 2029</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="off-plan" data-city="Dubai" data-location="Dubai" data-area="Dubai" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Hudayriyat Golf Estates photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/hudayriyat-golf-estates/card.webp" alt="Hudayriyat Golf Estates — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/hudayriyat-golf-estates/02.webp" alt="Hudayriyat Golf Estates — photo 2 of 4" width="1080" height="1080" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/hudayriyat-golf-estates/03.webp" alt="Hudayriyat Golf Estates — photo 3 of 4" width="1080" height="1080" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/hudayriyat-golf-estates/04.webp" alt="Hudayriyat Golf Estates — photo 4 of 4" width="1080" height="1080" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/hudayriyat-golf-estates.html">
+    <div class="card-body">
+      <p class="card-kicker">Hudayriyat Island</p>
+      <h4 class="card-title">Hudayriyat Golf Estates</h4>
+      <p>Modon · Hudayriyat Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 4.2 million</dd></div>
+        <div><dt>Handover</dt><dd>Q3 2030</dd></div>
+        <div><dt>Plan</dt><dd>40/60</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+  </section>
+  <section class="area-section" id="area-zayed-city" data-area-section="Zayed City" aria-labelledby="area-zayed-city-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Family community living</p>
+        <h2 id="area-zayed-city-title">Zayed City</h2>
+        <p>Zayed City is a growing mainland district near Zayed International Airport. Bloom Living, its best-known community, is built around a large lake with walking and cycling trails, and is an investment zone where buyers of any nationality can own.</p><p>Entry prices here are among the lowest of the projects on this page.</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 16,000/m² (≈ 1,490/sq ft)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 16,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd>AED 1.9bn</dd></div>
+        <div><dt>Average rent</dt><dd>TBC</dd></div>
+        <div><dt>Retail and F&amp;B at Bloom Living</dt><dd>20,000 m²</dd></div>
+        <div><dt>Starting price at Alhambra</dt><dd>AED 865,000</dd></div>
+      </dl>
+      <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
+      <details class="area-sources"><summary>Sources for this area</summary><ul class="source-list"><li><a href="https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf" rel="noopener">ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF)</a></li><li><a href="https://bloomholding.com/press-releases/bloom-holding-launches-final-phase-of-bloom-living-alhambra" rel="noopener">Bloom Holding — Alhambra launch press release</a></li><li><a href="https://bloomholding.com/what-we-do/properties/bloom-living/4-bedrooms-penthouse-alhambra" rel="noopener">Bloom Holding — Alhambra 4-bedroom penthouse page (payment plan)</a></li></ul><p class="source-note">Checked 28 Nov 2026. Drive times are the developers’ published estimates. Average rent is TBC because ADREC publishes rents by project, not one area average.</p></details>
+    </div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><p class="area-sub__note muted">Newest first.</p><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Zayed City" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Alhambra at Bloom Living photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 4"><img src="/images/projects/alhambra-bloom-living/card.webp" alt="Alhambra at Bloom Living — photo 1 of 4" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 4"><img src="/images/projects/alhambra-bloom-living/02.webp" alt="Alhambra at Bloom Living — photo 2 of 4" width="1070" height="603" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 4"><img src="/images/projects/alhambra-bloom-living/03.webp" alt="Alhambra at Bloom Living — photo 3 of 4" width="1070" height="713" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 4"><img src="/images/projects/alhambra-bloom-living/04.webp" alt="Alhambra at Bloom Living — photo 4 of 4" width="1600" height="900" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="4" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/alhambra-bloom-living.html">
+    <div class="card-body">
+      <p class="card-kicker">Zayed City</p>
+      <h4 class="card-title">Alhambra at Bloom Living</h4>
+      <p>Bloom Holding · Bloom Living</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>AED 865,000</dd></div>
+        <div><dt>Handover</dt><dd>Q3 2030</dd></div>
+        <div><dt>Plan</dt><dd>40/60, 5% down</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+    </div></div>
+  </section>
+</section>
+<section class="city-block" id="dubai" data-city-block="Dubai" aria-labelledby="dubai-title">
+  <h2 id="dubai-title" class="city-title">Dubai</h2>
+  <div class="cards"><article class="card project-card" data-status="off-plan" data-city="Dubai" data-location="Dubai" data-area="Dubai" data-launch="no">
       <a href="/projects/expo_city.html">
         <div class="card-media"><img src="/img/opt/projects_html/expo_city/Yasmina-Gallery-1.webp" alt="Yasmina Villas" width="640" height="400" loading="lazy"><span class="status-pill">off plan</span></div>
         <div class="card-body">
@@ -241,21 +554,6 @@
           <p>Sobha · Sobha Hartland II</p>
           <dl class="fact-list">
       <div><dt>From</dt><dd>AED 1.19M – 1.77M</dd></div>
-      <div><dt>Handover</dt><dd>Under construction</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="no">
-      <a href="/projects/gardenia.html">
-        <div class="card-media"><img src="/img/opt/projects_html/gardenia/Gallery-images-1.webp" alt="Gardenia Bay" width="640" height="400" loading="lazy"><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Yas Island</p>
-          <h2 style="font-size:1.35rem">Gardenia Bay</h2>
-          <p>Aldar · Yas Island</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>From AED 805,000</dd></div>
       <div><dt>Handover</dt><dd>Under construction</dd></div>
       <div><dt>Plan</dt><dd>[TBC]</dd></div>
     </dl>
@@ -307,21 +605,6 @@
         </div>
       </a>
     </article>
-<article class="card project-card" data-status="off-plan" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Yas Island" data-launch="yes">
-      <a href="/projects/icon.html">
-        <div class="card-media"><img src="/img/opt/projects_html/icon/1.webp" alt="ICON at Yas Island" width="640" height="400" loading="lazy"><span class="status-pill">off plan</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Yas Island</p>
-          <h2 style="font-size:1.35rem">ICON at Yas Island</h2>
-          <p>Advanced Properties · Yas Island</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>[TBC]</dd></div>
-      <div><dt>Handover</dt><dd>[TBC]</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
 <article class="card project-card" data-status="off-plan" data-city="Dubai" data-location="Dubai" data-area="Dubai" data-launch="yes">
       <a href="/projects/haven.html">
         <div class="card-media"><img src="/img/opt/projects_html/haven.webp" alt="Haven by Aldar" width="640" height="400" loading="lazy"><span class="status-pill">off plan</span></div>
@@ -366,52 +649,9 @@
     </dl>
         </div>
       </a>
-    </article>
-<article class="card project-card" data-status="resale" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Abu Dhabi" data-launch="no">
-      <a href="/projects/gardenia_bay.html">
-        <div class="card-media"><img src="/img/opt/projects_html/gardenia_bay.webp" alt="Gardenia Bay resale" width="640" height="400" loading="lazy"><span class="status-pill">resale</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Abu Dhabi</p>
-          <h2 style="font-size:1.35rem">Gardenia Bay resale</h2>
-          <p>Aldar · Abu Dhabi</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 2.3 million</dd></div>
-      <div><dt>Handover</dt><dd>Resale</dd></div>
-      <div><dt>Plan</dt><dd>[TBC]</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="resale" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Abu Dhabi" data-launch="no">
-      <a href="/projects/jubail.html">
-        <div class="card-media"><img src="/img/opt/projects_html/jubail.webp" alt="Souk Al Jubail" width="640" height="400" loading="lazy"><span class="status-pill">resale</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Abu Dhabi</p>
-          <h2 style="font-size:1.35rem">Souk Al Jubail</h2>
-          <p>Resale · Abu Dhabi</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 2.1 million</dd></div>
-      <div><dt>Handover</dt><dd>Q1 2025</dd></div>
-      <div><dt>Plan</dt><dd>40/60</dd></div>
-    </dl>
-        </div>
-      </a>
-    </article>
-<article class="card project-card" data-status="resale" data-city="Abu Dhabi" data-location="Abu Dhabi" data-area="Abu Dhabi" data-launch="no">
-      <a href="/projects/fay.html">
-        <div class="card-media"><img src="/img/opt/projects_html/fay.webp" alt="Fayan Al Reman" width="640" height="400" loading="lazy"><span class="status-pill">resale</span></div>
-        <div class="card-body">
-          <p class="card-kicker">Abu Dhabi</p>
-          <h2 style="font-size:1.35rem">Fayan Al Reman</h2>
-          <p>Aldar · Abu Dhabi</p>
-          <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 3.7 million</dd></div>
-      <div><dt>Handover</dt><dd>October 2026</dd></div>
-      <div><dt>Plan</dt><dd>30/70</dd></div>
-    </dl>
-        </div>
-      </a>
     </article></div>
+</section>
+</div>
   </div>
   <section id="enquiry" class="band">
   <div class="wrap">
