@@ -813,6 +813,15 @@ dialog p { color: var(--muted); }
    Layout idea: area cards -> area guide with intro, current projects, new launches. Original code. */
 #projects-grid { display: grid; gap: 40px; }
 .city-block { display: grid; gap: 24px; }
+/* Keep the HTML hidden attribute ahead of display:grid/flex/block on filtered groups and cards. */
+.city-block[hidden],
+.area-section[hidden],
+.area-sub[hidden],
+.area-card[hidden],
+.card[hidden],
+.project-card[hidden] {
+  display: none !important;
+}
 .city-block > .city-title { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .city-lede { margin: -12px 0 0; max-width: 70ch; }
 .area-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
