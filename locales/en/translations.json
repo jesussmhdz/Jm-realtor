@@ -1,0 +1,226 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "launches": "New launches",
+    "abudhabi": "Abu Dhabi",
+    "offplan": "Off-plan guide",
+    "golden": "Golden Visa",
+    "seminar": "Seminar",
+    "whatsapp": "WhatsApp",
+    "book": "Book a meeting"
+  },
+  "hero": {
+    "title": "Find Your Dream Property in Dubai",
+    "subtitle": "Where Prime Locations Meet Exclusive Deals",
+    "explore": "🏡 Explore luxurious properties in prime locations",
+    "invest": "💼 Invest in high-return real estate opportunities",
+    "experience": "🌟 Experience unparalleled lifestyle and amenities",
+    "cta_title": "Ready to find your perfect Dubai property?",
+    "cta_description": "Let our experts guide you through the best opportunities in the market.",
+    "cta_button": "Learn More",
+    "bookConsultation": "Book your consultation with JMREALTOR",
+    "eyebrow": "Dubai · Abu Dhabi · Ras Al Khaimah",
+    "titleLead": "Off-plan property in the UAE,",
+    "titleEm": "personally guided",
+    "titleBy": "by Jesús M. Hernandez",
+    "sub": "Independent advice on off-plan and secondary homes, from the first shortlist to the SPA signing. In English or Spanish, in person or by video call from your home country.",
+    "whatsapp": "Chat on WhatsApp  +971 52 625 9218",
+    "consult": "Book a meeting",
+    "years": "20 years",
+    "yearsLabel": "in real estate, Spain and the UAE",
+    "langsLabel": "bilingual service"
+  },
+  "about": {
+    "name": "Jesús M. Hernandez",
+    "description1": "Your trusted UAE Expert Consultant in Real Estate, with 20 years of experience in Spain and the UAE. Jesús specializes in offering the best deals, both off-plan and secondary sales, particularly in the luxury segment.",
+    "description2": "Backed by extensive experience in the Construction Sector and cutting-edge Artificial Intelligence Software, Jesús ensures time and cost savings for his clients.",
+    "description3": "As an independent expert advisor, Jesús guarantees your satisfaction with deep consultations, market analyses, and exclusive options with great discounts.",
+    "additionalServices": {
+      "title": "Additional Services",
+      "item1": "Business setup assistance in UAE",
+      "item2": "Connections to External Experts for Private Loans/Mortgages",
+      "item3": "Crypto Payment options available"
+    },
+    "meetJMREALTOR": {
+      "title": "Meet JMREALTOR",
+      "dubai": "Dubai:",
+      "dubaiLocation": "Atlantis the Royal, Palm Jumeirah",
+      "abuDhabi": "Abu Dhabi:",
+      "abuDhabiLocation": "Hilton, Yas Bay",
+      "email": "Email:",
+      "phone": "Phone:"
+    }
+  },
+  "investDubai": {
+    "title": "Why Invest in Dubai? 🏙️💼",
+    "easyConnectivity": {
+      "title": "Easy Connectivity:",
+      "description": "Dubai is a direct flight away from 97 countries, with world-leading airlines operating from its airports."
+    },
+    "stableCurrency": {
+      "title": "Stable Currency:",
+      "description": "The UAE Dirham has been pegged to the US Dollar since 1973, making it one of the most stable currencies in the world."
+    },
+    "taxIncentives": {
+      "title": "Tax Incentives:",
+      "description": "Enjoy zero income tax, capital gains tax, and wealth tax, maximizing your investment returns."
+    },
+    "communalHarmony": {
+      "title": "Communal Harmony:",
+      "description": "Home to over 200 nationalities, Dubai is a model of inclusion and diversity."
+    },
+    "safetyForAll": {
+      "title": "Safety for All:",
+      "description": "Dubai is one of the world's safest countries, boasting an advanced law enforcement system."
+    },
+    "covidResponse": {
+      "title": "Covid-19 Response:",
+      "description": "The city has become a global model for crisis preparedness and pandemic protection."
+    },
+    "openEconomicSystem": {
+      "title": "Open Economic System:",
+      "description": "Open economic policies and minimal government control facilitate Foreign Direct Investment, giving Dubai a competitive edge globally."
+    },
+    "capitalAppreciation": {
+      "title": "Capital Appreciation:",
+      "description": "Most off-plan projects offer between 10% to 15% appreciation, with some even higher."
+    },
+    "highRentalYields": {
+      "title": "High Rental Yields:",
+      "description": "Dubai offers relatively high rental yields, with some areas providing yields of up to 7-9%. Short-term rentals can even reach 12% to 18%."
+    },
+    "goldenVisa": {
+      "title": "Golden Visa Opportunity:",
+      "description": "Invest in a property valued at more than 2 million AED (545,000 USD) and get a 10-year Golden Property Investor Visa."
+    },
+    "affordablePropertyPrices": {
+      "title": "Affordable Property Prices:",
+      "description": "The average price of properties in Dubai is around 6,450 USD/m² or 2,200 AED/ft², often lower than other major cities."
+    },
+    "diversePropertyOptions": {
+      "title": "Diverse Property Options:",
+      "description": "Choose from a wide range of options to generate passive income or live with your family, including hotel apartments and residential units."
+    },
+    "flexiblePaymentOptions": {
+      "title": "Flexible Payment Options:",
+      "description": "Dubai is unique in offering installment payments for properties, sometimes even after completion."
+    },
+    "remoteInvestment": {
+      "title": "Remote Investment:",
+      "description": "You can invest directly with us without moving from your home country."
+    },
+    "tailoredInvestment": "We can tailor your perfect real estate investment to your preferences, needs, and dreams.",
+    "scheduleMeeting": "Schedule a Meeting with Our Expert Consultant 🤝"
+  },
+  "projects": {
+    "title": "Exclusive Properties",
+    "yasminaVillas": {
+      "title": "Yasmina Villas",
+      "description": "Yasmina Villas, a recent addition to Expo Valley."
+    },
+    "trillionaireResidences": {
+      "title": "Trillionaire Residences",
+      "description": "Welcome to a new era of waterfront living!"
+    },
+    "riversideCrescent": {
+      "title": "Riverside Crescent",
+      "description": "Nestled in the tranquil beauty of calm waters."
+    },
+    "gardeniaBay": {
+      "title": "Gardenia Bay",
+      "description": "Discover unrivalled waterfront living."
+    },
+    "damacCasaTower": {
+      "title": "Damac Casa Tower",
+      "description": "DAMAC introduces Casa Tower, a remarkable project offering luxury."
+    },
+    "expoCityMangrove": {
+      "title": "Expo City Mangrove",
+      "description": "Mangrove Residences stands out as a unique dwelling."
+    },
+    "exploreAll": "All Projects"
+  },
+  "howToBuy": {
+    "title": "Getting started is easy",
+    "description": "Our leading real estate brokerage will support you every step of the way. Simply contact us and together we will choose your best living arrangement.",
+    "step1": {
+      "title": "ENQUIRY",
+      "description1": "Whether you already have something in mind or are struggling to find the right property, just reach out to our Experts Consultants to book your consultation and we will make the process of finding a home smoother or best Project as Investor or End User.",
+      "description2": "We are good Listeners..."
+    },
+    "step2": {
+      "title": "BRIEFING",
+      "description1": "Once you have some options you are interested in, our Consultants will arrange the presentations or briefings for you either Video Call or Face to Face in an Iconic Places in Dubai or Abu Dhabi or Ras Al Khaima.",
+      "description2": "There are many aspects you need to consider when choose or select a house, apartment or specific Project."
+    },
+    "step3": {
+      "title": "APPLICATION",
+      "description1": "After briefing the properties or projects, tell your Consultant which one you liked so that they can put in an application for you and start booking process for you, hassle free. You will be requested to share your personal docs like Passport Copy, Email, phone number / Home address and fill out Customer Information Sheet or KYC (know your customer form).",
+      "description2": "During Booking Process you will need to transfer some funds to book or simply forward a cheque on the name of Developer as Expression of Interest for cases of Pre-Launches or Launching Projects or directly will pay Reservation Fees straight away.",
+      "description3": "Most important is that our Expert Consultant will guide you easily in the process being a link between you as Investor/Client and Developer or Seller side, clearing out any issue in advanced."
+    },
+    "step4": {
+      "title": "SIGNING BOOKING FORM AND SPA",
+      "description1": "After passing the screening, the next step will be reviewing and signing the booking form agreement and SPA (sales purchase agreement).",
+      "description2": "The Consultant will highlight the important aspects of the contract and make sure you have all the necessary documents ready to be submitted at the time of the signing."
+    },
+    "step5": {
+      "title": "ENJOY YOUR INVESTMENT OR HOUSE/APARTMENT",
+      "description1": "Once the Project is completed will be the time to enjoy it or resell during construction and get Good Capital Appreciation and Profits. In Dubai Capital Appreciation varies between 10% to 15% in most of projects and some special or luxury projects exceeding +20% annual.",
+      "description2": "It's your choice, Our consultants also can flip or resell your Investment."
+    }
+  },
+  "offPlan": {
+    "title": "Why Choose Off-Plan Property in Dubai?",
+    "description": "Buying off-plan property directly from a developer in Dubai offers numerous benefits. Many real estate developers provide special offers like DLD waiver or free property management.",
+    "advantages": {
+      "title": "Key Advantages:",
+      "item1": "Lower prices compared to ready properties",
+      "item2": "Flexible payment plans with small installments",
+      "item3": "High potential for investment returns (ROI)"
+    },
+    "popularity": "For the past decade, off-plan apartments in Dubai have become very popular among buyers and investors, both local and foreign. The increasing demand in Dubai's real estate sector is driven by these attractive benefits and the city's growing popularity."
+  },
+  "guideYou": {
+    "title": "Let us guide you home",
+    "description1": "We implement all the recent trends and always think two steps ahead. We take pride in calling ourselves the leaders of the Real estate brokerage based in Dubai.",
+    "description2": "All you need to do is just simply contact us and we will do the rest.",
+    "description3": "Looking forward to hearing from you!",
+    "cta": "Start here"
+  },
+  "testimonials": {
+    "title": "Client reviews",
+    "subtitle": "Verified written reviews are not published on this website yet."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "What services do you offer?",
+    "a1": "We offer a comprehensive range of real estate services including property buying, selling, renting, and investment consultations in Dubai and the UAE.",
+    "q2": "How can I invest in Dubai real estate?",
+    "a2": "Investing in Dubai real estate is straightforward. As your real estate experts, we can guide you through the process, from property selection to purchase completion, ensuring a smooth investment experience.",
+    "q3": "What are the best areas to invest in Dubai?",
+    "a3": "The best areas for investment depend on your goals and budget. Popular areas include Downtown Dubai, Palm Jumeirah, and Dubai Marina. We can provide personalized recommendations based on your specific requirements.",
+    "q4": "Can foreigners buy property in Dubai?",
+    "a4": "Yes, foreigners can buy property in Dubai. The UAE has a very welcoming policy for foreign investors, allowing them to purchase freehold properties in designated areas.",
+    "q5": "What is the process of buying property in Dubai?",
+    "a5": "The process typically involves property selection, making an offer, signing a sales agreement, paying a deposit, and then completing the transfer at the Dubai Land Department. As your agents, we'll guide you through each step to ensure a smooth transaction."
+  },
+  "contact": {
+    "title": "Ready to find your perfect Dubai property?",
+    "description": "Let our experts guide you through the best opportunities in the market.",
+    "cta": "Contact Us Now"
+  },
+  "footer": {
+    "connectWithUs": "Connect with Us",
+    "separator": "||",
+    "copyright": "© 2026 JM Realtor. All Rights Reserved."
+  },
+  "developerPopup": {
+    "title": "",
+    "info": "",
+    "close": "Close"
+  }
+}

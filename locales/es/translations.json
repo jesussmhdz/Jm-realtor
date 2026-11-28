@@ -1,0 +1,226 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "launches": "Nuevos lanzamientos",
+    "abudhabi": "Abu Dhabi",
+    "offplan": "Guía sobre plano",
+    "golden": "Golden Visa",
+    "seminar": "Seminario",
+    "whatsapp": "WhatsApp",
+    "book": "Reservar cita"
+  },
+  "hero": {
+    "title": "Encuentra tu propiedad soñada en Dubai",
+    "subtitle": "Donde las mejores ubicaciones se unen con ofertas exclusivas",
+    "explore": "🏡 Explora propiedades lujosas en ubicaciones privilegiadas",
+    "invest": "💼 Invierte en oportunidades inmobiliarias de alto rendimiento",
+    "experience": "🌟 Experimenta un estilo de vida y comodidades sin igual",
+    "cta_title": "¿Listo para encontrar tu propiedad perfecta en Dubai?",
+    "cta_description": "Deja que nuestros expertos te guíen a través de las mejores oportunidades del mercado.",
+    "cta_button": "Aprende más",
+    "bookConsultation": "Reserva tu consulta con JMREALTOR",
+    "eyebrow": "Dubai · Abu Dhabi · Ras Al Khaimah",
+    "titleLead": "Propiedad sobre plano en los EAU,",
+    "titleEm": "guiada personalmente",
+    "titleBy": "por Jesús M. Hernandez",
+    "sub": "Asesoramiento independiente sobre viviendas sobre plano y de segunda mano, desde la primera selección hasta la firma del SPA. En inglés o en español, en persona o por videollamada desde tu país.",
+    "whatsapp": "Chatear por WhatsApp  +971 52 625 9218",
+    "consult": "Reservar cita",
+    "years": "20 años",
+    "yearsLabel": "en el sector inmobiliario, España y EAU",
+    "langsLabel": "servicio bilingüe"
+  },
+  "about": {
+    "name": "Jesús M. Hernandez",
+    "description1": "Tu consultor experto de confianza en bienes raíces en los EAU, con 20 años de experiencia en España y los EAU. Jesús se especializa en ofrecer las mejores ofertas, tanto en ventas sobre plano como en el mercado secundario, particularmente en el segmento de lujo.",
+    "description2": "Respaldado por una amplia experiencia en el Sector de la Construcción y Software de Inteligencia Artificial de vanguardia, Jesús garantiza ahorros de tiempo y costos para sus clientes.",
+    "description3": "Como asesor experto independiente, Jesús garantiza tu satisfacción con consultas profundas, análisis de mercado y opciones exclusivas con grandes descuentos.",
+    "additionalServices": {
+      "title": "Servicios Adicionales",
+      "item1": "Asistencia en la creación de empresas en los EAU",
+      "item2": "Conexiones con Expertos Externos para Préstamos/Hipotecas Privados",
+      "item3": "Opciones de pago con criptomonedas disponibles"
+    },
+    "meetJMREALTOR": {
+      "title": "Conoce a JMREALTOR",
+      "dubai": "Dubai:",
+      "dubaiLocation": "Atlantis the Royal, Palm Jumeirah",
+      "abuDhabi": "Abu Dhabi:",
+      "abuDhabiLocation": "Hilton, Yas Bay",
+      "email": "Correo electrónico:",
+      "phone": "Teléfono:"
+    }
+  },
+  "investDubai": {
+    "title": "¿Por qué invertir en Dubai? 🏙️💼",
+    "easyConnectivity": {
+      "title": "Fácil conectividad:",
+      "description": "Dubai está a un vuelo directo de 97 países, con aerolíneas líderes mundiales operando desde sus aeropuertos."
+    },
+    "stableCurrency": {
+      "title": "Moneda estable:",
+      "description": "El Dirham de los EAU ha estado vinculado al Dólar estadounidense desde 1973, convirtiéndolo en una de las monedas más estables del mundo."
+    },
+    "taxIncentives": {
+      "title": "Incentivos fiscales:",
+      "description": "Disfrute de cero impuestos sobre la renta, ganancias de capital e impuesto sobre el patrimonio, maximizando sus retornos de inversión."
+    },
+    "communalHarmony": {
+      "title": "Armonía comunitaria:",
+      "description": "Hogar de más de 200 nacionalidades, Dubai es un modelo de inclusión y diversidad."
+    },
+    "safetyForAll": {
+      "title": "Seguridad para todos:",
+      "description": "Dubai es uno de los países más seguros del mundo, con un sistema de aplicación de la ley avanzado."
+    },
+    "covidResponse": {
+      "title": "Respuesta al Covid-19:",
+      "description": "La ciudad se ha convertido en un modelo global de preparación para crisis y protección contra pandemias."
+    },
+    "openEconomicSystem": {
+      "title": "Sistema económico abierto:",
+      "description": "Las políticas económicas abiertas y el mínimo control gubernamental facilitan la Inversión Extranjera Directa, dando a Dubai una ventaja competitiva a nivel global."
+    },
+    "capitalAppreciation": {
+      "title": "Apreciación del capital:",
+      "description": "La mayoría de los proyectos en plano ofrecen entre un 10% y un 15% de apreciación, algunos incluso más altos."
+    },
+    "highRentalYields": {
+      "title": "Altos rendimientos de alquiler:",
+      "description": "Dubai ofrece rendimientos de alquiler relativamente altos, con algunas áreas que proporcionan rendimientos de hasta 7-9%. Los alquileres a corto plazo pueden incluso alcanzar del 12% al 18%."
+    },
+    "goldenVisa": {
+      "title": "Oportunidad de Visa Dorada:",
+      "description": "Invierta en una propiedad valorada en más de 2 millones de AED (545,000 USD) y obtenga una Visa de Inversor de Propiedad Dorada de 10 años."
+    },
+    "affordablePropertyPrices": {
+      "title": "Precios de propiedades asequibles:",
+      "description": "El precio promedio de las propiedades en Dubai es de alrededor de 6,450 USD/m² o 2,200 AED/ft², a menudo más bajo que en otras grandes ciudades."
+    },
+    "diversePropertyOptions": {
+      "title": "Opciones de propiedades diversas:",
+      "description": "Elija entre una amplia gama de opciones para generar ingresos pasivos o vivir con su familia, incluyendo apartamentos de hotel y unidades residenciales."
+    },
+    "flexiblePaymentOptions": {
+      "title": "Opciones de pago flexibles:",
+      "description": "Dubai es único al ofrecer pagos en cuotas para propiedades, a veces incluso después de la finalización."
+    },
+    "remoteInvestment": {
+      "title": "Inversión remota:",
+      "description": "Puede invertir directamente con nosotros sin moverse de su país de origen."
+    },
+    "tailoredInvestment": "Podemos adaptar su inversión inmobiliaria perfecta a sus preferencias, necesidades y sueños.",
+    "scheduleMeeting": "Programe una reunión con nuestro consultor experto 🤝"
+  },
+  "projects": {
+    "title": "Propiedades Exclusivas",
+    "yasminaVillas": {
+      "title": "Villas Yasmina",
+      "description": "Villas Yasmina, una reciente adición a Expo Valley."
+    },
+    "trillionaireResidences": {
+      "title": "Residencias Trillionaire",
+      "description": "¡Bienvenido a una nueva era de vida frente al mar!"
+    },
+    "riversideCrescent": {
+      "title": "Riverside Crescent",
+      "description": "Enclavado en la belleza tranquila de aguas calmas."
+    },
+    "gardeniaBay": {
+      "title": "Gardenia Bay",
+      "description": "Descubre una vida sin rival frente al mar."
+    },
+    "damacCasaTower": {
+      "title": "Torre Casa Damac",
+      "description": "DAMAC presenta Casa Tower, un proyecto notable que ofrece lujo."
+    },
+    "expoCityMangrove": {
+      "title": "Manglares de Expo City",
+      "description": "Mangrove Residences se destaca como una vivienda única."
+    },
+    "exploreAll": "Todos los Proyectos"
+  },
+  "howToBuy": {
+    "title": "Comenzar es fácil",
+    "description": "Nuestra destacada agencia inmobiliaria te apoyará en cada paso del camino. Simplemente contáctanos y juntos elegiremos tu mejor opción de vivienda.",
+    "step1": {
+      "title": "CONSULTA",
+      "description1": "Ya sea que tengas algo en mente o estés luchando por encontrar la propiedad adecuada, solo comunícate con nuestros Consultores Expertos para reservar tu consulta y haremos que el proceso de encontrar una casa o el mejor Proyecto como Inversor o Usuario Final sea más sencillo.",
+      "description2": "Somos buenos oyentes..."
+    },
+    "step2": {
+      "title": "PRESENTACIÓN",
+      "description1": "Una vez que tengas algunas opciones que te interesen, nuestros Consultores organizarán las presentaciones o sesiones informativas para ti, ya sea por Videollamada o Cara a Cara en Lugares Icónicos en Dubai, Abu Dhabi o Ras Al Khaimah.",
+      "description2": "Hay muchos aspectos que debes considerar al elegir o seleccionar una casa, apartamento o Proyecto específico."
+    },
+    "step3": {
+      "title": "SOLICITUD",
+      "description1": "Después de la presentación de las propiedades o proyectos, dile a tu Consultor cuál te gustó para que puedan presentar una solicitud por ti y comenzar el proceso de reserva sin complicaciones. Se te pedirá que compartas tus documentos personales como Copia del Pasaporte, Correo electrónico, número de teléfono / Dirección de casa y que completes la Hoja de Información del Cliente o KYC (formulario de conoce a tu cliente).",
+      "description2": "Durante el Proceso de Reserva, necesitarás transferir algunos fondos para reservar o simplemente enviar un cheque a nombre del Desarrollador como Expresión de Interés para casos de Pre-Lanzamientos o Proyectos en Lanzamiento, o directamente pagarás las Tarifas de Reserva de inmediato.",
+      "description3": "Lo más importante es que nuestro Consultor Experto te guiará fácilmente en el proceso, siendo un enlace entre tú como Inversor/Cliente y el Desarrollador o el lado del Vendedor, aclarando cualquier problema por adelantado."
+    },
+    "step4": {
+      "title": "FIRMA DEL FORMULARIO DE RESERVA Y SPA",
+      "description1": "Después de pasar la selección, el siguiente paso será revisar y firmar el acuerdo del formulario de reserva y el SPA (acuerdo de compraventa).",
+      "description2": "El Consultor resaltará los aspectos importantes del contrato y se asegurará de que tengas todos los documentos necesarios listos para ser presentados en el momento de la firma."
+    },
+    "step5": {
+      "title": "DISFRUTA TU INVERSIÓN O CASA/APARTAMENTO",
+      "description1": "Una vez que el Proyecto esté completado, será el momento de disfrutarlo o revenderlo durante la construcción y obtener una buena Apreciación de Capital y Ganancias. En Dubai, la Apreciación de Capital varía entre el 10% y el 15% en la mayoría de los proyectos, y algunos proyectos especiales o de lujo superan el +20% anual.",
+      "description2": "Es tu elección, nuestros consultores también pueden voltear o revender tu Inversión."
+    }
+  },
+  "offPlan": {
+    "title": "¿Por qué elegir propiedades en plano en Dubai?",
+    "description": "Comprar propiedades en plano directamente de un desarrollador en Dubai ofrece numerosos beneficios. Muchos desarrolladores inmobiliarios ofrecen ofertas especiales como exención de DLD o administración gratuita de la propiedad.",
+    "advantages": {
+      "title": "Ventajas clave:",
+      "item1": "Precios más bajos en comparación con propiedades listas",
+      "item2": "Planes de pago flexibles con cuotas pequeñas",
+      "item3": "Alto potencial de retorno de inversión (ROI)"
+    },
+    "popularity": "Durante la última década, los apartamentos en plano en Dubai se han vuelto muy populares entre compradores e inversores, tanto locales como extranjeros. La creciente demanda en el sector inmobiliario de Dubai es impulsada por estos atractivos beneficios y la creciente popularidad de la ciudad."
+  },
+  "guideYou": {
+    "title": "Permítanos guiarlo a su hogar",
+    "description1": "Implementamos todas las tendencias recientes y siempre pensamos dos pasos adelante. Nos enorgullecemos de llamarnos líderes en la intermediación inmobiliaria con sede en Dubai.",
+    "description2": "Todo lo que necesita hacer es simplemente contactarnos y nosotros haremos el resto.",
+    "description3": "¡Esperamos tener noticias suyas!",
+    "cta": "Comience aquí"
+  },
+  "testimonials": {
+    "title": "Opiniones de clientes",
+    "subtitle": "Todavía no hay opiniones escritas verificadas en este sitio."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "q1": "¿Qué servicios ofrecen?",
+    "a1": "Ofrecemos una amplia gama de servicios inmobiliarios que incluyen compra, venta, alquiler y consultas de inversión en Dubai y los EAU.",
+    "q2": "¿Cómo puedo invertir en bienes raíces en Dubai?",
+    "a2": "Invertir en bienes raíces en Dubai es sencillo. Como sus expertos inmobiliarios, podemos guiarlo a través del proceso, desde la selección de la propiedad hasta la finalización de la compra, asegurando una experiencia de inversión sin problemas.",
+    "q3": "¿Cuáles son las mejores áreas para invertir en Dubai?",
+    "a3": "Las mejores áreas para invertir dependen de sus objetivos y presupuesto. Las áreas populares incluyen Downtown Dubai, Palm Jumeirah y Dubai Marina. Podemos proporcionar recomendaciones personalizadas basadas en sus requisitos específicos.",
+    "q4": "¿Pueden los extranjeros comprar propiedades en Dubai?",
+    "a4": "Sí, los extranjeros pueden comprar propiedades en Dubai. Los EAU tienen una política muy acogedora para los inversores extranjeros, permitiéndoles comprar propiedades de plena propiedad en áreas designadas.",
+    "q5": "¿Cuál es el proceso de compra de una propiedad en Dubai?",
+    "a5": "El proceso generalmente implica la selección de la propiedad, hacer una oferta, firmar un acuerdo de venta, pagar un depósito y luego completar la transferencia en el Departamento de Tierras de Dubai. Como sus agentes, lo guiaremos a través de cada paso para garantizar una transacción sin problemas."
+  },
+  "contact": {
+    "title": "¿Listo para encontrar tu propiedad perfecta en Dubai?",
+    "description": "Deja que nuestros expertos te guíen a través de las mejores oportunidades del mercado.",
+    "cta": "Contáctanos Ahora"
+  },
+  "footer": {
+    "connectWithUs": "Conéctate con Nosotros",
+    "separator": "||",
+    "copyright": "© 2026 JM Realtor. Todos los derechos reservados."
+  },
+  "developerPopup": {
+    "title": "",
+    "info": "",
+    "close": "Cerrar"
+  }
+}

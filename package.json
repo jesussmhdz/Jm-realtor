@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "build": "echo \"Static site. No compile step.\"",
+    "build:css": "tailwindcss -i input.css -o styles.css --minify",
+    "watch:css": "tailwindcss -i input.css -o styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.10",
+    "daisyui": "^4.12.10"
+  },
+  "dependencies": {
+    "i18next": "^23.14.0"
+  }
+}
