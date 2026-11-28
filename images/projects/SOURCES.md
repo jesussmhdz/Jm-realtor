@@ -256,3 +256,69 @@ Official stills from explore.alainam.ae (no videos). Converted to WebP.
 - `04.webp` (1600x956) — https://explore.alainam.ae/images/gallery/almaryah/Full/04%20Swimming%20Pool%201.jpg
 - `05.webp` (1600x900) — https://explore.alainam.ae/images/gallery/almaryah/Full/12%20Building%20Entrance.jpg
 - `06.webp` (1600x1067) — https://explore.alainam.ae/images/gallery/almaryah/Full/27%202BR%20Living%20Room.jpg
+
+## blue-beach-residence
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x900) — Blue Beach Residence/Photos/S2AMC_K02_241210_BEACH_FINAL.jpg
+- `02.webp` (1600x900) — Blue Beach Residence/Photos/S2AMC_K10_250107_FINAL copy.jpg
+- `03.webp` (1600x1200) — Blue Beach Residence/Photos/S2AMC_K04_241210_CLOSE-UP_FINAL.jpg
+- `04.webp` (1600x900) — Blue Beach Residence/Photos/S2AMC_K06_241210_PROMENADE_FINAL.jpg
+- `05.webp` (1600x900) — Blue Beach Residence/Photos/S2AMC_K08_250107_FINAL.jpg
+- `06.webp` (1600x900) — Blue Beach Residence/Photos/Interior/BBA_014.jpg
+
+## the-view-island
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x899) — The View Island/Render/c01_ze+whj (2).jpg
+- `02.webp` (1600x1067) — The View Island/Render/c03_ze+whj.jpg
+- `03.webp` (1600x901) — The View Island/Render/c04_mzh+whj.jpg
+- `04.webp` (1600x900) — The View Island/Render/c02_xh+whj.jpg
+- `05.webp` (1600x901) — The View Island/Render/c03_mzh+whj.jpg
+- `06.webp` (1600x900) — The View Island/Render/c01_lx+whj.jpg
+
+## al-thuraya-island
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x800) — Al Thuraya Island/7.Render/THURAYA ISLAND - VIEW 1.jpg
+- `02.webp` (1600x900) — Al Thuraya Island/7.Render/Maj.jpg
+- `03.webp` (1600x1067) — Al Thuraya Island/7.Render/Thuraya Island Villa Renders - With people/Villa_02 Rear view P.jpg
+- `04.webp` (1600x900) — Al Thuraya Island/7.Render/Thuraya Island Villa Renders - With people/Villa_04 Night P.jpg
+- `05.webp` (1600x800) — Al Thuraya Island/7.Render/THURAYA ISLAND - VIEW 4.jpg
+- `06.webp` (1600x800) — Al Thuraya Island/7.Render/THURAYA ISLAND - VIEW 7.jpg
+
+## blue-bay-walk
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x1131) — BlueBay Walk/Blue Pearls/Photos/2.jpg
+- `02.webp` (1600x1131) — BlueBay Walk/Blue Pearls/Photos/1.jpg
+- `03.webp` (1600x1131) — BlueBay Walk/Blue Pearls/Photos/8.jpg
+- `04.webp` (1600x1131) — BlueBay Walk/Blue Pearls/Photos/15.jpg
+- `05.webp` (1600x1131) — BlueBay Walk/Blue Pearls/Photos/20.jpg
+- `06.webp` (1600x1200) — BlueBay Walk/Blue Waves/Photos/1 BEDROOM/1 Bedroom BBW (11).jpg
+
+## sun-island
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x1067) — Sun Island/3.PICS/16 copy.jpg
+- `02.webp` (1600x1067) — Sun Island/3.PICS/20-09-2023/15 copy.jpg
+- `03.webp` (1600x1067) — Sun Island/3.PICS/20-09-2023/5 copy.jpg
+- `04.webp` (1600x1200) — Sun Island/3.PICS/5 BEDROOM/11.jpg
+- `05.webp` (1600x1200) — Sun Island/3.PICS/5 BEDROOM/13.jpg
+- `06.webp` (1600x933) — Sun Island/5.3D Photos/5 BEDROOM/5 BEDROOM (1).jpg
+
+## ajmal-makan-city
+
+Official renders and photos from Ajmal Makan’s own marketing folder for this project (shared by the developer). No videos. Converted to WebP; `card.webp` is an 800x500 crop of `01.webp`.
+
+- `01.webp` (1600x900) — AJMAL MAKAN CITY/2.3D Photos/AJMAL MAKAN CITY 3D (1).jpg
+- `02.webp` (1600x900) — AJMAL MAKAN CITY/2.3D Photos/c06_lxc_00012.png
+- `03.webp` (1600x900) — AJMAL MAKAN CITY/2.3D Photos/c01_550 2.jpg
+- `04.webp` (1600x900) — AJMAL MAKAN CITY/2.3D Photos/c02_lyb__VRayZDepth_00472.png
+- `05.webp` (1600x900) — AJMAL MAKAN CITY/2.3D Photos/AJMAL MAKAN CITY 3D (1).png
+- `06.webp` (1600x901) — AJMAL MAKAN CITY/2.3D Photos/c05_hjs_022200012.png
