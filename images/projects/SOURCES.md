@@ -452,18 +452,6 @@ Project: Hilton Residences Al Raha (Emirates Developments)
 - `05.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-int-hotel-lobby-full6000.b5f31901.jpg
 - `06.webp` (1600x900) — Emirates Developments official marketing materials hub (renders, Nov 2026): interior-int-living-dining-sea-view-full6000.58f10cfc.jpg
 
-## al-deem-townhomes
-
-Project: Al Deem Townhomes (Aldar)
-
-- `card.webp` (800x500) — crop of `01.webp`
-- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI01_StreetView 3BR-TH_02.jpg
-- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI02_StreetView 4BR-TH_02.jpg
-- `03.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI07_BackYard 3BR_02.jpg
-- `04.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI34_GreenArea_02.jpg
-- `05.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI12_Living&Dining 3BR-TH_02.jpg
-- `06.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Balghaiylam05_CGI15_Kitchen 3BR-TH_02.jpg
-
 ## gardenia
 
 Project: Gardenia Bay (Aldar)
@@ -543,9 +531,6 @@ Project: Gardenia Bay (Aldar)
 - Emirates Developments — Jumeirah Residences Al Maryah Island (official project page) — https://emiratesdevelopments.com/community/jumeirah-residence/
 - Emirates Developments — Jumeirah Residences launch event, 28 Jan 2026 — https://emiratesdevelopments.com/event/jumeirah-residences-al-maryah-island-official-launch-event/
 - Emirates Developments — Hilton Residences Al Raha (official project page) — https://emiratesdevelopments.com/community/hilton-residences-al-raha/
-- Aldar — Al Deem Townhomes factsheet (official sales material shared by Aldar, Nov 2026; not published online) — https://www.aldar.com/properties/en/communities
-- Aldar — Al Deem Townhomes sell-out news, 15 Sep 2025 (official) — https://www.aldar.com/en/news-and-media/aldar-sells-out-al-deem-townhomes-to-uae-nationals
-- Aldar — Al Deem Townhomes launch press release, 2 Sep 2025 (official) — https://www.aldar.com/en/news-and-media/aldar-launches-al-deem-townhomes
 - Aldar — Gardenia Bay (official project page) — https://www.aldar.com/properties/en/gardeniabay
 - ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF) — https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf
 - Forbes — Yas Island and the planned Disney park, 13 Aug 2026 — https://www.forbes.com/sites/carolinereid/2026/08/13/revealed-the-worlds-closest-residential-complex-to-a-disney-theme-park/
