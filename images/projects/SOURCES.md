@@ -90,3 +90,155 @@ Page: Bloom Holding — https://bloomholding.com/what-we-do/properties/bloom-liv
 - `04.webp` (1600x900) — https://bloomholding.com/application/files/cache/thumbnails/635f5302a30938445fea5beb4fca5d02.jpg
 - `05.webp` (1600x900) — https://bloomholding.com/application/files/cache/thumbnails/dc72050d43915a4a0dfd477e1afbb773.jpg
 - `06.webp` (1070x660) — https://bloomholding.com/application/files/cache/thumbnails/890b46026d07a4185e5fea458e58d20b.jpg
+
+# Dubai projects (added 29 Nov 2026)
+
+Images: official developer renders only (Emaar, Sobha Realty), downloaded from the developer's own site or CDN and converted to WebP with PIL (max 1600 px wide). Files are named `<slug>-N.webp`. Same rights caveat as above: no licence obtained; get written permission from the developer before wider use. No agency photos.
+
+## valia
+
+Page: Emaar — Valia (official) — https://www.emaar.com/en/properties/valia-at-dubai-creek-harbour
+
+- `valia-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/HERO_1620_X832_1_19ed3b4185_prod.jpg
+- `valia-2.webp` (1024x768) — https://uae-cms.emaar.com/uploads/PRO_EXT_1_d64719e9a4_prod.jpg
+- `valia-3.webp` (1024x768) — https://uae-cms.emaar.com/uploads/PRO_EXT_3_3aba547efe_prod.jpg
+- `valia-4.webp` (1024x768) — https://uae-cms.emaar.com/uploads/PRO_EXT_4_6ebb14a497_prod.jpg
+- `valia-5.webp` (1024x768) — https://uae-cms.emaar.com/uploads/PRO_INT_1_4311bf0219_prod.jpg
+- `valia-6.webp` (1024x768) — https://uae-cms.emaar.com/uploads/PRO_INT_2_ddc1cdfcaf_prod.jpg
+
+## creek-bay
+
+Page: Emaar — Creek Bay (official) — https://www.emaar.com/en/properties/creek-bay-at-dubai-creek-harbour
+
+- `creek-bay-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/427104_property_Hero_Image_9fa0ef5983_prod.jpg
+- `creek-bay-2.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427113_exterior_0_a6cffd7b37_prod.jpg
+- `creek-bay-3.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427116_exterior_1_f8de01990d_prod.jpg
+- `creek-bay-4.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427119_exterior_2_fb171c6773_prod.jpg
+- `creek-bay-5.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427122_interior_0_9c98a07352_prod.jpg
+- `creek-bay-6.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427125_interior_1_5e25aa7c86_prod.jpg
+
+## creek-haven
+
+Page: Emaar — Creek Haven (official) — https://www.emaar.com/en/properties/creek-haven-at-dubai-creek-harbour
+
+- `creek-haven-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/427353_property_Hero_Image_610e16fccf_prod.jpg
+- `creek-haven-2.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427332_exterior_0_432725ffeb_prod.jpg
+- `creek-haven-3.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427335_exterior_1_bb3867024f_prod.jpg
+- `creek-haven-4.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427323_interior_0_0052c7ca75_prod.jpg
+- `creek-haven-5.webp` (1024x768) — https://uae-cms.emaar.com/uploads/427326_interior_1_c063130a98_prod.jpg
+
+## avarra-by-palace
+
+Page: Emaar — Avarra by Palace (official) — https://www.emaar.com/en/properties/avarra-by-palace-at-business-bay
+
+- `avarra-by-palace-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/428137_property_Hero_Image_2fa5947374_prod.jpg
+- `avarra-by-palace-2.webp` (1024x768) — https://uae-cms.emaar.com/uploads/428155_exterior_0_9216475bbd_prod.jpg
+- `avarra-by-palace-3.webp` (1024x768) — https://uae-cms.emaar.com/uploads/428158_exterior_1_f0e2cd846c_prod.jpg
+- `avarra-by-palace-4.webp` (1024x768) — https://uae-cms.emaar.com/uploads/428161_exterior_2_82e3f9d9bd_prod.jpg
+- `avarra-by-palace-5.webp` (1024x768) — https://uae-cms.emaar.com/uploads/428167_interior_0_6f552c611f_prod.jpg
+
+## marina-cove
+
+Page: Emaar — Marina Cove (official) — https://www.emaar.com/en/properties/marina-cove-at-dubai-marina
+
+- `marina-cove-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/393399_hero_slide_0_072b25c31d_prod.jpg
+- `marina-cove-2.webp` (1024x768) — https://uae-cms.emaar.com/uploads/393336_exterior_0_7116c47e82_prod.jpg
+- `marina-cove-3.webp` (1024x768) — https://uae-cms.emaar.com/uploads/393345_exterior_1_3e8f72862f_prod.jpg
+- `marina-cove-4.webp` (1024x768) — https://uae-cms.emaar.com/uploads/393354_exterior_2_46da0eeabd_prod.jpg
+- `marina-cove-5.webp` (1024x768) — https://uae-cms.emaar.com/uploads/393372_interior_0_23e13ff74d_prod.jpg
+- `marina-cove-6.webp` (1024x768) — https://uae-cms.emaar.com/uploads/393381_interior_1_083dc76a1d_prod.jpg
+
+## terra-woods
+
+Page: Emaar — Terra Woods (official) — https://www.emaar.com/en/properties/terra-woods-at-expo-living
+
+- `terra-woods-1.webp` (1600x821) — https://uae-cms.emaar.com/uploads/HERO_1620_X832_1_3_f1d65d83fa_prod.jpg
+- `terra-woods-2.webp` (670x500) — https://uae-cms.emaar.com/uploads/PRO_EXT_1_2_670x500_27dbb92df0_prod.jpg
+- `terra-woods-3.webp` (670x500) — https://uae-cms.emaar.com/uploads/PRO_EXT_2_2_670x500_7191d11f7d_prod.jpg
+- `terra-woods-4.webp` (670x500) — https://uae-cms.emaar.com/uploads/PRO_EXT_3_2_670x500_495226717c_prod.jpg
+- `terra-woods-5.webp` (670x500) — https://uae-cms.emaar.com/uploads/PRO_INT_1_2_670x500_6a988a198d_prod.jpg
+
+## sobha-seahaven
+
+Page: Sobha Realty — Sobha SeaHaven (official) — https://sobharealty.com/properties-in-dubai/sobha-seahaven
+
+- `sobha-seahaven-1.webp` (1600x686) — https://sobharealty.com/sites/default/files/2024-11/Sobha%20Seaheaven.jpg
+- `sobha-seahaven-2.webp` (1600x966) — https://sobharealty.com/sites/default/files/styles/webp/public/2024-07/Mask%20Group%2015327.jpg.webp
+- `sobha-seahaven-3.webp` (744x548) — https://sobharealty.com/sites/default/files/styles/webp/public/2024-07/Mask%20Group%2015380_7.jpg.webp
+- `sobha-seahaven-4.webp` (744x548) — https://sobharealty.com/sites/default/files/styles/webp/public/2024-07/Mask%20Group%2015381_6.jpg.webp
+- `sobha-seahaven-5.webp` (744x548) — https://sobharealty.com/sites/default/files/styles/webp/public/2024-07/Mask%20Group%2015383_5.jpg.webp
+
+## Needs permission (no official image cleared; placeholder shown)
+
+- PASSO (BEYOND) — placeholder marked "Photo needs permission"
+- Palm Beach Towers (Nakheel) — placeholder marked "Photo needs permission"
+- Como Residences (Nakheel) — placeholder marked "Photo needs permission"
+- Sky Level 1 (Object 1) — placeholder marked "Photo needs permission"
+- Serenz (Danube Properties) — placeholder marked "Photo needs permission"
+- Binghatti Etherea (Binghatti) — placeholder marked "Photo needs permission"
+- Lawncrest (Zimaya Properties) — placeholder marked "Photo needs permission"
+- Floarea Lakes (Mashriq Elite) — placeholder marked "Photo needs permission"
+- Golf Terrace Residences (ASAK) — placeholder marked "Photo needs permission"
+- Area cards for JVC, Dubai Production City and Palm Jumeirah use a placeholder for the same reason.
+- The Downtown area card reuses the site's existing One Residence image (`/img/opt/projects_html/one.jpg.webp`); it predates this work, so confirm its rights.
+
+# Dubai data sources (checked 28–29 Nov 2026)
+
+Area sale prices: DXB Interact bed-type pages, which publish median prices from recent Dubai Land Department transactions per building. The "typical" area figure on each guide is our estimate: the median of the building medians listed for that area. Average rents and area transaction totals are not on DXB Interact's public pages (they load inside its app), so rent is TBC.
+
+- Dubai Livin — Emaar new launches — https://www.dubailivin.com/emaar-new-launches/
+- offplan.ae — Valia — https://offplan.ae/projects/valia
+- Emaar — Valia (official) — https://www.emaar.com/en/properties/valia-at-dubai-creek-harbour
+- Emaar — Creek Bay (official) — https://www.emaar.com/en/properties/creek-bay-at-dubai-creek-harbour
+- Emaar — Creek Haven (official) — https://www.emaar.com/en/properties/creek-haven-at-dubai-creek-harbour
+- Emaar — Avarra by Palace (official) — https://www.emaar.com/en/properties/avarra-by-palace-at-business-bay
+- Emaar — Marina Cove (official) — https://www.emaar.com/en/properties/marina-cove-at-dubai-marina
+- Emaar — Terra Woods (official) — https://www.emaar.com/en/properties/terra-woods-at-expo-living
+- Allsopp & Allsopp — Creek Bay — https://www.allsoppandallsopp.com/dubai/buyers/off-plan/creek-bay-by-emaar
+- Allsopp & Allsopp — Creek Haven — https://www.allsoppandallsopp.com/dubai/buyers/off-plan/creek-haven
+- Luxury Located — Emaar payment plans — https://luxurylocated.com/off-plan/developer/emaar/payment-plans
+- Property Finder — Avarra by Palace — https://www.propertyfinder.ae/en/new-projects/emaar-properties/avarra-by-palace
+- Propsearch — Avarra by Palace — https://propsearch.ae/dubai/avarra-by-palace
+- SAF Capital — Dubai Marina new projects — https://safcapital.ae/new-projects/dubai-marina
+- ALP Real Estate — Dubai Marina off-plan — https://alprealestate.com/dubai-marina/offplan-projects
+- Sobha Realty — Sobha SeaHaven (official) — https://sobharealty.com/properties-in-dubai/sobha-seahaven
+- BEYOND — PASSO launch article, 31 Jul 2025 (official) — https://beyonddevelopments.ae/featured-article/passo/
+- Propsearch — Passo by Beyond — https://propsearch.ae/dubai/passo-by-beyond
+- Mehar Properties — Palm Beach Towers — https://www.meharproperties.ae/off-plan/palm-beach-towers
+- Haven Homes — Palm Jumeirah new projects — https://havenhomesuae.com/en/new-projects/dubai/palm-jumeirah/
+- Found Group — new launches in JVC — https://foundgroup.ae/new-launches/in/jumeirah-village-circle
+- Found Group — new launches in Dubai Production City — https://foundgroup.ae/new-launches/in/dubai-production-city
+- Found Group — Floarea Lakes, checked 29 Nov 2026 — https://foundgroup.ae/new-launches/floarea-lakes-ref-op-1821
+- Found Group — Golf Terrace Residences, checked 29 Nov 2026 — https://foundgroup.ae/new-launches/golf-terrace-residences-ref-op-0016
+- Found Group — Sky Level 1, prices checked 29 Nov 2026 — https://foundgroup.ae/new-launches/sky-level-1-ref-op-2027
+- Found Group — Serenz, prices checked 29 Nov 2026 — https://foundgroup.ae/new-launches/serenz-ref-op-1818
+- Found Group — Binghatti Etherea, prices checked 29 Nov 2026 — https://foundgroup.ae/new-launches/binghatti-etherea-ref-op-1820
+- Found Group — Lawncrest, prices checked 29 Nov 2026 — https://foundgroup.ae/new-launches/lawncrest-ref-op-2116
+- Danube Properties — Serenz (official) — https://www.danubeproperties.com/serenz
+- Off Plan Insider — Dubai areas and districts tracker, Nov 2026 — https://offplaninsider.com/guides/dubai-areas-and-districts/
+- Nakheel — Jumeirah Village Circle (official) — https://www.nakheel.com/en/developments/nakheel-projects/jumeirahvillagecircle
+- Baron & Baron — JVC area guide — https://baronandbaron.ae/area-guide-jumeirah-village-circle/
+- Property Index — Dubai Production City — https://www.propertyindex.ae/dubai/dubai-production-city-impz
+- Property Finder — Dubai Production City area insights — https://www.propertyfinder.ae/en/area-insights/dubai/dubai-production-city-impz
+- Gilded Chauffeur — DXB to Palm, Marina and Downtown, 5 Nov 2026 — https://gildedchauffeur.com/blog/how-long-from-dubai-airport-to-palm-marina-downtown
+- Time Out Dubai — moving to Dubai Marina, 25 Jul 2023 — https://www.timeoutdubai.com/moving-to-dubai/dubai-marina
+- Tour Transfer — Palm Jumeirah transfer guide, 26 Sep 2026 — https://tourtransfer.ae/blog/palm-jumeirah-hotels-transfer-guide/
+- Emaar — Dubai Creek Harbour guide, 20 Jan 2025 (official) — https://www.emaar.com/en/blog/dubai-creek-harbour-guide
+- Nick Hyland — Dubai Creek Harbour, 22 Oct 2026 — https://nickhyland.co.uk/areas/dubai-creek-harbour/
+- Expo City Dubai (official) — https://www.expocity.com/home-v1
+- DXB Interact — 1-bed apartment prices in Jumeirah Village Circle (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-jumeirah-village-circle
+- DXB Interact — 2-bed apartment prices in Jumeirah Village Circle (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-jumeirah-village-circle
+- DXB Interact — 1-bed apartment prices in Dubai Production City (IMPZ) (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-dubai-production-city-impz
+- DXB Interact — 2-bed apartment prices in Dubai Production City (IMPZ) (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-dubai-production-city-impz
+- DXB Interact — 1-bed apartment prices in Downtown Dubai (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-downtown-dubai
+- DXB Interact — 2-bed apartment prices in Downtown Dubai (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-downtown-dubai
+- DXB Interact — 1-bed apartment prices in Business Bay (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-business-bay
+- DXB Interact — 2-bed apartment prices in Business Bay (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-business-bay
+- DXB Interact — 1-bed apartment prices in Dubai Creek Harbour (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-dubai-creek-harbour
+- DXB Interact — 2-bed apartment prices in Dubai Creek Harbour (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-dubai-creek-harbour
+- DXB Interact — 1-bed apartment prices in Dubai Marina (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-dubai-marina
+- DXB Interact — 2-bed apartment prices in Dubai Marina (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-dubai-marina
+- DXB Interact — 1-bed apartment prices in Palm Jumeirah (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-palm-jumeirah
+- DXB Interact — 2-bed apartment prices in Palm Jumeirah (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-palm-jumeirah
+- DXB Interact — 1-bed apartment prices in Expo City (DLD transactions, building medians) — https://dxbinteract.com/1-bed-apartment-for-sale-prices-in-expo-city
+- DXB Interact — 2-bed apartment prices in Expo City (DLD transactions, building medians) — https://dxbinteract.com/2-bed-apartment-for-sale-prices-in-expo-city

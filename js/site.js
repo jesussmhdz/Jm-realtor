@@ -139,13 +139,14 @@
       [/^(.+) · off plan · Launch (.+)$/, "$1 · sobre plano · Lanzamiento en $2"],
       [/^(.+) · off plan$/, "$1 · sobre plano"],
       [/^(.+) · ready$/, "$1 · lista"],
-      [/^(.+) · resale$/, "$1 · reventa"],
       [/^(.+) — photo (\d+) of (\d+)$/, "$1 — foto $2 de $3"],
       [/^(.+) photos$/, "Fotos de $1"],
       [/^(\d+) of (\d+)$/, "$1 de $2"],
       [/^Show photo (\d+)$/, "Mostrar foto $1"],
       [/^See all (\d+) projects →$/, "Ver los $1 proyectos →"],
       [/^See the project →$/, "Ver el proyecto →"],
+      [/^AED ([\d,]+)\/sq ft · (\d+) units recorded$/, "AED $1/pie² · $2 unidades registradas"],
+      [/^Best for: (.+)$/, "Ideal para: $1"],
       [/^AED (\d+)\.(\d+) million$/, "AED $1,$2 millones"],
       [/^AED (\d+) million$/, "AED $1 millones"]
     ];

@@ -909,6 +909,19 @@ dialog p { color: var(--muted); }
   .area-card__body span { font-size: 0.8rem; }
 }
 
+/* Dubai area cards: key-facts strip, "Best for" line and no-image placeholder (reuses .area-card from the Abu Dhabi work). */
+.area-card--facts { min-height: 300px; }
+.area-card__body .area-card__best { color: #f4efe8; font-weight: 600; font-size: 0.86rem; }
+.area-card__body .area-card__facts { font-size: 0.8rem; color: rgba(244, 239, 232, 0.8); border-top: 1px solid rgba(244, 239, 232, 0.22); padding-top: 6px; margin-top: 2px; }
+.area-card__facts b { color: var(--gold-2); font-weight: 700; }
+.area-card--noimg { background: linear-gradient(160deg, rgba(200, 146, 90, 0.35), rgba(14, 17, 22, 0.9) 70%), #1a1f27; }
+.area-card__ph { position: absolute; top: 14px; right: 14px; z-index: 1; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: rgba(244, 239, 232, 0.75); border: 1px dashed rgba(244, 239, 232, 0.4); border-radius: 999px; padding: 3px 10px; }
+.area-best { margin: 4px 0 0; }
+.ph-permission strong { font-size: 1.05rem; }
+.crumbs { margin: 0 0 8px; font-size: 0.9rem; }
+.crumbs a { color: var(--gold-2); text-decoration: none; }
+.area-card--facts { display: flex; flex-direction: column; justify-content: flex-end; min-height: 330px; }
+.area-card--facts .area-card__body { position: relative; inset: auto; padding-top: 48px; }
 /* Market statistics: headline figure cards, ranked bars and source pills (layout idea only). */
 .market .stat-head { margin-bottom: 26px; }
 .market .stat-head.sub { margin: 52px 0 22px; }
