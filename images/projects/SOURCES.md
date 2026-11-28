@@ -6,30 +6,44 @@ Rights: these are the developers' marketing renders. They are used to present th
 
 ## sei-saadiyat
 
-Page: Aldar — https://www.aldar.com/properties/en/seisaadiyat
+Project: Sei Saadiyat (Aldar)
 
-- `01.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_7_desktop.webp
-- `02.webp` (1396x1736) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_properties_carousel_1.webp
-- `03.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_1_desktop.webp
-- `04.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_2_desktop.webp
-- `05.webp` (1396x1736) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_properties_carousel_4.webp
-- `06.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_8_desktop.webp
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x899) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): JACOBS_SeiSaadiyat01_CGI01_07.jpg
+- `02.webp` (1600x899) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): JACOBS_SeiSaadiyat01_CGI02_05.jpg
+- `03.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_7_desktop.webp
+- `04.webp` (1396x1736) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_properties_carousel_1.webp
+- `05.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_1_desktop.webp
+- `06.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-seisaadiyat/sei_saadiyat_specification_slide_2_desktop.webp
 
 ## talay-saadiyat
 
-Page: Aldar — https://www.aldar.com/properties/en/talay
+Project: Talay and Talay Beach (Aldar)
 
-- `01.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_1_desktop.webp
-- `02.webp` (1600x703) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_inspired_3_desktop.webp
-- `03.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_4_desktop.webp
-- `04.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_2_desktop.webp
-- `05.webp` (1600x703) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_inspired_2_desktop.webp
-- `06.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_3_desktop.webp
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_SMDTalay01_CGI03_06.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_SMDTalay01_CGI12_03.jpg
+- `03.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_1_desktop.webp
+- `04.webp` (1600x703) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_inspired_3_desktop.webp
+- `05.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_4_desktop.webp
+- `06.webp` (1600x845) — https://asset.aldar.com/damascus/launch/mp-talay/talay_marsa_al_sadiyat_service_slide_2_desktop.webp
+
+## baccarat-saadiyat
+
+Project: Baccarat Residences Saadiyat (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x762) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_welcome_slide_2.webp
+- `02.webp` (1600x884) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_architecture_banner.webp
+- `03.webp` (1600x762) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_welcome_slide_1.webp
+- `04.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_story_banner.webp
+- `05.webp` (1600x1347) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_specification_service_carte_2.webp
 
 ## yas-riva-reserve
 
-Page: Aldar — https://www.aldar.com/properties/en/yasrivareserve
+Project: Yas Riva Reserve (Aldar)
 
+- `card.webp` (800x500) — crop of `01.webp`
 - `01.webp` (1600x773) — https://asset.aldar.com/damascus/launch/mp-yas-riva-reserve/yas_riva_reserve_private_home_theme_desktop.webp
 - `02.webp` (1600x773) — https://asset.aldar.com/damascus/launch/mp-yas-riva-reserve/yas_riva_reserve_gallery_slide_1_desktop.webp
 - `03.webp` (1600x773) — https://asset.aldar.com/damascus/launch/mp-yas-riva-reserve/yas_riva_reserve_gallery_slide_5_desktop.webp
@@ -39,40 +53,21 @@ Page: Aldar — https://www.aldar.com/properties/en/yasrivareserve
 
 ## canopies-yas-point
 
-Page: Aldar — https://www.aldar.com/properties/en/yascanopies
+Project: The Canopies at Yas Point (Aldar)
 
-- `01.webp` (1440x963) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_showcase_slide_desktop_1.webp
-- `02.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_7.webp
-- `03.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_2.webp
-- `04.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_8.webp
-- `05.webp` (1600x904) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_showcase_slide_desktop_3.webp
-- `06.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_1.webp
-
-## baccarat-saadiyat
-
-Page: Aldar — https://www.aldar.com/properties/en/baccaratresidences (files are served from an Aldar asset folder named mp-one-saadiyat / "saadiyat_one", but they appear on Aldar's official Baccarat Residences page)
-
-- `01.webp` (1600x762) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_welcome_slide_2.webp
-- `02.webp` (1600x884) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_architecture_banner.webp
-- `03.webp` (1600x762) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_welcome_slide_1.webp
-- `04.webp` (1600x900) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_story_banner.webp
-- `05.webp` (1600x1347) — https://asset.aldar.com/damascus/launch/mp-one-saadiyat/saadiyat_one_specification_service_carte_2.webp
-
-## hudayriyat-golf-estates
-
-Page: Modon — https://www.modon.com/real-estate/hudayriyat-golf-estates
-
-- `01.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-3.jpg?sfvrsn=7936c356_1
-- `02.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view.jpg?sfvrsn=88bbbae6_1
-- `03.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-5.jpg?sfvrsn=58771c5f_1
-- `04.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-4.jpg?sfvrsn=24e3ea0f_1
-- `05.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/interior/mth_modon_west-golf-townhouses_view-35_a02.jpg?sfvrsn=893d1934_1
-- `06.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/interior/mth_modon_west-golf-townhouses_view-34_a02.jpg?sfvrsn=6f5714ca_1
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_WussomBay01_CGI06_02.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_WussomBay01_CGI14_04.jpg
+- `03.webp` (1440x963) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_showcase_slide_desktop_1.webp
+- `04.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_7.webp
+- `05.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_2.webp
+- `06.webp` (1365x1700) — https://asset.aldar.com/damascus/launch/yas-canopies/canopies_gallery_slide_8.webp
 
 ## the-artery
 
-Page: IMKAN — https://www.imkan.ae/projects/makers-district/the-artery
+Project: The Artery Residences (IMKAN)
 
+- `card.webp` (800x500) — crop of `01.webp`
 - `01.webp` (1600x849) — https://www.imkan.ae/sites/default/files/2026-07/hero-bg.jpg
 - `02.webp` (1600x1158) — https://www.imkan.ae/sites/default/files/2026-07/image%208.jpg
 - `03.webp` (1600x1074) — https://www.imkan.ae/sites/default/files/2026-07/Infinity-Edge%20pool.jpg
@@ -80,16 +75,468 @@ Page: IMKAN — https://www.imkan.ae/projects/makers-district/the-artery
 - `05.webp` (1600x1600) — https://www.imkan.ae/sites/default/files/2026-07/Sky%20Gardens%20%26%20Social%20Terraces.jpg
 - `06.webp` (1600x1142) — https://www.imkan.ae/sites/default/files/2026-07/studio%20_view01_2.jpg
 
+## hudayriyat-golf-estates
+
+Project: Hudayriyat Golf Estates (Modon)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-3.jpg?sfvrsn=7936c356_1
+- `02.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view.jpg?sfvrsn=88bbbae6_1
+- `03.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-5.jpg?sfvrsn=58771c5f_1
+- `04.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/exterior/hudayriyat-golf-estates-view-4.jpg?sfvrsn=24e3ea0f_1
+- `05.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/interior/mth_modon_west-golf-townhouses_view-35_a02.jpg?sfvrsn=893d1934_1
+- `06.webp` (1080x1080) — https://www.modon.com/images/modoncorporatelibraries/real-estate/hudayriyat-golf-estate/gallery/interior/mth_modon_west-golf-townhouses_view-34_a02.jpg?sfvrsn=6f5714ca_1
+
 ## alhambra-bloom-living
 
-Page: Bloom Holding — https://bloomholding.com/what-we-do/properties/bloom-living/4-bedrooms-penthouse-alhambra (image thumbnails served by bloomholding.com)
+Project: Alhambra at Bloom Living (Bloom Holding)
 
+- `card.webp` (800x500) — crop of `01.webp`
 - `01.webp` (1070x600) — https://bloomholding.com/application/files/cache/thumbnails/99c98b6ace212c0ad6430b60bbb09516.jpg
 - `02.webp` (1070x603) — https://bloomholding.com/application/files/cache/thumbnails/5131053bd1118b68f25de3015c915379.jpg
 - `03.webp` (1070x713) — https://bloomholding.com/application/files/cache/thumbnails/5631040077b820d963df40ae190ca776.jpg
 - `04.webp` (1600x900) — https://bloomholding.com/application/files/cache/thumbnails/635f5302a30938445fea5beb4fca5d02.jpg
 - `05.webp` (1600x900) — https://bloomholding.com/application/files/cache/thumbnails/dc72050d43915a4a0dfd477e1afbb773.jpg
 - `06.webp` (1070x660) — https://bloomholding.com/application/files/cache/thumbnails/890b46026d07a4185e5fea458e58d20b.jpg
+
+## the-row-saadiyat
+
+Project: The Row Saadiyat (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 01.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 02.jpg
+- `03.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/therow_saadiyat_banner.webp/Zz0wYzFjNGJmNGMwODUxMWYwYjBmMmM2OGVjZmY1OTU5Nw==
+- `04.webp` (1600x670) — https://images4.cmp.optimizely.com/assets/therow_saadiyat_about_theme.webp/Zz0wYzA4Mjc1MGMwODUxMWYwOGVkOGM2OGVjZmY1OTU5Nw==
+- `05.webp` (1200x785) — https://images1.cmp.optimizely.com/assets/therow_saadiyat_aminites_banner.webp/Zz0wOTQ2ZjdhOGMwODUxMWYwOWQ5OTVhMWE1NzZiZTMyNA==
+- `06.webp` (1200x674) — https://images2.cmp.optimizely.com/assets/therow_saadiyat_location_banner.webp/Zz0wOTg5MWNjOGMwODUxMWYwYTY1ZTFlOGQwZWFlYjhjNQ==
+
+## manarat-living-3
+
+Project: Manarat Living III (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): UA_NYL01_CGI08_01_10k.jpg
+- `02.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/manarat_living_banner1.webp/Zz03ZjVhYmIxNGNjNWIxMWYwODM5OWQ2OGNkZTA0OWQ1Zg==
+- `03.webp` (1600x875) — https://images3.cmp.optimizely.com/assets/virtual_tour.webp/Zz03YjRkZWY2NGNjNWIxMWYwOGZkZTM2MDc4NmJkMjRlNg==
+- `04.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/manarat_living_banner3.webp/Zz03NjkxMTAyOGNjNWIxMWYwYmNmNjBhOGIxZTJjYmY0Zg==
+- `05.webp` (1600x900) — https://images3.cmp.optimizely.com/assets/manarat_living_banner2.webp/Zz03NjZjMjc2OGNjNWIxMWYwOWNhOWRhNWFjYjE5ZjE3ZQ==
+- `06.webp` (1080x608) — https://images3.cmp.optimizely.com/assets/manarat_living_home2.webp/Zz04M2I0YzE0NmNjNWIxMWYwOTI3MTM2MDc4NmJkMjRlNg==
+
+## waldorf-astoria-yas
+
+Project: Waldorf Astoria Residences Yas Island (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_WaldorfAstoria01_CGI01_08_16K.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_WaldorfAstoria01_CGI06_08a_12k.jpg
+- `03.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_WaldorfAstoria01_CGI12_09_16K.jpg
+- `04.webp` (1600x874) — https://images4.cmp.optimizely.com/assets/backdrop_carousel_desktop_2.webp/Zz0xYjJmZGY0OGJiYTMxMWYwYjZiNWZhZTRkZDQ3ZTU2Yg==
+- `05.webp` (750x402) — https://images2.cmp.optimizely.com/assets/registration_theme_desktop.webp/Zz0xN2M0Mzg5MGJiYTMxMWYwOWU4ZjkyYTQ4ZmQ0MmM0MQ==
+- `06.webp` (1600x874) — https://images1.cmp.optimizely.com/assets/backdrop_carousel_desktop_3.webp/Zz0xYjA1YzdkYWJiYTMxMWYwOGVlYWFlZjdlZTc0YTJhNA==
+
+## mandarin-oriental-saadiyat
+
+Project: Mandarin Oriental Residences Saadiyat (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): BIG_SAADIYAT FOUNTAINS II_VIEW 01_8K.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): BIG_SAADIYAT FOUNTAINS II_VIEW 03_8K.jpg
+- `03.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/big_saadiyat-fountains-ii_view-04_8k.webp/Zz1hMjMxMjYzOGJhZDAxMWYwOTMxOGFlMmQ4ODc3MDE4MQ==
+- `04.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/big_saadiyat-fountains-ii_view-03_8k.webp/Zz1hMjIyMzVhNmJhZDAxMWYwODk4YzkyMWY3ZTFjNmY2NQ==
+- `05.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/big_saadiyat-fountains-ii_view-01_8k.webp/Zz1hMjIzNDM1NmJhZDAxMWYwYjBjZmFlMmQ4ODc3MDE4MQ==
+- `06.webp` (1600x721) — https://images2.cmp.optimizely.com/assets/view-06.webp/Zz1hNDJiZGExZWJhZDAxMWYwODg5MTkyMWY3ZTFjNmY2NQ==
+
+## mamsha-garden
+
+Project: Mamsha Gardens (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): V10-final.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): V11.jpg
+- `03.webp` (1600x901) — https://images2.cmp.optimizely.com/assets/v12-final.webp/Zz00ZjExOGJmNGJhNDUxMWYwYTMwOGFlMmQ4ODc3MDE4MQ==
+- `04.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/v11.webp/Zz01OTY0ZjZjOGJhNDQxMWYwYTMwOGFlMmQ4ODc3MDE4MQ==
+- `05.webp` (828x466) — https://images3.cmp.optimizely.com/assets/v9-final-no-people.webp/Zz1jOWU2ZmJmMmJhNDUxMWYwYjNjZmM2OWU5ZGQ1ZTgxMg==
+- `06.webp` (1600x1200) — https://images2.cmp.optimizely.com/assets/v1a-final.webp/Zz01OTE0MWE0NmJhNDQxMWYwYWRiYzQ2MmQ2Zjg5MDYwOQ==
+
+## mamsha-palm
+
+Project: Mamsha Palm (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x901) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): KOICHI TAKADA_MAMSHA BUILDING_SAADIYAT_VIEW 01_NO PEOPLE_8K_300DPI.jpg
+- `02.webp` (1600x899) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): KOICHI TAKADA_MAMSHA BUILDING_SAADIYAT_VIEW 05_NO PEOPLE.jpg
+- `03.webp` (1441x982) — https://images4.cmp.optimizely.com/assets/mm-launch_banner_02.webp/Zz1lYTQ4Y2Y4NGJmYjcxMWYwODVjMjFlNzYzNzA3ZmMxYg==
+- `04.webp` (1441x981) — https://images2.cmp.optimizely.com/assets/mm-launch_banner_03.webp/Zz1kY2M0ZjczYWNjNjgxMWYwYjFkM2M2MjliYWFlMDNiNQ==
+- `05.webp` (1440x981) — https://images2.cmp.optimizely.com/assets/mm-launch_banner_04.webp/Zz1lODFlYWUyY2JmYjcxMWYwYTI0NjFlOGQwZWFlYjhjNQ==
+- `06.webp` (1600x1067) — https://images4.cmp.optimizely.com/assets/4300_palm-residence_amenities_cold-plunge_draft-03_tg.webp/Zz1kZTM5N2I5YWNjNjgxMWYwYjJlM2Q2OGNkZTA0OWQ1Zg==
+
+## the-arthouse
+
+Project: The Arthouse (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1200x675) — https://images4.cmp.optimizely.com/assets/cgi06_hummingbird_7k_retouched.webp/Zz03MjJlNzRiMmJlYzMxMWYwYjcyMGJhZWE5YmQ2OWM1Zg==
+- `02.webp` (1600x1362) — https://images4.cmp.optimizely.com/assets/cgi12_areal_10k_retouched_r02.webp/Zz03NzI1NzllOGJlYzMxMWYwYjE4ZWM2OGVjZmY1OTU5Nw==
+- `03.webp` (1600x1145) — https://images1.cmp.optimizely.com/assets/4317_grove_residences_int_livingroom-warm_draft-final_gb_2.webp/Zz03MjQ0ZTdiMGJlYzMxMWYwYmVjNDNlYjZiMmUxZWJkMA==
+- `04.webp` (1200x674) — https://images4.cmp.optimizely.com/assets/08_masterplan-aerial-daylight.webp/Zz03NjVhYzAxOGJlYzMxMWYwYjcyMGJhZWE5YmQ2OWM1Zg==
+- `05.webp` (1200x1120) — https://images4.cmp.optimizely.com/assets/lobby-1-gigapixel-standard-scale-4_00x.webp/Zz03MjY4OGQ5NmJlYzMxMWYwYTY4MmJhZWE5YmQ2OWM1Zg==
+- `06.webp` (1200x870) — https://images1.cmp.optimizely.com/assets/4317_grove_residences_int_warm_draft-final_gb_.webp/Zz03NTM5YzIxYWJlYzMxMWYwYWZiZjNlYjZiMmUxZWJkMA==
+
+## nouran-living
+
+Project: Nouran Living (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (780x557) — https://images2.cmp.optimizely.com/assets/nouran1.webp/Zz1hMDA1MDBlOGJlMmExMWYwYTI0NjFlOGQwZWFlYjhjNQ==
+- `02.webp` (760x543) — https://images4.cmp.optimizely.com/assets/nouran4.webp/Zz05ZWNjZjI4YWJlMmExMWYwYmIzNTFlNzYzNzA3ZmMxYg==
+- `03.webp` (760x543) — https://images4.cmp.optimizely.com/assets/nouran2.webp/Zz05ZTQxMTllYWJlMmExMWYwYmMxMzFlNzYzNzA3ZmMxYg==
+- `04.webp` (780x557) — https://images2.cmp.optimizely.com/assets/nouran5.webp/Zz05ZDg1Y2M1OGJlMmExMWYwOTY3NzFlOGQwZWFlYjhjNQ==
+- `05.webp` (760x543) — https://images2.cmp.optimizely.com/assets/nouran3.webp/Zz05ZTViZTg0Y2JlMmExMWYwYTA3YzFlOGQwZWFlYjhjNQ==
+- `06.webp` (780x439) — https://images1.cmp.optimizely.com/assets/nouran6.webp/Zz05ZGZhMGQ1MmJlMmExMWYwODk2ZDVhMWE1NzZiZTMyNA==
+
+## the-source-terraces
+
+Project: The Source Terraces (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/BIG_THE-20GROOVE-20II_VIEW-2008B.jpg/Zz1jZWViODQwMGQ4YTAxMWYwYTE0MmUyNTk4MDg4ODc5Mw==
+- `02.webp` (1600x892) — https://images2.cmp.optimizely.com/assets/BIG_THE-20GROOVE-20II_VIEW-2008A.jpg/Zz1jZTdlOWRjMmQ4YTAxMWYwOWY1MmZhZTBiMDA4ODBjOQ==
+- `03.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/4291_GS_Int_Plot-202_Amenities_Spa_GB.jpg/Zz1jYzI3OTVlY2Q4YTAxMWYwYTNlOWU2NzRkNzE3NDE3Yg==
+- `04.webp` (1600x903) — https://images4.cmp.optimizely.com/assets/4291_GS_Int_Plot-202-20Apartment_Living_Light-20scheme_TM.jpg/Zz1jYTRjYmMwY2Q4YTAxMWYwYTE0MmUyNTk4MDg4ODc5Mw==
+- `05.webp` (1600x944) — https://images4.cmp.optimizely.com/assets/4291_GS_Int_Plot-202_Amenities_Squash-20Court_GB.jpg/Zz1jZGVjMjY2OGQ4YTAxMWYwYTYxZWUyNTk4MDg4ODc5Mw==
+- `06.webp` (1346x1080) — https://images2.cmp.optimizely.com/assets/4291_GS_Int_Plot-202-20Apartment_Bathroom_Dark-20scheme_MS.jpg/Zz1jNzk4MjhmY2Q4YTAxMWYwOGU1YWZhZTBiMDA4ODBjOQ==
+
+## the-source-2
+
+Project: The Source II (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1200x675) — https://images1.cmp.optimizely.com/assets/atkins_thegroveplot04_cgi01_aerialview-src2-2.webp/Zz1lYWNlZGU2Y2JlZWExMWYwOGVmNDNlYjZiMmUxZWJkMA==
+- `02.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/aldar_wellness01_cgi05_rooftopzengarden-src2-1.webp/Zz1lYjVhZGI5Y2JlZWExMWYwYmMxMzFlNzYzNzA3ZmMxYg==
+- `03.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/secondaryimage.webp/Zz0zZTQ0MmJlNmQxYmIxMWYwOGI5NDQyOThlNmFjZGQ5ZA==
+- `04.webp` (1200x675) — https://images1.cmp.optimizely.com/assets/atkins_thegroveplot04_cgi02_maindropoff-src2-3.webp/Zz1lOTNkZjUzOGJlZWExMWYwYWRhYTVhMWE1NzZiZTMyNA==
+- `05.webp` (1600x900) — https://images3.cmp.optimizely.com/assets/primaryimage.jpg/Zz0zZDU1M2E5MGQxYmIxMWYwYWZmMDJhZTM3NGMzMDEwZQ==
+- `06.webp` (1600x900) — https://images1.cmp.optimizely.com/assets/the-source-ii_front_image.webp/Zz1lZGEyYWQwOGJlZWExMWYwYmVjNDNlYjZiMmUxZWJkMA==
+
+## nobu-residences-saadiyat
+
+Project: Nobu Residences Abu Dhabi (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x899) — https://images3.cmp.optimizely.com/assets/carousel-image1.jpg/Zz02OTZmZjRkNGRhNWUxMWYwYjI1ODJlMzQyMjY4MTI4YQ==
+- `02.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/Nobu+Residences+Abu+Dhabi__Front_Image.jpg/Zz1mY2E2Mjg0NGNmMGIxMWYwYjFkMjYyY2QzZmUwNWEwMQ==
+- `03.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/carousel-image3.jpg/Zz02YTBjNWI2Y2RhNWUxMWYwOThhM2EyNDI3YmIwM2ZjOQ==
+
+## saadiyat-lagoons
+
+Project: Saadiyat Lagoons (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x899) — https://images4.cmp.optimizely.com/assets/3--z1-v6_streetscape-view_2-alghaf-1.webp/Zz1lNzNkYTRhNmMwNjkxMWYwYjE4ZWM2OGVjZmY1OTU5Nw==
+- `02.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/saadiyat-lagoons---al-ghaf_front_image.webp/Zz1lNGU3OTg1NmMwNjkxMWYwOTA3NmM2OGVjZmY1OTU5Nw==
+- `03.webp` (1200x675) — https://images4.cmp.optimizely.com/assets/_saadiyatlagoons_s130_ext_cyclepath-alghaf-3.webp/Zz1lM2UwMTdkMGMwNjkxMWYwYjBmMmM2OGVjZmY1OTU5Nw==
+- `04.webp` (1200x675) — https://images4.cmp.optimizely.com/assets/ald2607_saadiyatlagoons_s080__5k_grade-alghaf-2.webp/Zz1lNGZmYzQxY2MwNjkxMWYwODc2YTFlNzYzNzA3ZmMxYg==
+- `05.webp` (828x466) — https://images2.cmp.optimizely.com/assets/saadiyatlagoons_m380_ext_playground-alsaidr2-1.webp/Zz1lMmQ1YjY3ZWMwNjkxMWYwYTY1ZTFlOGQwZWFlYjhjNQ==
+- `06.webp` (1200x1500) — https://images2.cmp.optimizely.com/assets/saadiyatlagoons_skatepark__opt3__5k_grade-alghaf-4.webp/Zz1lNDczZjNkOGMwNjkxMWYwYWIwZjFlOGQwZWFlYjhjNQ==
+
+## yas-acres-orchids
+
+Project: The Orchids at Yas Acres (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1000) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 6 plex Front Rev_Final (1).jpg
+- `02.webp` (1600x888) — https://images4.cmp.optimizely.com/assets/4+plex+Rev+02_Final.jpg/Zz0zNjE4Yjg4NDZlMjcxMWYxODFjM2Q2MGQxNjg0NmYwYg==
+- `03.webp` (1600x1205) — https://images4.cmp.optimizely.com/assets/4462_YAS+ACERS+ORCHIDS_BEDROOM_LIGHT_SCHEME_DRAFT_002+ABE.jpg/Zz0zNjEyYWQyYzZlMjcxMWYxOGUzNzdhMTlmYWNiMDc1Mw==
+- `04.webp` (750x469) — https://images1.cmp.optimizely.com/assets/6+plex+Front+Rev_Final+3+1+1.png/Zz1jMzQ4ZDZhMDZiYzgxMWYxOGIxMDE2YTc5ZDViYTY0OA==
+- `05.webp` (1600x888) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 4 plex Rev 02_Final.jpg
+- `06.webp` (1600x874) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 4462_YAS ACERS ORCHIDS_KITCHEN_DARK_SCHEME_DRAFT_002_TG.jpg
+
+## yas-park-place
+
+Project: Yas Park Place (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_CanalGardens_CGI04_07noPPL_12K.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_CanalGardens_CGI05_09_NoPPL_12k.jpg
+- `03.webp` (1600x900) — https://images1.cmp.optimizely.com/assets/ALDAR_CanalGardens_CGI11_06_12k.jpg/Zz0wMmJiMTVlMjFjNTQxMWYxOTg0MDhlZGJjMmY0ZGE3NA==
+- `04.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/ALDAR_CanalGardens_CGI09_03_12k.jpg/Zz1mZTVhZDBlNjFjNTMxMWYxYTNkODEyODYxZDU4ZDgwZA==
+- `05.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/ALDAR_CanalGardens_CGI05_06_12k.jpg/Zz1lZjM5ZDllYTFjNTMxMWYxYjY0NTU2ZDI1ZDI3MDdkOQ==
+- `06.webp` (1600x900) — https://images1.cmp.optimizely.com/assets/ALDAR_CanalGardens_CGI03_04_10K.jpg/Zz1kZWJlNGJhMDFjNTMxMWYxODdlYzhlZGJjMmY0ZGE3NA==
+
+## canopies-sanctuary
+
+Project: The Canopies Sanctuary (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_Canopies02_CGI21_Pool_04.jpg
+- `02.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/compressed_ALDAR_Canopies02_CGI21_Pool_04_noppl.jpg/Zz00MzE2ZTYwNmUxOWUxMWYxYWY3MDhlMWM3Y2MzMTJjZg==
+- `03.webp` (1600x901) — https://images1.cmp.optimizely.com/assets/compressed_ALDAR_Canopies02_CGI23_04-no-ppl.jpg/Zz00MmE3OGQxMGUxOWUxMWYxYWNiMzMyOWY2MTEwN2U4MA==
+- `04.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/compressed_ALDAR_Canopies02_CGI25_TableTennis_04_noppl.jpg/Zz00MzJhMWZlNmUxOWUxMWYxYTUwZDZhYmE4MjA1MTA1MQ==
+- `05.webp` (1600x900) — https://images2.cmp.optimizely.com/assets/compressed_ALDAR_Canopies02_CGI20_Balcony_04_noppl.jpg/Zz00MzZiZWU3NmUxOWUxMWYxYjg4ZTQyYjNkODI4OTNlNQ==
+- `06.webp` (1473x1600) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 4481_THE CANOPIES 2_INTERIOR_AMENITIES_KIDS AREA_VIG_FINAL_JF.jpg
+
+## yas-riva-residences
+
+Project: Yas Riva Residences (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1000) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): AtkinAldar-Aerial _update_02.jpg
+- `02.webp` (1600x1000) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): AtkinsAldar_ProminadeToBuilding_option3.jpg
+- `03.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/yas_residences_home_banner.webp/Zz04N2I0YWJiNGQwZmExMWYwOGJiOTA2OTk0NTRjMThhZg==
+- `04.webp` (1600x707) — https://images4.cmp.optimizely.com/assets/yas_residences_about_theme_banner.webp/Zz04N2Q1MjA3ZWQwZmExMWYwOTkzZTA2OTk0NTRjMThhZg==
+- `05.webp` (1600x1067) — https://images2.cmp.optimizely.com/assets/yas_residences_story_banner.webp/Zz02NGE4YjgzZWQwZmMxMWYwYmIwY2QyNDk0NmFjNjc3OQ==
+- `06.webp` (1600x889) — https://images2.cmp.optimizely.com/assets/yas_residences_connection_banner_slide_1.webp/Zz02OTFjOTc2ZWQwZmMxMWYwOWU5MDhhNmYxOGEzNTAzMQ==
+
+## yas-living
+
+Project: Yas Living (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1500x844) — https://images2.cmp.optimizely.com/assets/yas-living2.png/Zz1mOGIzZmJmNmQ3NTAxMWYwYTdkMWZhZTBiMDA4ODBjOQ==
+- `02.webp` (1500x844) — https://images1.cmp.optimizely.com/assets/yas-living9.png/Zz1lZjcxN2UzOGQ3NTAxMWYwYTA1ZGZhN2EwM2Y2NWE3OA==
+- `03.webp` (1500x844) — https://images4.cmp.optimizely.com/assets/yas-living1.png/Zz1mM2QwZDhmY2Q3NTAxMWYwYjM2MmUyNTk4MDg4ODc5Mw==
+- `04.webp` (1500x844) — https://images4.cmp.optimizely.com/assets/yas-living3.png/Zz1mNTkyNWNhNmQ3NTAxMWYwYmJkM2U2NzRkNzE3NDE3Yg==
+- `05.webp` (1500x844) — https://images2.cmp.optimizely.com/assets/yas-living12.png/Zz1mZDllOGU0Y2Q3NTAxMWYwYTdkMWZhZTBiMDA4ODBjOQ==
+- `06.webp` (1500x844) — https://images4.cmp.optimizely.com/assets/yas-living10.png/Zz1mOTQ3YWYxOGQ3NTAxMWYwOWQ1YmUyNTk4MDg4ODc5Mw==
+
+## stellar-by-elie-saab
+
+Project: STELLAR by ELIE SAAB (Emirates Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x896) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-29.jpeg
+- `02.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-23.jpeg
+- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-26.jpeg
+- `04.webp` (1600x898) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-25.jpeg
+- `05.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Exterior-Renders-28.jpg
+- `06.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/11/Stellar-by-Elie-Saab-Property-Types-Gallery-Common-Areas-Lounge-Living.jpg
+
+## sama-yas
+
+Project: Sama Yas (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): EXT01_view from the park_v07.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): EXT02_Eyelevel_Park_v07.jpg
+- `03.webp` (1600x900) — https://images1.cmp.optimizely.com/assets/sam_banner_image_desk_1+%283%29.webp/Zz02ZGU5MzQ0YWNlYjQxMWYwODk3N2RlM2RkNjZkMDliMA==
+- `04.webp` (1376x706) — https://images2.cmp.optimizely.com/assets/sama_finish_slider_1.webp/Zz1iNTFkYTYzOGJiY2QxMWYwOWU4ZjkyYTQ4ZmQ0MmM0MQ==
+- `05.webp` (1200x675) — https://images2.cmp.optimizely.com/assets/sam_mob_banner_02.webp/Zz1iNjYyMjU4MmJiY2QxMWYwODUxZTkyYTQ4ZmQ0MmM0MQ==
+- `06.webp` (1200x616) — https://images4.cmp.optimizely.com/assets/sama_finish_slider_2.webp/Zz1iMjc0ZjA0ZWJiY2QxMWYwOWI5MzE2NjM5MmU2MzA4Mw==
+
+## yas-riva
+
+Project: Yas Riva (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/Yas-Riva-Inland-Back.webp/Zz04ZTY2ZDU5MGQ0ZWMxMWYwYjkyYWY2MWNiOGYxNTBlZg==
+- `02.webp` (1600x900) — https://images4.cmp.optimizely.com/assets/yas-riva-soul-park.webp/Zz1kYjFkODFhOGJmYTgxMWYwOTZmYWJhZWE5YmQ2OWM1Zg==
+- `03.webp` (1600x658) — https://images4.cmp.optimizely.com/assets/yas-riva-master-light.webp/Zz1kYjMxNzRlY2JmYTgxMWYwYTAyYzFlNzYzNzA3ZmMxYg==
+- `04.webp` (1600x533) — https://images1.cmp.optimizely.com/assets/Yas-Riva-LIVING-LIGHT.webp/Zz05MjkxNWVlY2Q0ZWMxMWYwOGRmZDMyZThkYWM0N2RmNA==
+- `05.webp` (828x466) — https://images4.cmp.optimizely.com/assets/yas-riva-ext-canal-front.webp/Zz1kYmUwYzc5NGJmYTgxMWYwYmRiZWM2OGVjZmY1OTU5Nw==
+
+## fahid-beach-terraces
+
+Project: Fahid Beach Terraces (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): KOICHI TAKADA_AL FAHID IV_VIEW 05.jpg
+- `02.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): KOICHI TAKADA_AL FAHID IV_VIEW 13.jpg
+- `03.webp` (1200x788) — https://images3.cmp.optimizely.com/assets/terrace_home_story_banner_desktop.webp/Zz03MTFlYmQwYWJhZDMxMWYwYWU0ZGM2OWU5ZGQ1ZTgxMg==
+- `04.webp` (1600x892) — https://images2.cmp.optimizely.com/assets/terrace_introduction_banner_desktop.webp/Zz03MmYwM2UyZWJhZDMxMWYwODc5NTY2NTIxNTNjZWViZA==
+- `05.webp` (1200x1201) — https://images3.cmp.optimizely.com/assets/terrace_registration_banner_mobile.webp/Zz02ZWJjZmM5OGJhZDMxMWYwODc5M2M2OWU5ZGQ1ZTgxMg==
+- `06.webp` (828x391) — https://images3.cmp.optimizely.com/assets/island_beach_slider_desktop_2.webp/Zz02ZDNjMTE1NmJhZDMxMWYwOThmZWM2OWU5ZGQ1ZTgxMg==
+
+## beach-house-fahid
+
+Project: The Beach House Fahid (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_TheBeachHouseFahid01_CGI01_03d.jpg
+- `02.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_TheBeachHouseFahid01_CGI02_04.jpg
+- `03.webp` (1600x800) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_TheBeachHouseFahid01_CGI04_04.jpg
+- `04.webp` (1200x608) — https://images2.cmp.optimizely.com/assets/beach_house_banner.webp/Zz00MWM3ZTU2OGJhZmIxMWYwYTYzZjMyMGZiMWYxODI1ZA==
+- `05.webp` (1200x672) — https://images4.cmp.optimizely.com/assets/beach_house_architect_desktop_banner.webp/Zz00MzUyMjcwNGJhZmIxMWYwYTEzOThhMmRlODA0MjNlZg==
+- `06.webp` (1200x707) — https://images1.cmp.optimizely.com/assets/beach_house_carousel_image_2.webp/Zz00MGY4YjFjNmJhZmIxMWYwYTk2Y2JlM2RlYTFmNGQ4Yw==
+
+## fahid-beach-residences
+
+Project: Fahid Beach Residences (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x960) — https://images3.cmp.optimizely.com/assets/residence_culture_desktop_banner.webp/Zz02MjU0NjY5MmNmM2UxMWYwYjI2OTMyYmQwZjM1MWFlMg==
+- `02.webp` (1600x937) — https://images4.cmp.optimizely.com/assets/residence_discover_banner_1.webp/Zz0yZmI4NDc5NmNhZGMxMWYwYTUyMjZhMTMzODEyYjQwMw==
+- `03.webp` (1600x756) — https://images2.cmp.optimizely.com/assets/island_beach_slider_desktop_2.webp/Zz1hM2VhZTUwYWNiNzgxMWYwOTNiZmZhY2I0NDQ4NTU4NQ==
+- `04.webp` (1600x920) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): 4375_Fahid Beach Residences_Aenities TA3-5_Kids Room_FINAL_CT.jpg
+
+## al-ghadeer-parks
+
+Project: Al Ghadeer Parks (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1000) — https://images4.cmp.optimizely.com/assets/6+Plex+Front+Side+View+8k+%281%29.jpg/Zz05Y2I1ZjI5Y2E1ZjgxMWYxOGU1OGFhYTY3OTE0YzczNw==
+- `02.webp` (1600x900) — https://images1.cmp.optimizely.com/assets/ALDAR_AlGhadeerN3N4_CGI04_03+%281%29.jpg/Zz01ZmUwYjk2ZWE1ZWYxMWYxYTYzZjVhOTQwMzQ4NTc3OA==
+- `03.webp` (1400x1600) — https://images2.cmp.optimizely.com/assets/ALDAR_AlGhadeerN3N4_CGI03_02+%282%29.jpg/Zz02NWU4ODViY2E1ZWYxMWYxYmNjODQ2Nzc1ODA5NWUzMQ==
+- `04.webp` (1600x1600) — https://images1.cmp.optimizely.com/assets/ALDAR_AlGhadeerN3N4_CGI07_03+%281%29.jpg/Zz02ZmI4NWNjYWE1ZWYxMWYxOGVjNTdlZTU2ZjYyNWVkNA==
+- `05.webp` (1195x1600) — https://images1.cmp.optimizely.com/assets/ALDAR_AlGhadeerN3N4_CGI09_CI01.jpg/Zz02Y2Q4OGYzZWE1ZWYxMWYxOGEyYTMyYjM0MTM0MGEyYw==
+
+## al-ghadeer-gardens-2
+
+Project: Al Ghadeer Gardens, Phase 2 (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x662) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlGhadeerN1R2_CGI01_12a.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlGhadeerN1R2_CGI04_09a.jpg
+- `03.webp` (1600x1066) — https://images4.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI09_04noPPL.jpg/Zz0zNmU3Y2M4YzRmODcxMWYxYjNkNzJhYmMyMzc4Njg3Mw==
+- `04.webp` (1600x662) — https://images2.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI01_12.jpg/Zz0zM2NkNDY2MjRmODcxMWYxOTRmMTJlZjE4ZjUzMWQ5OQ==
+- `05.webp` (1600x900) — https://images3.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI10_03.jpg/Zz0zNWFkMTliYzRmODcxMWYxYmNlMzhlMjU4MTIyYTc4Mg==
+- `06.webp` (1600x1173) — https://images2.cmp.optimizely.com/assets/4436_Al_Ghadeer_Bedroom_Dark+Scheme_FINAL_TG.jpg/Zz0zMWUwNDEyNDRmODcxMWYxODk5MzJlZjE4ZjUzMWQ5OQ==
+
+## al-ghadeer-gardens
+
+Project: Al Ghadeer Gardens, Phase 1 (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlGhadeerN1R2_CGI04_09b.jpg
+- `02.webp` (1600x1066) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlGhadeerN1R2_CGI09_04noPPL.jpg
+- `03.webp` (1600x662) — https://images2.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI01_12.jpg/Zz0zM2NkNDY2MjRmODcxMWYxOTRmMTJlZjE4ZjUzMWQ5OQ==
+- `04.webp` (1600x900) — https://images3.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI10_03.jpg/Zz0zNWFkMTliYzRmODcxMWYxYmNlMzhlMjU4MTIyYTc4Mg==
+- `05.webp` (1600x1066) — https://images4.cmp.optimizely.com/assets/ALDAR_AlGhadeerN1R2_CGI09_04noPPL.jpg/Zz0zNmU3Y2M4YzRmODcxMWYxYjNkNzJhYmMyMzc4Njg3Mw==
+- `06.webp` (1600x1173) — https://images2.cmp.optimizely.com/assets/4436_Al_Ghadeer_Bedroom_Dark+Scheme_FINAL_TG.jpg/Zz0zMWUwNDEyNDRmODcxMWYxODk5MzJlZjE4ZjUzMWQ5OQ==
+
+## fay-al-reeman-2
+
+Project: Fay Alreeman II (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlReeman2PH3_CGI11_Front_03.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlReeman2PH3_CGI12_Front_04.jpg
+- `03.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_AlReeman2PH3_CGI13_Front_05.jpg
+- `04.webp` (1200x675) — https://images1.cmp.optimizely.com/assets/aldar_alreeman2ph3_cgi29_lifestyle_11+%283%29.webp/Zz1lYWIxMzZlYTgxYWIxMWYwOTg0ZjNlNDU2NzIyNjIyNA==
+- `05.webp` (1600x691) — https://images1.cmp.optimizely.com/assets/aldar_alreeman2header+%282%29.webp/Zz1lYWVjYTllNjgxYWIxMWYwYTRmZWFlZTgwYjhjNWY4NA==
+- `06.webp` (1200x675) — https://images2.cmp.optimizely.com/assets/aldar_alreeman2ph3_cgi31_lifestyle_05+%281%29.webp/Zz1lN2JhMDYxMDgxYWIxMWYwYTVkYjdhODc0YmY4MjY1NQ==
+
+## waterfront-by-missoni
+
+Project: Waterfront by Missoni (Emirates Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1131) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Amenity-Deck.jpg
+- `02.webp` (1600x1132) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Padel-Court.jpg
+- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Living-Room.jpg
+- `04.webp` (1600x941) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Kitchen.jpg
+- `05.webp` (1600x1231) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Interior-Master-Bedroom.jpg
+- `06.webp` (1600x903) — https://emiratesdevelopments.com/wp-content/uploads/2026/11/Emirates-Developments-Waterfront-by-Missoni-Renders-Common-Areas-Entrance.jpg
+
+## jumeirah-residences-al-maryah
+
+Project: Jumeirah Residences Al Maryah Island (Emirates Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x1046) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-7.jpg
+- `02.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-5.jpg
+- `03.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-2.jpg
+- `04.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-3.jpg
+- `05.webp` (1600x965) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Exteriors-FINAL-4.jpg
+- `06.webp` (1600x964) — https://emiratesdevelopments.com/wp-content/uploads/2026/01/ED-Jumeirah-Residences-Interiors-FINAL-Living-Room-1.jpg
+
+## hilton-residences-al-raha
+
+Project: Hilton Residences Al Raha (Emirates Developments)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-1.jpeg
+- `02.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-2.jpeg
+- `03.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-8.jpeg
+- `04.webp` (1600x900) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Exterior-9.jpeg
+- `05.webp` (1600x960) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Interior-Bedroom.jpg
+- `06.webp` (1600x960) — https://emiratesdevelopments.com/wp-content/uploads/2025/12/Hilton-Residences-at-Al-Raha-Abu-Dhabi-Renders-Interior-Living-1.jpg
+
+## gardenia
+
+Project: Gardenia Bay (Aldar)
+
+- `card.webp` (800x500) — crop of `01.webp`
+- `01.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_GardeniaIB2_CGI13_Beach_02_12K_PPS.jpg
+- `02.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): ALDAR_GardeniaIB2_CGI20_PublicRealm_04_12K_PPS REV.jpg
+- `03.webp` (1600x1232) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): P042 Gardenia_CGI01_Bathroom_1BR_Dark_Phase B_6K.jpg
+- `04.webp` (1600x900) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): P042 Gardenia_CGI02_Bedroom_1BR__Dark_Phase B_6K.jpg
+- `05.webp` (1600x935) — Aldar Properties official marketing materials (sales kit shared with brokers, Nov 2026): P042 Gardenia_CGI04_Living room_2BR_Dark_Phase B_6K.jpg
+
+# Abu Dhabi data sources (checked 28–29 Nov 2026; official developer pages and materials, ADREC and press only)
+
+- Aldar — Sei Saadiyat (official project page) — https://www.aldar.com/properties/en/seisaadiyat
+- Aldar — Talay (official project page) — https://www.aldar.com/properties/en/talay
+- Aldar — Talay brochure (PDF, Aldar asset library) — https://vazeno.files.cmp.optimizely.com/download/assets/TALAY.pdf/818793ccb65b11f184f7b6a79a2129c8
+- Aldar — Talay launch press release, 17 Sep 2026 (PDF) — https://vazeno.files.cmp.optimizely.com/download/assets/260917+Aldar+Talay+Press+Release+En.pdf/fb34d9d4b28f11f18e6f8e7f8cce680b
+- Aldar — Baccarat Residences Saadiyat (official project page) — https://www.aldar.com/properties/en/baccaratresidences
+- Aldar — communities index (completion date) — https://www.aldar.com/properties/en/communities
+- Khaleej Times — Baccarat Residences Saadiyat announcement — https://www.khaleejtimes.com/business/property/abu-dhabi-new-baccarat-residences-saadiyat-announcement
+- Aldar — Yas Riva Reserve (official project page) — https://www.aldar.com/properties/en/yasrivareserve
+- Aldar — The Canopies at Yas Point (official project page) — https://www.aldar.com/properties/en/yascanopies
+- IMKAN — The Artery Residences (official project page) — https://www.imkan.ae/projects/makers-district/the-artery
+- Modon — Hudayriyat Golf Estates factsheet (official) — https://www.modon.com/real-estate/hudayriyat-golf-estates
+- Business Wire — Modon launch announcement, July 2026 — https://www.businesswire.com/news/home/20260707126559/en/Modons-Hudayriyat-Golf-Estates-Sets-UAE-Record-With-More-Than-AED-13-Billion-in-Sales-Within-Days-of-Launch
+- Bloom Holding — Alhambra launch press release — https://bloomholding.com/press-releases/bloom-holding-launches-final-phase-of-bloom-living-alhambra
+- Bloom Holding — Alhambra 4-bedroom penthouse page (payment plan) — https://bloomholding.com/what-we-do/properties/bloom-living/4-bedrooms-penthouse-alhambra
+- Aldar — The Row Saadiyat factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/the-row-saadiyat
+- Aldar — The Row Saadiyat (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/the-row-saadiyat
+- Aldar — Manarat Living III factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/manarat-living-3
+- Aldar — Manarat Living III (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/manarat-living-3
+- Aldar — Waldorf Astoria Residences Yas Island factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/waldorf-astoria-residences
+- Aldar — Waldorf Astoria Residences Yas Island (official project page) — https://www.aldar.com/properties/en/uae/yas-island/waldorf-astoria-residences
+- Aldar — Mandarin Oriental Residences Saadiyat factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mandarin-oriental-residences
+- Aldar — Mandarin Oriental Residences Saadiyat (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mandarin-oriental-residences
+- Aldar — Mamsha Gardens factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mamsha-garden
+- Aldar — Mamsha Gardens (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mamsha-garden
+- Aldar — Mamsha Palm factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mamsha-palm
+- Aldar — Mamsha Palm (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/mamsha-palm
+- Aldar — The Arthouse (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/arthouse
+- Aldar — Nouran Living (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/nouran-living
+- Aldar — The Source Terraces (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/the-source-terraces
+- Aldar — The Source II (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/source-2
+- Aldar — Nobu Residences Abu Dhabi (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/nobu-residences
+- Aldar — Saadiyat Lagoons (official project page) — https://www.aldar.com/properties/en/uae/saadiyat-island/saadiyat-lagoons
+- Aldar — The Orchids at Yas Acres factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-acres-the-orchids
+- Aldar — The Orchids at Yas Acres (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-acres-the-orchids
+- Aldar — Yas Park Place factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-park-place
+- Aldar — Yas Park Place (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-park-place
+- Aldar — The Canopies Sanctuary factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/the-canopies-sanctuary
+- Aldar — The Canopies Sanctuary (official project page) — https://www.aldar.com/properties/en/uae/yas-island/the-canopies-sanctuary
+- Aldar — Yas Riva Residences factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-riva-residences
+- Aldar — Yas Riva Residences (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-riva-residences
+- Aldar — Yas Living factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-living
+- Aldar — Yas Living (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-living
+- Emirates Developments — STELLAR by ELIE SAAB (official project page) — https://emiratesdevelopments.com/community/stellar-by-elie-saab/
+- Aldar — Sama Yas factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/yas-island/sama-yas
+- Aldar — Sama Yas (official project page) — https://www.aldar.com/properties/en/uae/yas-island/sama-yas
+- Aldar — Yas Riva (official project page) — https://www.aldar.com/properties/en/uae/yas-island/yas-riva
+- Aldar — Fahid Beach Terraces factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/fahid-island/fahid-Island-terraces
+- Aldar — Fahid Beach Terraces (official project page) — https://www.aldar.com/properties/en/uae/fahid-island/fahid-Island-terraces
+- Aldar — The Beach House Fahid factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/fahid-island/the-beach-house-fahid
+- Aldar — The Beach House Fahid (official project page) — https://www.aldar.com/properties/en/uae/fahid-island/the-beach-house-fahid
+- Aldar — Fahid Beach Residences (official project page) — https://www.aldar.com/properties/en/uae/fahid-island/fahid-beach-residences
+- Aldar — Al Ghadeer Parks factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/al-ghadeer-parks
+- Aldar — Al Ghadeer Parks (official project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/al-ghadeer-parks
+- Aldar — Al Ghadeer Gardens, Phase 2 factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/alghadeer-gardens-n2
+- Aldar — Al Ghadeer Gardens, Phase 2 (official project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/alghadeer-gardens-n2
+- Aldar — Al Ghadeer Gardens, Phase 1 factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/alghadeer-gardens
+- Aldar — Al Ghadeer Gardens, Phase 1 (official project page) — https://www.aldar.com/properties/en/uae/al-ghadeer/alghadeer-gardens
+- Aldar — Fay Alreeman II factsheet/brochure (official sales material shared by Aldar, Nov 2026; not published online; link goes to Aldar’s project page) — https://www.aldar.com/properties/en/uae/al-shamkha/fay-al-reeman-2
+- Aldar — Fay Alreeman II (official project page) — https://www.aldar.com/properties/en/uae/al-shamkha/fay-al-reeman-2
+- Emirates Developments — Waterfront by Missoni (official project page) — https://emiratesdevelopments.com/community/waterfront-by-missoni/
+- Emirates Developments — Jumeirah Residences Al Maryah Island (official project page) — https://emiratesdevelopments.com/community/jumeirah-residence/
+- Emirates Developments — Jumeirah Residences launch event, 28 Jan 2026 — https://emiratesdevelopments.com/event/jumeirah-residences-al-maryah-island-official-launch-event/
+- Emirates Developments — Hilton Residences Al Raha (official project page) — https://emiratesdevelopments.com/community/hilton-residences-al-raha/
+- Aldar — Gardenia Bay (official project page) — https://www.aldar.com/properties/en/gardeniabay
+- ADREC (Abu Dhabi Real Estate Centre) — Abu Dhabi Real Estate Market Report H1 2026, published Sep 2026 (PDF) — https://adrec.gov.ae/-/media/adrec/market-reports/marketreportslatest/adrec-h1-2026-spread-3.pdf
+- Forbes — Yas Island and the planned Disney park, 13 Aug 2026 — https://www.forbes.com/sites/carolinereid/2026/08/13/revealed-the-worlds-closest-residential-complex-to-a-disney-theme-park/
+- Aldar — Fahid Island destination page — https://www.aldar.com/properties/en/uae/fahid-island/
+- Modon — Hudayriyat Island masterplan — https://www.modon.com/real-estate/hudayriyat-island
+- Aldar — Al Shamkha destination page — https://www.aldar.com/properties/en/uae/al-shamkha/
+- Aldar — Al Ghadeer destination page — https://www.aldar.com/properties/en/uae/al-ghadeer/
+
+Images marked "Aldar Properties official marketing materials" come from Aldar’s official sales kit (factsheets, brochures and CGIs) provided to Jesús, not from the public website. They are Aldar’s own renders; confirm with Aldar marketing before wider use.
 
 # Dubai projects (added 29 Nov 2026)
 
