@@ -1199,3 +1199,14 @@ dialog p { color: var(--muted); }
 .city-block { min-width: 0; max-width: 100%; }
 .city-block > * { min-width: 0; }
 @media (max-width: 900px) { .area-intro { grid-template-columns: minmax(0, 1fr); } .area-data dd { white-space: normal; } }
+
+/* Budget currency switch (AED / USD) */
+.budget-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.budget-head label { margin: 0; }
+.currency-note { margin: 4px 0 8px; font-size: 0.8rem; }
+.currency-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--bg-raise); flex: 0 0 auto; }
+.currency-toggle__btn { appearance: none; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; padding: 5px 11px; cursor: pointer; line-height: 1.2; }
+.currency-toggle__btn.is-on { background: var(--gold); color: #0e1116; }
+.currency-toggle__btn:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+legend .currency-toggle { margin-left: 10px; vertical-align: middle; }
+legend.income-legend, .income-legend { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; width: 100%; }

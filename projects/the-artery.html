@@ -157,15 +157,23 @@
         <input id="enquiry-email" name="email" type="email" autocomplete="email">
       </div>
       <div>
-        <label for="enquiry-budget">Budget range</label>
+        <div class="budget-head">
+          <label for="enquiry-budget">Budget range</label>
+          <div class="currency-toggle" role="group" aria-label="Currency">
+            <input type="hidden" name="currency" value="AED">
+            <button type="button" class="currency-toggle__btn is-on" data-currency="AED" aria-pressed="true">AED</button>
+            <button type="button" class="currency-toggle__btn" data-currency="USD" aria-pressed="false">USD</button>
+          </div>
+        </div>
+        <p class="muted currency-note">USD at the UAE dirham peg of 3.6725</p>
         <select id="enquiry-budget" name="budget" required>
           <option value="">Choose a range</option>
-          <option>Under AED 1 million</option>
-          <option>AED 1–2 million</option>
-          <option>AED 2–5 million</option>
-          <option>AED 5–10 million</option>
-          <option>Over AED 10 million</option>
-          <option>Not sure yet</option>
+          <option value="Under AED 1 million / USD 272K">Under AED 1 million / USD 272K</option>
+          <option value="AED 1–2 million / USD 272K–545K">AED 1–2 million / USD 272K–545K</option>
+          <option value="AED 2–5 million / USD 545K–1.36M">AED 2–5 million / USD 545K–1.36M</option>
+          <option value="AED 5–10 million / USD 1.36M–2.72M">AED 5–10 million / USD 1.36M–2.72M</option>
+          <option value="Over AED 10 million / USD 2.72M">Over AED 10 million / USD 2.72M</option>
+          <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>
       <div>

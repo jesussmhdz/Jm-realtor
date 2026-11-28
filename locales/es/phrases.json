@@ -81,7 +81,6 @@
   "off plan": "sobre plano",
   "ready": "lista",
   "Portfolio": "Cartera",
-  "Created by": "Creado por",
   "Full name": "Nombre completo",
   "Date and time": "Fecha y hora",
   "Venue": "Lugar",
@@ -1552,5 +1551,16 @@
   "Running and cycling tracks": "Pistas para correr y andar en bicicleta",
   "Based on developer materials and official data, checked 29 Nov 2026. Confirm price, availability and handover with Jesús on WhatsApp or via the form.": "Basado en materiales del promotor y datos oficiales, consultado el 29 nov 2026. Confirma precio, disponibilidad y entrega con Jesús por WhatsApp o en el formulario.",
   "Travel times checked 29 Nov 2026.": "Tiempos de viaje consultados el 29 nov 2026.",
-  "DXBinteract (DLD)": "DXBinteract (DLD)"
+  "DXBinteract (DLD)": "DXBinteract (DLD)",
+  "Under AED 1 million / USD 272K": "Menos de AED 1 millón / USD 272K",
+  "AED 1–2 million / USD 272K–545K": "AED 1–2 millones / USD 272K–545K",
+  "AED 2–5 million / USD 545K–1.36M": "AED 2–5 millones / USD 545K–1,36M",
+  "AED 5–10 million / USD 1.36M–2.72M": "AED 5–10 millones / USD 1,36M–2,72M",
+  "Over AED 10 million / USD 2.72M": "Más de AED 10 millones / USD 2,72M",
+  "USD at the UAE dirham peg of 3.6725": "USD al tipo fijo del dírham de 3,6725",
+  "Currency": "Moneda",
+  "Approximate yearly income": "Ingresos anuales aproximados",
+  "Under USD 100,000 / AED 367K": "Menos de USD 100.000 / AED 367K",
+  "Over USD 100,000 / AED 367K": "Más de USD 100.000 / AED 367K",
+  "Less than $100,000": "Menos de USD 100.000 / AED 367K"
 }

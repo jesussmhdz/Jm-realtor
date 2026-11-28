@@ -81,9 +81,16 @@
         <label class="choice"><input type="radio" name="venue" value="Online videocall"> Online video call</label>
       </fieldset>
       <fieldset>
-        <legend>Approximate yearly income (USD)</legend>
-        <label class="choice"><input type="radio" name="income" value="Less than $100,000" required> Under $100,000</label>
-        <label class="choice"><input type="radio" name="income" value="More than $100,000"> Over $100,000</label>
+        <legend class="income-legend">Approximate yearly income
+          <div class="currency-toggle" role="group" aria-label="Currency">
+            <input type="hidden" name="currency" value="AED">
+            <button type="button" class="currency-toggle__btn is-on" data-currency="AED" aria-pressed="true">AED</button>
+            <button type="button" class="currency-toggle__btn" data-currency="USD" aria-pressed="false">USD</button>
+          </div>
+        </legend>
+        <p class="muted currency-note">USD at the UAE dirham peg of 3.6725</p>
+        <label class="choice"><input type="radio" name="income" value="Under USD 100,000 / AED 367K" required> Under USD 100,000 / AED 367K</label>
+        <label class="choice"><input type="radio" name="income" value="Over USD 100,000 / AED 367K"> Over USD 100,000 / AED 367K</label>
       </fieldset>
       <button class="btn btn-gold" type="submit" id="submit-btn">Register</button>
       <p id="success-message" class="form-status" hidden>Thank you. A confirmation email has been requested.</p>
@@ -105,11 +112,16 @@ document.getElementById("registration-form").addEventListener("submit", function
   emailjs.init("vzVUbtkPjvHWfrKma");
   var venue = form.querySelector('input[name="venue"]:checked').value;
   var income = form.querySelector('input[name="income"]:checked').value;
+  var currencyEl = form.querySelector('input[name="currency"]');
+  var currency = ((currencyEl && currencyEl.value) || "AED").toUpperCase();
+  if (currency !== "USD") currency = "AED";
+  income = income + " (currency chosen: " + currency + ")";
   var params = {
     name: form.user_name.value,
     email: form.user_email.value,
     phone: form.user_phone.value,
     income: income,
+    currency: currency,
     seminar_title: "How to make wealth through UAE Real Estate",
     seminar_date: "[Date & time TBC]",
     seminar_venue: venue,
@@ -124,6 +136,7 @@ document.getElementById("registration-form").addEventListener("submit", function
       registrant_email: params.email,
       registrant_phone: params.phone,
       registrant_income: params.income,
+      currency: params.currency,
       seminar_title: params.seminar_title,
       seminar_date: params.seminar_date,
       seminar_venue: params.seminar_venue
