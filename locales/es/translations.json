@@ -30,15 +30,17 @@
     "sub": "Asesoramiento independiente sobre viviendas sobre plano, desde la primera selección hasta la firma del SPA. En inglés o en español, en persona o por videollamada desde tu país.",
     "whatsapp": "Chatear por WhatsApp  +971 52 625 9218",
     "consult": "Reservar cita",
-    "years": "20 años",
-    "yearsLabel": "en el sector inmobiliario, España y EAU",
-    "langsLabel": "servicio bilingüe"
+    "years": "23 años",
+    "yearsLabel": "dirección de proyectos, España y EAU",
+    "langsLabel": "servicio bilingüe",
+    "consultYears": "4,5 años",
+    "consultLabel": "consultoría sobre plano"
   },
   "about": {
     "name": "Jesús M. Hernandez",
-    "description1": "Tu consultor experto de confianza en bienes raíces en los EAU, con 20 años de experiencia en España y los EAU. Jesús se especializa en ofrecer las mejores ofertas, en proyectos sobre plano, particularmente en el segmento de lujo.",
-    "description2": "Respaldado por una amplia experiencia en el Sector de la Construcción y Software de Inteligencia Artificial de vanguardia, Jesús garantiza ahorros de tiempo y costos para sus clientes.",
-    "description3": "Como asesor experto independiente, Jesús garantiza tu satisfacción con consultas profundas, análisis de mercado y opciones exclusivas con grandes descuentos.",
+    "description1": "Jesús es consultor inmobiliario independiente en los EAU, con 4,5 años asesorando en viviendas sobre plano, tras 23 años como director de proyectos de construcción en España y en los EAU. Participó en proyectos icónicos a nivel mundial, como SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai.",
+    "description2": "Tiene un historial contrastado de ventas de más de 10 millones de dólares, y ofrece consultoría técnica, financiera y privada.",
+    "description3": "Como asesor independiente, Jesús trabaja con consultas a fondo y análisis de mercado para ayudar a sus clientes a comparar opciones sobre plano.",
     "additionalServices": {
       "title": "Servicios Adicionales",
       "item1": "Asistencia en la creación de empresas en los EAU",
