@@ -12,7 +12,13 @@
     "seminar": "Seminar",
     "whatsapp": "WhatsApp",
     "book": "Book a meeting",
-    "community": "Community"
+    "community": "Community",
+    "dubai": "Dubai",
+    "rak": "RAK",
+    "offplanMain": "Off-plan",
+    "communities": "Communities",
+    "insights": "Market insights",
+    "tools": "Tools"
   },
   "hero": {
     "title": "Find Your Dream Property in Dubai",
@@ -220,7 +226,8 @@
   "footer": {
     "connectWithUs": "Connect with Us",
     "separator": "||",
-    "copyright": "© 2026 JM Realtor. All Rights Reserved."
+    "copyright": "© 2026 JM Realtor. All Rights Reserved.",
+    "explore": "Explore"
   },
   "developerPopup": {
     "title": "",

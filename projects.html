@@ -23,9 +23,9 @@
 <meta name="twitter:description" content="Off-plan and ready homes in Dubai and Abu Dhabi with JM Realtor, plus new Abu Dhabi launches.">
 <meta name="twitter:image" content="https://jm-realtor.com/img/og-image.jpg">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css?v=20261129-fx2">
-<script src="/js/boot.js?v=20261129-fx2"></script>
-<script src="/js/fx.js?v=20261129-fx2"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261129-nav1">
+<script src="/js/boot.js?v=20261129-nav1"></script>
+<script src="/js/fx.js?v=20261129-nav1"></script>
 
 </head>
 <body>
@@ -34,17 +34,20 @@
   <div class="header-bar">
     <a class="logo" href="/"><img src="/img/header-logo.png" alt="JM Realtor" width="120" height="40"></a>
     <nav id="site-nav" aria-label="Primary">
-      <a href="/projects.html" data-i18n="nav.projects">Projects</a>
-      <a href="/projects.html?view=launches" data-i18n="nav.launches">New launches</a>
-      <a href="/projects.html?city=Abu%20Dhabi" data-i18n="nav.abudhabi">Abu Dhabi</a>
-      <a href="/projects.html?city=Sharjah" data-i18n="nav.sharjah">Sharjah</a>
-      <a href="/#off-plan" data-i18n="nav.offplan">Off-plan guide</a>
-      <a href="/#golden-visa" data-i18n="nav.golden">Golden Visa</a>
-      <a href="/#about" data-i18n="nav.about">About</a>
-      <a href="/seminar.html" data-i18n="nav.seminar">Seminar</a>
-      <a class="nav-community" href="/#comunidad" data-i18n="nav.community">Community</a>
+      <a class="nav-main" href="/projects.html" data-i18n="nav.offplanMain">Off-plan</a>
+      <a class="nav-main" href="/communities.html" data-i18n="nav.communities">Communities</a>
+      <a class="nav-main" href="/market-insights.html" data-i18n="nav.insights">Market insights</a>
+      <a class="nav-main" href="/tools.html" data-i18n="nav.tools">Tools</a>
+      <a class="nav-main" href="/#comunidad" data-i18n="nav.community">Community</a>
       <a class="btn btn-ghost nav-book" href="#enquiry" data-i18n="nav.book">Book a meeting</a>
       <a class="btn btn-wa nav-wa" href="https://wa.me/971526259218" data-i18n="nav.whatsapp">WhatsApp</a>
+      <div class="nav-secondary">
+        <a href="/#about" data-i18n="nav.about">About</a>
+        <a href="/seminar.html" data-i18n="nav.seminar">Seminar</a>
+        <a href="/#off-plan" data-i18n="nav.offplan">Off-plan guide</a>
+        <a href="/tools.html#golden-visa" data-i18n="nav.golden">Golden Visa</a>
+        <a href="https://wa.me/971526259218" data-i18n="nav.contact">Contact</a>
+      </div>
     </nav>
     <div class="header-tools">
       <div class="lang-switch" role="group" aria-label="Language">
@@ -73,23 +76,25 @@
   <div class="wrap" style="padding-top:36px">
     <p class="eyebrow">Portfolio</p>
     <h1>Projects</h1>
-    <p class="lede">Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, the January 2025 Sharjah launches, plus portfolio homes this site already presents as new off-plan.</p>
+    <p class="lede">Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, the January 2025 Sharjah launches, 2025–2026 Ras Al Khaimah releases, plus portfolio homes this site already presents as new off-plan.</p>
     <div class="filters" role="group" aria-label="City">
       <button type="button" class="filter-btn" data-city-filter="all" aria-pressed="true">All cities</button>
       <button type="button" class="filter-btn" data-city-filter="Dubai" aria-pressed="false">Dubai</button>
       <button type="button" class="filter-btn" data-city-filter="Abu Dhabi" aria-pressed="false">Abu Dhabi</button>
       <button type="button" class="filter-btn" data-city-filter="Sharjah" aria-pressed="false">Sharjah</button>
+      <button type="button" class="filter-btn" data-city-filter="Ras Al Khaimah" aria-pressed="false">Ras Al Khaimah</button>
     </div>
     <div class="filters" role="group" aria-label="Status">
       <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
       <button type="button" class="filter-btn" data-filter="launches" aria-pressed="false">New launches</button>
       <button type="button" class="filter-btn" data-filter="off-plan" aria-pressed="false">Off-plan</button>
       <button type="button" class="filter-btn" data-filter="ready" aria-pressed="false">Ready</button>
-      <div class="filter-field"><label for="location-select">Area</label><select id="location-select"><option value="all">All areas</option><option value="Dubai">Dubai</option><option value="JVC">JVC</option><option value="Dubai Production City">Production City</option><option value="Downtown Dubai">Downtown</option><option value="Dubai Creek Harbour">Creek Harbour</option><option value="Dubai Marina">Marina</option><option value="Palm Jumeirah">Palm</option><option value="Expo City Dubai">Expo City</option><option value="Dubailand">Dubailand</option><option value="Sharjah">Sharjah</option><option value="Ajmal Makan City">Ajmal Makan City</option><option value="Dubai Islands">Dubai Islands</option><option value="Abu Dhabi">Abu Dhabi</option><option value="Saadiyat Island">Saadiyat Island</option><option value="Yas Island">Yas Island</option><option value="Al Reem Island">Al Reem Island</option><option value="Al Maryah Island">Al Maryah Island</option><option value="Al Raha Beach">Al Raha Beach</option><option value="Fahid Island">Fahid Island</option><option value="Hudayriyat Island">Hudayriyat Island</option><option value="Zayed City">Zayed City</option><option value="Al Shamkha">Al Shamkha</option><option value="Al Ghadeer">Al Ghadeer</option></select></div>
+      <div class="filter-field"><label for="location-select">Area</label><select id="location-select"><option value="all">All areas</option><option value="Dubai">Dubai</option><option value="JVC">JVC</option><option value="Dubai Production City">Production City</option><option value="Downtown Dubai">Downtown</option><option value="Dubai Creek Harbour">Creek Harbour</option><option value="Dubai Marina">Marina</option><option value="Palm Jumeirah">Palm</option><option value="Expo City Dubai">Expo City</option><option value="Dubailand">Dubailand</option><option value="Sharjah">Sharjah</option><option value="Ajmal Makan City">Ajmal Makan City</option><option value="Ras Al Khaimah">Ras Al Khaimah</option><option value="Al Marjan Island">Al Marjan Island</option><option value="Mina Al Arab">Mina Al Arab</option><option value="Al Hamra">Al Hamra</option><option value="Dubai Islands">Dubai Islands</option><option value="Abu Dhabi">Abu Dhabi</option><option value="Saadiyat Island">Saadiyat Island</option><option value="Yas Island">Yas Island</option><option value="Al Reem Island">Al Reem Island</option><option value="Al Maryah Island">Al Maryah Island</option><option value="Al Raha Beach">Al Raha Beach</option><option value="Fahid Island">Fahid Island</option><option value="Hudayriyat Island">Hudayriyat Island</option><option value="Zayed City">Zayed City</option><option value="Al Shamkha">Al Shamkha</option><option value="Al Ghadeer">Al Ghadeer</option></select></div>
     </div>
     <div class="area-row" style="margin-bottom:22px">
       <a class="area-chip" href="/projects.html?city=Dubai#dubai"><strong>Dubai</strong><span>JVC, Downtown, Creek Harbour, Marina, Palm and more</span></a>
       <a class="area-chip" href="/projects.html?city=Sharjah#area-ajmal-makan-city"><strong>Sharjah</strong><span>Ajmal Makan City, Sun Island, Al Thuraya</span></a>
+      <a class="area-chip" href="/projects.html?city=Ras%20Al%20Khaimah#area-al-marjan-island"><strong>RAK</strong><span>Al Marjan Island, Mina Al Arab, Al Hamra</span></a>
       <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-saadiyat-island"><strong>Saadiyat</strong><span>Cultural District, Marsa and Mamsha</span></a>
       <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-yas-island"><strong>Yas</strong><span>Yas Point, Yas Acres and Gardenia Bay</span></a>
       <a class="area-chip" href="/projects.html?city=Abu%20Dhabi#area-al-reem-island"><strong>Al Reem</strong><span>Makers District and Waterfront</span></a>
@@ -2812,6 +2817,290 @@
       </a>
     </article></div></div>
 </section>
+<section class="city-block" id="ras-al-khaimah" data-city-block="Ras Al Khaimah" aria-labelledby="ras-al-khaimah-title">
+  <h2 id="ras-al-khaimah-title" class="city-title">Ras Al Khaimah by area</h2>
+  <p class="muted city-lede">Al Marjan Island, Mina Al Arab and Al Hamra, each with a short guide and its current projects and new launches. Figures come from the developers’ own pages, factsheets and announcements. TBC means no public source gives it yet.</p>
+  <p class="source-note city-stat">Based on developer materials, checked 29 Nov 2026.</p>
+  <div class="area-cards">
+    <a class="area-card area-card--facts" href="#area-al-marjan-island" data-area-card="Al Marjan Island">
+      <img src="/images/projects/lunara-on-the-strand/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Al Marjan Island</strong><span>The Strand and Marjan Beach, with the first 583 homes now on sale</span><span class="area-card__best">Best for: Buyers who want a new beach-district address beside Al Marjan’s resort strip</span><span class="area-card__facts">From <span data-aed="1280000" data-price-style="million" data-price-original="From AED 1.28 million">AED 1.28 million</span> · 1–3 bedroom apartments · RAK Properties</span><em>See 1 project →</em></span>
+    </a>
+    <a class="area-card area-card--facts" href="#area-mina-al-arab" data-area-card="Mina Al Arab">
+      <img src="/images/projects/nura/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Mina Al Arab</strong><span>Downtown Mina and the harbour on Raha Island</span><span class="area-card__best">Best for: Investors and end users who want a harbour and downtown address with a mid-range entry price</span><span class="area-card__facts">From <span data-aed="762000" data-price-original="From AED 762,000">AED 762,000</span> · Studios to penthouses · RAK Properties</span><em>See all 3 projects →</em></span>
+    </a>
+    <a class="area-card area-card--facts" href="#area-al-hamra" data-area-card="Al Hamra">
+      <img src="/images/projects/al-hamra-greens/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+      <span class="area-card__body"><strong>Al Hamra</strong><span>Golf, marina and RAK Central, inside Al Hamra Village</span><span class="area-card__best">Best for: Families and long-term buyers who want golf, a marina and a finished community around them</span><span class="area-card__facts">From <span data-aed="1200000" data-price-style="million" data-price-original="From AED 1.2 million">AED 1.2 million</span> · Apartments and townhouses · Al Hamra</span><em>See all 2 projects →</em></span>
+    </a>
+  </div>
+  <section class="area-section" id="area-al-marjan-island" data-area-section="Al Marjan Island" aria-labelledby="area-al-marjan-island-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Beach, island and the Marjan Beach District</p>
+        <h2 id="area-al-marjan-island-title">Al Marjan Island</h2>
+        <p>Al Marjan Island is Ras Al Khaimah’s man-made coastal archipelago, a short drive from Al Hamra Village. The Marjan Beach District is where RAK Properties is building The Strand, a walkable, residential-led community of three districts joined by a landscaped green route called The Strand Walk, with a direct bridge to the Wynn Al Marjan Island resort.</p>
+        <p>Lunara is the first release at The Strand: 583 one- to three-bedroom apartments in three connected towers. Construction is due to start in Q4 2026, with an anticipated completion in Q1 2029. Starting prices were published at AED 1.28 million in the developer’s February 2026 announcement; confirm today’s price and availability with Jesús.</p>
+        <p class="area-best"><strong>Best for:</strong> Buyers who want a new beach-district address beside Al Marjan’s resort strip</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Community</dt><dd>The Strand, in the Marjan Beach District</dd></div>
+        <div><dt>First release</dt><dd>Lunara, 583 apartments</dd></div>
+        <div><dt>New-project prices from</dt><dd><span data-aed="1280000" data-price-style="million" data-price-original="AED 1.28 million">AED 1.28 million</span></dd></div>
+        <div><dt>Anticipated handover</dt><dd>Q1 2029</dd></div>
+        <div><dt>Al Hamra Village</dt><dd>Short drive along the coast</dd></div>
+        <div><dt>Ras Al Khaimah International Airport</dt><dd>About 20 min</dd></div>
+        <div><dt>Dubai International Airport</dt><dd>About 45–55 min</dd></div>
+      </dl>
+      <p class="area-data__src">The Strand and Lunara figures are from RAK Properties’ official project page and February 2026 announcement. Travel times are approximate.</p>
+      <p class="source-note">Based on developer materials, checked 29 Nov 2026. Confirm price, availability and handover with Jesús on WhatsApp or via the form.</p>
+    </div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Al Marjan Island" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Lunara on The Strand photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/lunara-on-the-strand/card.webp" alt="Lunara on The Strand — podium and pool" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/lunara-on-the-strand/02.webp" alt="Lunara on The Strand — community pool" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/lunara-on-the-strand/03.webp" alt="Lunara on The Strand — evening street" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/lunara-on-the-strand/04.webp" alt="Lunara on The Strand — aerial of The Strand" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/lunara-on-the-strand/05.webp" alt="Lunara on The Strand — terrace" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/lunara-on-the-strand/06.webp" alt="Lunara on The Strand — living room" width="1600" height="900" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/lunara-on-the-strand.html">
+    <div class="card-body">
+      <p class="card-kicker">Al Marjan Island</p>
+      <h4 class="card-title">Lunara on The Strand</h4>
+      <p>RAK Properties · The Strand, Marjan Beach District</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd><span data-aed="1280000" data-price-style="million" data-price-original="AED 1.28 million">AED 1.28 million</span></dd></div>
+        <div><dt>Handover</dt><dd>Q1 2029</dd></div>
+        <div><dt>Plan</dt><dd>TBC</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+    </div></div>
+  </section>
+  <section class="area-section" id="area-mina-al-arab" data-area-section="Mina Al Arab" aria-labelledby="area-mina-al-arab-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Harbour, boulevard and downtown on Raha Island</p>
+        <h2 id="area-mina-al-arab-title">Mina Al Arab</h2>
+        <p>Mina Al Arab, often called Mina, is RAK Properties’ established coastal community in Ras Al Khaimah. Downtown Mina on Raha Island is the urban centre: a boulevard of cafés and shops, a harbour, a park, and homes a few minutes from the beach and a cluster of resorts.</p>
+        <p>The three projects here are all off-plan from RAK Properties. Entry prices run from AED 762,000 for a studio at Skai to larger penthouses further up the range. Official handovers sit between Q2 2028 and Q1 2029, and payment plans include 50/50, 40/60 and 60/40. The developer puts Dubai at about 45 minutes’ drive.</p>
+        <p class="area-best"><strong>Best for:</strong> Investors and end users who want a harbour and downtown address with a mid-range entry price</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Districts in this guide</dt><dd>Downtown Mina and South Harbour, Raha Island</dd></div>
+        <div><dt>New-project prices from</dt><dd><span data-aed="762000" data-price-original="AED 762,000">AED 762,000</span></dd></div>
+        <div><dt>Payment plans</dt><dd>50/50, 40/60 or 60/40</dd></div>
+        <div><dt>Anticipated handovers</dt><dd>Q2 2028 to Q1 2029</dd></div>
+        <div><dt>Dubai</dt><dd>About 45 min</dd></div>
+        <div><dt>Ras Al Khaimah International Airport</dt><dd>About 20 min</dd></div>
+      </dl>
+      <p class="area-data__src">Prices, plans and handovers are from official RAK Properties project pages and factsheets. Travel time to Dubai is from the developer’s Nura page.</p>
+      <p class="source-note">Based on developer materials, checked 29 Nov 2026. Confirm price, availability and handover with Jesús on WhatsApp or via the form.</p>
+    </div>
+    <div class="area-sub" data-sub="current"><h3 class="area-sub__title">Current projects</h3><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Mina Al Arab" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Solera photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/solera/card.webp" alt="Solera — aerial" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/solera/02.webp" alt="Solera — harbour view" width="1600" height="525" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/solera/03.webp" alt="Solera — pool garden" width="1600" height="525" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/solera/04.webp" alt="Solera — terraces at dusk" width="1198" height="855" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/solera/05.webp" alt="Solera — bedroom" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/solera/06.webp" alt="Solera — kitchen and living room" width="1600" height="900" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/solera.html">
+    <div class="card-body">
+      <p class="card-kicker">Mina Al Arab</p>
+      <h4 class="card-title">Solera</h4>
+      <p>RAK Properties · Downtown Mina, Raha Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd><span data-aed="808000" data-price-original="AED 808,000">AED 808,000</span></dd></div>
+        <div><dt>Handover</dt><dd>Q2 2028</dd></div>
+        <div><dt>Plan</dt><dd>50/50</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Mina Al Arab" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Skai photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/skai/card.webp" alt="Skai — harbour exterior" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/skai/02.webp" alt="Skai — building at dusk" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/skai/03.webp" alt="Skai — pool deck" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/skai/04.webp" alt="Skai — living room" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/skai/05.webp" alt="Skai — bedroom" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/skai/06.webp" alt="Skai — club and gym" width="1200" height="800" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/skai.html">
+    <div class="card-body">
+      <p class="card-kicker">Mina Al Arab</p>
+      <h4 class="card-title">Skai</h4>
+      <p>RAK Properties · South Harbour, Raha Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd><span data-aed="762000" data-price-original="AED 762,000">AED 762,000</span></dd></div>
+        <div><dt>Handover</dt><dd>Q2 2028</dd></div>
+        <div><dt>Plan</dt><dd>50/50</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+    </div></div>
+    <div class="area-sub" data-sub="launches"><h3 class="area-sub__title">New launches</h3><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Mina Al Arab" data-launch="yes">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Nura photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/nura/card.webp" alt="Nura — exterior" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/nura/02.webp" alt="Nura — waterfront buildings" width="1600" height="898" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/nura/03.webp" alt="Nura — pool and gardens" width="1271" height="629" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/nura/04.webp" alt="Nura — boulevard" width="1275" height="569" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/nura/05.webp" alt="Nura — lobby" width="1600" height="900" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/nura/06.webp" alt="Nura — living room" width="1121" height="584" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/nura.html">
+    <div class="card-body">
+      <p class="card-kicker">Mina Al Arab</p>
+      <h4 class="card-title">Nura</h4>
+      <p>RAK Properties · Downtown Mina, Raha Island</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd><span data-aed="800000" data-price-original="AED 800,000">AED 800,000</span></dd></div>
+        <div><dt>Handover</dt><dd>Q1 2029</dd></div>
+        <div><dt>Plan</dt><dd>40/60 or 60/40</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+    </div></div>
+  </section>
+  <section class="area-section" id="area-al-hamra" data-area-section="Al Hamra" aria-labelledby="area-al-hamra-title">
+    <div class="area-intro">
+      <div class="area-intro__text">
+        <p class="eyebrow">Golf, marina and a gated village on the coast</p>
+        <h2 id="area-al-hamra-title">Al Hamra</h2>
+        <p>Al Hamra Village is Ras Al Khaimah’s long-established gated community by the sea: an 18-hole championship golf course, a marina and yacht club, Al Hamra Mall, a public beach and a row of resorts, with RAK Central, the emirate’s new business district, rising next door.</p>
+        <p>Al Hamra Greens is a 1,798-apartment community of one- to three-bedroom homes facing the golf course and RAK Central, with prices from AED 1.2 million at launch and a 20/30/50 payment plan. Aila Homes sits in the same master plan, as 200 three- and four-bedroom townhouses. Aila’s price, plan and handover are TBC until the developer publishes them.</p>
+        <p class="area-best"><strong>Best for:</strong> Families and long-term buyers who want golf, a marina and a finished community around them</p>
+      </div>
+      <dl class="area-data">
+        <div><dt>Master community</dt><dd>Al Hamra Village</dd></div>
+        <div><dt>New-project prices from</dt><dd><span data-aed="1200000" data-price-style="million" data-price-original="AED 1.2 million">AED 1.2 million</span></dd></div>
+        <div><dt>Al Hamra Greens payment plan</dt><dd>20/30/50</dd></div>
+        <div><dt>Aila Homes</dt><dd>200 townhouses; price, plan and handover TBC</dd></div>
+        <div><dt>RAK Central</dt><dd>Adjacent</dd></div>
+        <div><dt>Al Marjan Island</dt><dd>Short drive along the coast</dd></div>
+        <div><dt>Ras Al Khaimah International Airport</dt><dd>About 15–20 min</dd></div>
+      </dl>
+      <p class="area-data__src">Greens’ home count and payment plan are from the official Al Hamra Greens site. The AED 1.2 million starting price and Aila’s 200 townhouses are from Al Hamra’s official 5 July 2025 launch announcement.</p>
+      <p class="source-note">Based on developer materials, checked 29 Nov 2026. Confirm price, availability and handover with Jesús on WhatsApp or via the form.</p>
+    </div>
+    <div class="area-sub" data-sub="current"><h3 class="area-sub__title">Current projects</h3><div class="cards">
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Al Hamra" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Al Hamra Greens photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/al-hamra-greens/card.webp" alt="Al Hamra Greens — aerial of Al Hamra" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/al-hamra-greens/02.webp" alt="Al Hamra Greens — golf and towers" width="1200" height="865" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/al-hamra-greens/03.webp" alt="Al Hamra Greens — pool at dusk" width="1200" height="763" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/al-hamra-greens/04.webp" alt="Al Hamra Greens — balcony to the golf course" width="1200" height="826" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/al-hamra-greens/05.webp" alt="Al Hamra Greens — towers from the golf course" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/al-hamra-greens/06.webp" alt="Al Hamra Greens — podium facade" width="1200" height="762" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/al-hamra-greens.html">
+    <div class="card-body">
+      <p class="card-kicker">Al Hamra</p>
+      <h4 class="card-title">Al Hamra Greens</h4>
+      <p>Al Hamra · Al Hamra Village</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd><span data-aed="1200000" data-price-style="million" data-price-original="AED 1.2 million">AED 1.2 million</span></dd></div>
+        <div><dt>Handover</dt><dd>TBC</dd></div>
+        <div><dt>Plan</dt><dd>20/30/50</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+<article class="card project-card" data-status="off-plan" data-city="Ras Al Khaimah" data-location="Ras Al Khaimah" data-area="Al Hamra" data-launch="no">
+  <div class="card-media"><div class="project-slider" data-slider role="region" aria-roledescription="carousel" aria-label="Aila Homes photos">
+  <div class="project-slider__viewport" tabindex="0">
+    <ul class="project-slider__track">
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="1 of 6"><img src="/images/projects/aila-homes/card.webp" alt="Aila Homes — townhouse streets" width="800" height="500" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="2 of 6"><img src="/images/projects/aila-homes/02.webp" alt="Aila Homes — roundabout and roofs" width="1280" height="720" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="3 of 6"><img src="/images/projects/aila-homes/03.webp" alt="Aila Homes — master community aerial" width="1600" height="1040" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="4 of 6"><img src="/images/projects/aila-homes/04.webp" alt="Aila Homes — pool and townhouses" width="1500" height="908" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="5 of 6"><img src="/images/projects/aila-homes/05.webp" alt="Aila Homes — kitchen and dining" width="1280" height="720" loading="lazy" decoding="async"></li>
+      <li class="project-slider__slide" aria-roledescription="slide" aria-label="6 of 6"><img src="/images/projects/aila-homes/06.webp" alt="Aila Homes — living room" width="1280" height="720" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <button type="button" class="project-slider__btn project-slider__btn--prev" data-slider-prev aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="project-slider__btn project-slider__btn--next" data-slider-next aria-label="Next photo"><span aria-hidden="true">›</span></button>
+  <span class="project-slider__count" data-slider-count data-current="1" data-total="6" aria-hidden="true"></span>
+  <div class="project-slider__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span><span></span><span></span><span></span></div>
+</div><span class="status-pill">off plan</span></div>
+  <a class="card-link" href="/projects/aila-homes.html">
+    <div class="card-body">
+      <p class="card-kicker">Al Hamra</p>
+      <h4 class="card-title">Aila Homes</h4>
+      <p>Al Hamra · Al Hamra Village</p>
+      <dl class="fact-list">
+        <div><dt>From</dt><dd>TBC</dd></div>
+        <div><dt>Handover</dt><dd>TBC</dd></div>
+        <div><dt>Plan</dt><dd>TBC</dd></div>
+      </dl>
+      <span class="card-more">View project →</span>
+    </div>
+  </a>
+</article>
+
+    </div></div>
+  </section>
+</section>
 </div>
   </div>
   <section id="enquiry" class="band">
@@ -2916,6 +3205,19 @@
         <li><a href="https://www.tiktok.com/@jmrealtor">TikTok</a></li>
       </ul>
     </div>
+    <div class="footer-explore">
+      <h3 data-i18n="footer.explore">Explore</h3>
+      <ul>
+        <li><a href="/projects.html" data-i18n="nav.offplanMain">Off-plan</a></li>
+        <li><a href="/communities.html" data-i18n="nav.communities">Communities</a></li>
+        <li><a href="/market-insights.html" data-i18n="nav.insights">Market insights</a></li>
+        <li><a href="/tools.html" data-i18n="nav.tools">Tools</a></li>
+        <li><a href="/#off-plan" data-i18n="nav.offplan">Off-plan guide</a></li>
+        <li><a href="/tools.html#golden-visa" data-i18n="nav.golden">Golden Visa</a></li>
+        <li><a href="/#about" data-i18n="nav.about">About</a></li>
+        <li><a href="/seminar.html" data-i18n="nav.seminar">Seminar</a></li>
+      </ul>
+    </div>
   </div>
   <div class="wrap footer-base">
     <p data-i18n="footer.copyright">© 2026 JM Realtor. All rights reserved.</p>
@@ -2925,6 +3227,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span>WhatsApp</span>
 </a>
-<script src="/js/site.js?v=20261129-fx2" defer></script>
+<script src="/js/site.js?v=20261129-nav1" defer></script>
 </body>
 </html>

@@ -12,7 +12,13 @@
     "seminar": "Seminario",
     "whatsapp": "WhatsApp",
     "book": "Reservar cita",
-    "community": "Comunidad"
+    "community": "Comunidad",
+    "dubai": "Dubai",
+    "rak": "RAK",
+    "offplanMain": "Sobre plano",
+    "communities": "Comunidades",
+    "insights": "Mercado",
+    "tools": "Herramientas"
   },
   "hero": {
     "title": "Encuentra tu propiedad soñada en Dubai",
@@ -220,7 +226,8 @@
   "footer": {
     "connectWithUs": "Conéctate con Nosotros",
     "separator": "||",
-    "copyright": "© 2026 JM Realtor. Todos los derechos reservados."
+    "copyright": "© 2026 JM Realtor. Todos los derechos reservados.",
+    "explore": "Explorar"
   },
   "developerPopup": {
     "title": "",
