@@ -112,6 +112,18 @@ document.getElementById("registration-form").addEventListener("submit", function
     seminar_venue: venue,
     reply_to: "jesus@jm-realtor.com"
   };
+  if (window.JMRealtor && typeof window.JMRealtor.notifyLeadWebhook === "function") {
+    window.JMRealtor.notifyLeadWebhook({
+      type: "seminar",
+      from_name: params.name,
+      phone: params.phone,
+      from_email: params.email,
+      venue: params.seminar_venue,
+      income: params.income,
+      project: params.seminar_title,
+      page: location.href
+    });
+  }
   emailjs.send("service_23h1tzg", "template_j86sv0h", params).then(function () {
     return emailjs.send("service_23h1tzg", "template_l0hdbkn", {
       to_name: "Jesus",
