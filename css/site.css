@@ -802,3 +802,9 @@ dialog p { color: var(--muted); }
   *, html.theme-animate body, html.theme-animate .site-header, html.theme-animate .band,
   html.theme-animate .card, html.theme-animate .btn { transition: none !important; animation: none !important; }
 }
+
+/* Developer groups (Abu Dhabi / Dubai) */
+.dev-group-title { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin: 28px 0 12px; text-align: center; }
+.dev-group-title:first-of-type { margin-top: 18px; }
+.dev-logo.on-dark { background: #0e1116; }
+.dev-logo.no-logo .dev-name { color: #1a1208; font-family: var(--sans); font-weight: 700; font-size: 0.82rem; line-height: 1.15; text-align: center; }
