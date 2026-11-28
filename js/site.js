@@ -431,6 +431,25 @@
   var EMAILJS_LEAD_TEMPLATE = "template_lead_register";
   var emailjsReady = null;
 
+  // Google Apps Script or Make.com webhook that forwards the lead to WhatsApp.
+  // Paste the deployed URL here once Jesus provides it (see /lead-relay/README.md).
+  // Leave empty until then: EmailJS still emails jesus@jm-realtor.com, and the
+  // visitor can continue on WhatsApp. Never put a CallMeBot API key in this file.
+  var LEAD_NOTIFY_WEBHOOK_URL = "";
+
+  function notifyLeadWebhook(payload) {
+    if (!LEAD_NOTIFY_WEBHOOK_URL) return Promise.resolve();
+    return fetch(LEAD_NOTIFY_WEBHOOK_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      body: JSON.stringify(payload)
+    }).catch(function () { /* WhatsApp relay is best-effort and must not block the form. */ });
+  }
+
+  window.JMRealtor = window.JMRealtor || {};
+  window.JMRealtor.notifyLeadWebhook = notifyLeadWebhook;
+
   function loadEmailJs() {
     if (window.emailjs) {
       window.emailjs.init(EMAILJS_PUBLIC_KEY);
@@ -495,6 +514,7 @@
       };
       var button = form.querySelector("[type=submit]");
       if (button) button.disabled = true;
+      notifyLeadWebhook(Object.assign({ type: "lead" }, payload));
       loadEmailJs().then(function () {
         return window.emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_LEAD_TEMPLATE, payload);
       }).then(function () {
