@@ -248,68 +248,45 @@
   });
 
   var themeBtn = document.getElementById("theme-toggle");
+  function currentTheme() {
+    var mode = document.documentElement.getAttribute("data-theme");
+    if (mode === "light" || mode === "dark") return mode;
+    if (window.jmTheme && window.jmTheme.stored) return window.jmTheme.stored();
+    return "dark";
+  }
   function paintThemeButton() {
-    if (!themeBtn || !window.jmTheme) return;
-    var mode = null;
-    try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-    var manual = mode === "light" || mode === "dark";
-    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (!themeBtn) return;
+    var dark = currentTheme() === "dark";
     var es = currentLang() === "es";
-    themeBtn.setAttribute("aria-pressed", mode === "dark" ? "true" : "false");
-    var now = es ? (dark ? "oscuro" : "claro") : (dark ? "dark" : "light");
-    var next = manual ? (mode === "light" ? "dark" : "light") : (dark ? "light" : "dark");
-    var nextLabel = { light: es ? "el tema claro" : "the light theme", dark: es ? "el tema oscuro" : "the dark theme", auto: es ? "la hora local" : "the time of day" };
-    var currentLabel = manual
-      ? (es ? (mode === "dark" ? "Tema oscuro fijado." : "Tema claro fijado.") : (mode === "dark" ? "Dark theme is on." : "Light theme is on."))
-      : (es ? "El tema sigue la hora local y ahora es " + now + "." : "Colour theme follows the local time and is currently " + now + ".");
-    themeBtn.setAttribute("aria-label", currentLabel + (es ? " Activar " : " Switch to ") + nextLabel[next] + ".");
+    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+    var currentLabel = dark
+      ? (es ? "Tema oscuro activado." : "Dark theme is on.")
+      : (es ? "Tema claro activado." : "Light theme is on.");
+    var nextLabel = dark
+      ? (es ? "Activar el tema claro." : "Switch to the light theme.")
+      : (es ? "Activar el tema oscuro." : "Switch to the dark theme.");
+    themeBtn.setAttribute("aria-label", currentLabel + " " + nextLabel);
   }
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
-      var mode = null;
-      try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      var next = (mode === "light" || mode === "dark") ? (mode === "light" ? "dark" : "light") : (dark ? "light" : "dark");
-      try {
-        if (next === "auto") localStorage.removeItem("jm-theme");
-        else localStorage.setItem("jm-theme", next);
-      } catch (e) {}
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      window.jmTheme.apply(!reduce);
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      try { localStorage.setItem("jm-theme", next); } catch (e) {}
+      if (window.jmTheme) window.jmTheme.apply();
+      else {
+        document.documentElement.setAttribute("data-theme", next);
+        document.documentElement.style.colorScheme = next;
+      }
       paintThemeButton();
-      if (next === "light" || next === "dark") track("theme_toggle", { theme: next });
+      track("theme_toggle", { theme: next });
     });
   }
-  if (window.jmTheme) {
-    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reduceMotion) document.documentElement.classList.add("theme-animate");
-    window.setInterval(function () {
-      var mode = null;
-      try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-      if (mode === "light" || mode === "dark") return;
-      window.jmTheme.apply(!reduceMotion);
-      paintThemeButton();
-    }, 120000);
-    paintThemeButton();
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("theme-animate");
   }
+  paintThemeButton();
 
   if (currentLang() === "es") setLang("es", false);
 
-  document.querySelectorAll(".video-facade").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var id = button.getAttribute("data-video");
-      if (!id) return;
-      var title = button.getAttribute("data-title") || "Video";
-      var frame = document.createElement("iframe");
-      frame.className = "video-frame" + (button.classList.contains("portrait-video") ? " portrait-video" : "");
-      frame.src = "https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
-      frame.title = title;
-      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-      frame.allowFullscreen = true;
-      frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
-      button.replaceWith(frame);
-    });
-  });
 
   document.querySelectorAll("[data-map]").forEach(function (button) {
     button.addEventListener("click", function () {
@@ -332,11 +309,7 @@
         document.getElementById("dev-title").textContent = button.getAttribute("data-developer") || "";
         document.getElementById("dev-info").textContent = button.getAttribute("data-info") || "";
         var video = document.getElementById("dev-video");
-        var link = button.getAttribute("data-video");
-        if (link) {
-          video.href = link;
-          video.hidden = false;
-        } else {
+        if (video) {
           video.hidden = true;
           video.removeAttribute("href");
         }
@@ -356,76 +329,7 @@
     });
   });
 
-  document.querySelectorAll("[data-tally-open]").forEach(function (link) {
-    link.addEventListener("click", function (event) {
-      event.preventDefault();
-      var id = link.getAttribute("data-tally-open");
-      function openForm() {
-        if (window.Tally && typeof window.Tally.openPopup === "function") {
-          window.Tally.openPopup(id, { emoji: { text: "👋", animation: "wave" }, autoClose: 50000 });
-        } else {
-          location.href = link.href;
-        }
-      }
-      if (window.Tally) {
-        openForm();
-        return;
-      }
-      var script = document.createElement("script");
-      script.src = "https://tally.so/widgets/embed.js";
-      script.async = true;
-      script.onload = function () { setTimeout(openForm, 60); };
-      script.onerror = function () { location.href = link.href; };
-      document.body.appendChild(script);
-    });
-  });
 
-  var CALENDLY_URL = "https://calendly.com/jmrealtor_";
-  var calendlyLoading = null;
-
-  function loadCalendly() {
-    if (window.Calendly && typeof window.Calendly.initPopupWidget === "function") {
-      return Promise.resolve();
-    }
-    if (calendlyLoading) return calendlyLoading;
-    calendlyLoading = new Promise(function (resolve, reject) {
-      var css = document.createElement("link");
-      css.rel = "stylesheet";
-      css.href = "https://assets.calendly.com/assets/external/widget.css";
-      document.head.appendChild(css);
-      var script = document.createElement("script");
-      script.src = "https://assets.calendly.com/assets/external/widget.js";
-      script.async = true;
-      script.onload = function () { resolve(); };
-      script.onerror = function () {
-        calendlyLoading = null;
-        reject(new Error("calendly"));
-      };
-      document.body.appendChild(script);
-    });
-    return calendlyLoading;
-  }
-
-  document.querySelectorAll(".js-calendly").forEach(function (link) {
-    link.href = CALENDLY_URL;
-    link.addEventListener("click", function (event) {
-      if (!/^https?:\/\//i.test(CALENDLY_URL)) {
-        event.preventDefault();
-        return;
-      }
-      event.preventDefault();
-      track("calendly_click");
-      loadCalendly().then(function () {
-        if (window.Calendly && typeof window.Calendly.initPopupWidget === "function") {
-          window.Calendly.initPopupWidget({ url: CALENDLY_URL });
-          return;
-        }
-        location.href = CALENDLY_URL;
-      }).catch(function () {
-        location.href = CALENDLY_URL;
-      });
-    });
-  });
 
   var EMAILJS_PUBLIC_KEY = "vzVUbtkPjvHWfrKma";
   var EMAILJS_SERVICE_ID = "service_23h1tzg";
