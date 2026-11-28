@@ -23,8 +23,9 @@
 <meta name="twitter:description" content="Off-plan and ready homes in Dubai and Abu Dhabi with JM Realtor, plus new Abu Dhabi launches.">
 <meta name="twitter:image" content="https://jm-realtor.com/img/og-image.jpg">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css">
-<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261129-fx2">
+<script src="/js/boot.js?v=20261129-fx2"></script>
+<script src="/js/fx.js?v=20261129-fx2"></script>
 
 </head>
 <body>
@@ -50,6 +51,14 @@
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" lang="es" aria-pressed="false">ES</button>
       </div>
+      <div class="currency-switch" role="group" aria-label="Currency" data-currency-switch>
+        <button type="button" class="currency-switch__now" aria-haspopup="true" aria-expanded="false">AED</button>
+        <div class="currency-switch__opts">
+          <button type="button" data-set-currency="AED" aria-pressed="true">AED</button>
+          <button type="button" data-set-currency="USD" aria-pressed="false">USD</button>
+          <button type="button" data-set-currency="EUR" aria-pressed="false">EUR</button>
+        </div>
+      </div>
       <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="true" aria-label="Dark theme is on. Switch to the light theme.">
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5A8.5 8.5 0 0 1 15.5 3.5z"/></svg>
@@ -58,6 +67,7 @@
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span class="visually-hidden">Menu</span></button>
     </div>
   </div>
+  <p class="currency-banner" data-currency-banner hidden>EUR approximate, rate as of 27 November 2026</p>
 </header>
 <main id="main">
   <div class="wrap" style="padding-top:36px">
@@ -96,7 +106,7 @@
 <section class="city-block" id="abu-dhabi" data-city-block="Abu Dhabi" aria-labelledby="abu-dhabi-title">
   <h2 id="abu-dhabi-title" class="city-title">Abu Dhabi by area</h2>
   <p class="muted city-lede">Pick an area to read what it is like to live there, then compare its current projects and new launches. Figures come from the developers’ own pages and materials, ADREC and DLD; the source of each figure is named on the page.</p>
-  <p class="source-note city-stat">Market context: ADREC recorded AED 117 billion of real estate transactions in Abu Dhabi in H1 2026. Source: ADREC market reports.</p>
+  <p class="source-note city-stat" data-aed="117000000000" data-price-style="billion" data-price-original="Market context: ADREC recorded AED 117 billion of real estate transactions in Abu Dhabi in H1 2026. Source: ADREC market reports.">Market context: ADREC recorded AED 117 billion of real estate transactions in Abu Dhabi in H1 2026. Source: ADREC market reports.</p>
   <div class="area-cards">
     <a class="area-card" href="#area-saadiyat-island" data-area-card="Saadiyat Island">
       <img src="/images/projects/sei-saadiyat/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
@@ -144,12 +154,12 @@
       <div class="area-intro__text">
         <p class="eyebrow">Culture and beach living</p>
         <h2 id="area-saadiyat-island-title">Saadiyat Island</h2>
-        <p>Saadiyat is Abu Dhabi’s cultural island. Its Cultural District holds Louvre Abu Dhabi, Zayed National Museum and Berklee Abu Dhabi, with Guggenheim Abu Dhabi and the Natural History Museum on the way. Homes range from apartments near the museums to villas by the beach.</p><p>The last big piece is Marsa Al Saadiyat, which Aldar presents as an AED 100 billion waterfront destination with a 350-berth marina, 8 km of beach and a 1 km promenade. Talay is its first residential release.</p>
+        <p>Saadiyat is Abu Dhabi’s cultural island. Its Cultural District holds Louvre Abu Dhabi, Zayed National Museum and Berklee Abu Dhabi, with Guggenheim Abu Dhabi and the Natural History Museum on the way. Homes range from apartments near the museums to villas by the beach.</p><p data-aed="100000000000" data-price-style="billion" data-price-original="The last big piece is Marsa Al Saadiyat, which Aldar presents as an AED 100 billion waterfront destination with a 350-berth marina, 8 km of beach and a 1 km promenade. Talay is its first residential release.">The last big piece is Marsa Al Saadiyat, which Aldar presents as an AED 100 billion waterfront destination with a 350-berth marina, 8 km of beach and a 1 km promenade. Talay is its first residential release.</p>
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 42,000/m² (≈ 3,900/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 23,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026</dt><dd>AED 13.3bn (+63%)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="23000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 23,000/m²">AED 23,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd data-aed="13300000000" data-price-style="bn" data-price-original="AED 13.3bn (+63%)">AED 13.3bn (+63%)</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>City centre and Corniche</dt><dd>12 min</dd></div>
         <div><dt>Zayed International Airport</dt><dd>25 min</dd></div>
@@ -183,7 +193,7 @@
       <h4 class="card-title">The Row Saadiyat</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.7 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3700000" data-price-style="million" data-price-original="AED 3.7 million">AED 3.7 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2030</dd></div>
         <div><dt>Plan</dt><dd>65/35</dd></div>
       </dl>
@@ -212,7 +222,7 @@
       <h4 class="card-title">Manarat Living III</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.05 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1050000" data-price-style="million" data-price-original="AED 1.05 million">AED 1.05 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2028</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -241,7 +251,7 @@
       <h4 class="card-title">Nouran Living</h4>
       <p>Aldar · Saadiyat Marina District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 750,000</dd></div>
+        <div><dt>From</dt><dd data-aed="750000" data-price-original="AED 750,000">AED 750,000</dd></div>
         <div><dt>Handover</dt><dd>Q4 2027</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -270,7 +280,7 @@
       <h4 class="card-title">Mandarin Oriental Residences Saadiyat</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 6.5 million</dd></div>
+        <div><dt>From</dt><dd data-aed="6500000" data-price-style="million" data-price-original="AED 6.5 million">AED 6.5 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2028</dd></div>
         <div><dt>Plan</dt><dd>65/35</dd></div>
       </dl>
@@ -299,7 +309,7 @@
       <h4 class="card-title">Mamsha Gardens</h4>
       <p>Aldar · Mamsha Al Saadiyat</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3900000" data-price-style="million" data-price-original="AED 3.9 million">AED 3.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -328,7 +338,7 @@
       <h4 class="card-title">Mamsha Palm</h4>
       <p>Aldar · Mamsha Al Saadiyat</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.7 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3700000" data-price-style="million" data-price-original="AED 3.7 million">AED 3.7 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2028</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -357,7 +367,7 @@
       <h4 class="card-title">The Arthouse</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.3 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3300000" data-price-style="million" data-price-original="AED 3.3 million">AED 3.3 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2028</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -386,7 +396,7 @@
       <h4 class="card-title">The Source Terraces</h4>
       <p>Aldar · Saadiyat Grove</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.22 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2220000" data-price-style="million" data-price-original="AED 2.22 million">AED 2.22 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2027</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -414,7 +424,7 @@
       <h4 class="card-title">Nobu Residences Abu Dhabi</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.6 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3600000" data-price-style="million" data-price-original="AED 3.6 million">AED 3.6 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2027</dd></div>
         <div><dt>Plan</dt><dd>70/30, 10% down</dd></div>
       </dl>
@@ -443,7 +453,7 @@
       <h4 class="card-title">The Source II</h4>
       <p>Aldar · Saadiyat Grove</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.22 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2220000" data-price-style="million" data-price-original="AED 2.22 million">AED 2.22 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2026</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -472,7 +482,7 @@
       <h4 class="card-title">Saadiyat Lagoons</h4>
       <p>Aldar · Saadiyat Lagoons</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 6 million</dd></div>
+        <div><dt>From</dt><dd data-aed="6000000" data-price-style="million" data-price-original="AED 6 million">AED 6 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2027</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -503,7 +513,7 @@
       <h4 class="card-title">Talay and Talay Beach</h4>
       <p>Aldar · Marsa Al Saadiyat</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 13.5 million</dd></div>
+        <div><dt>From</dt><dd data-aed="13500000" data-price-style="million" data-price-original="AED 13.5 million">AED 13.5 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029 – Q4 2030</dd></div>
         <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
       </dl>
@@ -532,7 +542,7 @@
       <h4 class="card-title">Sei Saadiyat</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.95 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2950000" data-price-style="million" data-price-original="AED 2.95 million">AED 2.95 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2030</dd></div>
         <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
       </dl>
@@ -561,7 +571,7 @@
       <h4 class="card-title">Baccarat Residences Saadiyat</h4>
       <p>Aldar · Saadiyat Cultural District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 16 million</dd></div>
+        <div><dt>From</dt><dd data-aed="16000000" data-price-style="million" data-price-original="AED 16 million">AED 16 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2029</dd></div>
         <div><dt>Plan</dt><dd>10/60/30</dd></div>
       </dl>
@@ -580,8 +590,8 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 25,000/m² (≈ 2,320/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 18,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026</dt><dd>AED 7.3bn (+91%)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="18000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 18,000/m²">AED 18,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd data-aed="7300000000" data-price-style="bn" data-price-original="AED 7.3bn (+91%)">AED 7.3bn (+91%)</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Island area</dt><dd>2,500 ha</dd></div>
         <div><dt>Coastline</dt><dd>32 km</dd></div>
@@ -615,7 +625,7 @@
       <h4 class="card-title">Yas Riva Residences</h4>
       <p>Aldar · North Yas, on the canal</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.35 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1350000" data-price-style="million" data-price-original="AED 1.35 million">AED 1.35 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35, 5% down</dd></div>
       </dl>
@@ -644,7 +654,7 @@
       <h4 class="card-title">STELLAR by ELIE SAAB</h4>
       <p>Emirates Developments · Yas Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.2 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2200000" data-price-style="million" data-price-original="AED 2.2 million">AED 2.2 million</dd></div>
         <div><dt>Handover</dt><dd>Dec 2028</dd></div>
         <div><dt>Plan</dt><dd>20/80</dd></div>
       </dl>
@@ -673,7 +683,7 @@
       <h4 class="card-title">Yas Living</h4>
       <p>Aldar · Northeast Yas, on the canal</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 980,000</dd></div>
+        <div><dt>From</dt><dd data-aed="980000" data-price-original="AED 980,000">AED 980,000</dd></div>
         <div><dt>Handover</dt><dd>Q1 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35</dd></div>
       </dl>
@@ -702,7 +712,7 @@
       <h4 class="card-title">Waldorf Astoria Residences Yas Island</h4>
       <p>Aldar · Yas Links</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.8 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3800000" data-price-style="million" data-price-original="AED 3.8 million">AED 3.8 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2028</dd></div>
         <div><dt>Plan</dt><dd>60/40, 5% down</dd></div>
       </dl>
@@ -731,7 +741,7 @@
       <h4 class="card-title">Sama Yas</h4>
       <p>Aldar · Yas Park</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1900000" data-price-style="million" data-price-original="AED 1.9 million">AED 1.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2028</dd></div>
         <div><dt>Plan</dt><dd>50/50, 10% down</dd></div>
       </dl>
@@ -760,7 +770,7 @@
       <h4 class="card-title">Yas Riva</h4>
       <p>Aldar · Yas Gateway</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 8.3 million</dd></div>
+        <div><dt>From</dt><dd data-aed="8300000" data-price-style="million" data-price-original="AED 8.3 million">AED 8.3 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2028</dd></div>
         <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
       </dl>
@@ -789,7 +799,7 @@
       <h4 class="card-title">Gardenia Bay</h4>
       <p>Aldar · Yas Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 707,400</dd></div>
+        <div><dt>From</dt><dd data-aed="707400" data-price-original="AED 707,400">AED 707,400</dd></div>
         <div><dt>Handover</dt><dd>Q4 2028</dd></div>
         <div><dt>Plan</dt><dd>40/60 (current release)</dd></div>
       </dl>
@@ -820,7 +830,7 @@
       <h4 class="card-title">Yas Riva Reserve</h4>
       <p>Aldar · Northeast Yas Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 7.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="7900000" data-price-style="million" data-price-original="AED 7.9 million">AED 7.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2030</dd></div>
         <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
       </dl>
@@ -849,7 +859,7 @@
       <h4 class="card-title">The Canopies at Yas Point</h4>
       <p>Aldar · Yas Point</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.65 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1650000" data-price-style="million" data-price-original="AED 1.65 million">AED 1.65 million</dd></div>
         <div><dt>Handover</dt><dd>2030</dd></div>
         <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
       </dl>
@@ -878,7 +888,7 @@
       <h4 class="card-title">The Orchids at Yas Acres</h4>
       <p>Aldar · Yas Acres</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.35 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3350000" data-price-style="million" data-price-original="AED 3.35 million">AED 3.35 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2030</dd></div>
         <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
       </dl>
@@ -907,7 +917,7 @@
       <h4 class="card-title">Yas Park Place</h4>
       <p>Aldar · North Yas, by Yas Central Park</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.39 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1390000" data-price-style="million" data-price-original="AED 1.39 million">AED 1.39 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2030</dd></div>
         <div><dt>Plan</dt><dd>50/50, 5% down</dd></div>
       </dl>
@@ -936,7 +946,7 @@
       <h4 class="card-title">The Canopies Sanctuary</h4>
       <p>Aldar · Yas Point</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.65 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1650000" data-price-style="million" data-price-original="AED 1.65 million">AED 1.65 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2031</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -964,7 +974,7 @@
       <h4 class="card-title">ICON at Yas Island</h4>
       <p>Advanced Properties · Yas Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.64 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1640000" data-price-style="million" data-price-original="AED 1.64 million">AED 1.64 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2027</dd></div>
         <div><dt>Plan</dt><dd>10/40/50 and other options</dd></div>
       </dl>
@@ -983,8 +993,8 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 18,000/m² (≈ 1,670/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 14,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026 (ADGM: Al Reem + Al Maryah)</dt><dd>AED 10.5bn (+153%)</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="14000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 14,000/m²">AED 14,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026 (ADGM: Al Reem + Al Maryah)</dt><dd data-aed="10500000000" data-price-style="bn" data-price-original="AED 10.5bn (+153%)">AED 10.5bn (+153%)</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Downtown Abu Dhabi</dt><dd>20 min</dd></div>
         <div><dt>Louvre Abu Dhabi</dt><dd>20 min</dd></div>
@@ -1018,7 +1028,7 @@
       <h4 class="card-title">Waterfront by Missoni</h4>
       <p>Emirates Developments · Shams Abu Dhabi</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1900000" data-price-style="million" data-price-original="AED 1.9 million">AED 1.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2030</dd></div>
         <div><dt>Plan</dt><dd>25/75, 35/65 or 40/60</dd></div>
       </dl>
@@ -1047,7 +1057,7 @@
       <h4 class="card-title">The Artery Residences</h4>
       <p>IMKAN · Makers District</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1900000" data-price-style="million" data-price-original="AED 1.9 million">AED 1.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>40/60, 10% down</dd></div>
       </dl>
@@ -1066,8 +1076,8 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 36,000/m² (≈ 3,340/sq ft)</dd></div>
-        <div><dt>Highest apartment price, H1 2026</dt><dd>AED 92,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026 (ADGM: Al Reem + Al Maryah)</dt><dd>AED 10.5bn (+153%)</dd></div>
+        <div><dt>Highest apartment price, H1 2026</dt><dd data-aed="92000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 92,000/m²">AED 92,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026 (ADGM: Al Reem + Al Maryah)</dt><dd data-aed="10500000000" data-price-style="bn" data-price-original="AED 10.5bn (+153%)">AED 10.5bn (+153%)</dd></div>
         <div><dt>New homes expected by 2030</dt><dd>758 units</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>ADGM</dt><dd>4 min</dd></div>
@@ -1101,7 +1111,7 @@
       <h4 class="card-title">Address Residences Al Maryah Island</h4>
       <p>ALAIN · Al Maryah Promenade</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3.7 million</dd></div>
+        <div><dt>From</dt><dd data-aed="3700000" data-price-style="million" data-price-original="AED 3.7 million">AED 3.7 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2030</dd></div>
         <div><dt>Plan</dt><dd>35/65, 5% reservation</dd></div>
       </dl>
@@ -1130,7 +1140,7 @@
       <h4 class="card-title">Jumeirah Residences Al Maryah Island</h4>
       <p>Emirates Developments · Next to The Galleria</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 5.15 million</dd></div>
+        <div><dt>From</dt><dd data-aed="5150000" data-price-style="million" data-price-original="AED 5.15 million">AED 5.15 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2031</dd></div>
         <div><dt>Plan</dt><dd>40/60</dd></div>
       </dl>
@@ -1149,7 +1159,7 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 21,000/m² (≈ 1,950/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 12,000/m²</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="12000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 12,000/m²">AED 12,000/m²</dd></div>
         <div><dt>Homes today, H1 2026</dt><dd>11,070 apartments, 422 villas</dd></div>
         <div><dt>New homes expected by 2030</dt><dd>1,229 units</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
@@ -1184,7 +1194,7 @@
       <h4 class="card-title">Hilton Residences Al Raha</h4>
       <p>Emirates Developments · Al Raha shoreline</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.6 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2600000" data-price-style="million" data-price-original="AED 2.6 million">AED 2.6 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2028</dd></div>
         <div><dt>Plan</dt><dd>20/80</dd></div>
       </dl>
@@ -1203,8 +1213,8 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 40,000/m² (≈ 3,720/sq ft)</dd></div>
-        <div><dt>Highest apartment price, H1 2026</dt><dd>AED 52,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026</dt><dd>AED 2.9bn</dd></div>
+        <div><dt>Highest apartment price, H1 2026</dt><dd data-aed="52000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 52,000/m²">AED 52,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd data-aed="2900000000" data-price-style="bn" data-price-original="AED 2.9bn">AED 2.9bn</dd></div>
         <div><dt>New homes expected by 2030</dt><dd>1,900 units</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Aldar projects on sale</dt><dd>3 (Terraces 501 homes, Beach House 862)</dd></div>
@@ -1236,7 +1246,7 @@
       <h4 class="card-title">Fahid Beach Terraces</h4>
       <p>Aldar · Fahid Island beachfront</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.46 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2460000" data-price-style="million" data-price-original="AED 2.46 million">AED 2.46 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -1265,7 +1275,7 @@
       <h4 class="card-title">The Beach House Fahid</h4>
       <p>Aldar · Central Fahid Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.8 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1800000" data-price-style="million" data-price-original="AED 1.8 million">AED 1.8 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -1294,7 +1304,7 @@
       <h4 class="card-title">Fahid Beach Residences</h4>
       <p>Aldar · Fahid Island beachfront</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4 million</dd></div>
+        <div><dt>From</dt><dd data-aed="4000000" data-price-style="million" data-price-original="AED 4 million">AED 4 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2029</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -1309,12 +1319,12 @@
       <div class="area-intro__text">
         <p class="eyebrow">Sport and outdoor living</p>
         <h2 id="area-hudayriyat-island-title">Hudayriyat Island</h2>
-        <p>Modon presents Hudayriyat as Abu Dhabi’s island for sport, wellness and outdoor living: a low-density masterplan of 51 million m², about 10 minutes from the city, with a 220 km cycling network. Its first large residential release, Hudayriyat Golf Estates, wraps around an 18-hole course.</p><p>Modon reported more than AED 13 billion in sales within days of that launch.</p>
+        <p>Modon presents Hudayriyat as Abu Dhabi’s island for sport, wellness and outdoor living: a low-density masterplan of 51 million m², about 10 minutes from the city, with a 220 km cycling network. Its first large residential release, Hudayriyat Golf Estates, wraps around an 18-hole course.</p><p data-aed="13000000000" data-price-style="billion" data-price-original="Modon reported more than AED 13 billion in sales within days of that launch.">Modon reported more than AED 13 billion in sales within days of that launch.</p>
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 24,000/m² (≈ 2,230/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 15,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026</dt><dd>AED 19.0bn, 27% of the emirate</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="15000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 15,000/m²">AED 15,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd data-aed="19000000000" data-price-style="bn" data-price-original="AED 19.0bn, 27% of the emirate">AED 19.0bn, 27% of the emirate</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Abu Dhabi city</dt><dd>10 min</dd></div>
         <div><dt>Cycling network</dt><dd>220 km</dd></div>
@@ -1348,7 +1358,7 @@
       <h4 class="card-title">Hudayriyat Golf Estates</h4>
       <p>Modon · Hudayriyat Island</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4.2 million</dd></div>
+        <div><dt>From</dt><dd data-aed="4200000" data-price-style="million" data-price-original="AED 4.2 million">AED 4.2 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2030</dd></div>
         <div><dt>Plan</dt><dd>40/60</dd></div>
       </dl>
@@ -1367,11 +1377,11 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 16,000/m² (≈ 1,490/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 16,000/m²</dd></div>
-        <div><dt>Home sales value, H1 2026</dt><dd>AED 1.9bn</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="16000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 16,000/m²">AED 16,000/m²</dd></div>
+        <div><dt>Home sales value, H1 2026</dt><dd data-aed="1900000000" data-price-style="bn" data-price-original="AED 1.9bn">AED 1.9bn</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Retail and F&amp;B at Bloom Living</dt><dd>20,000 m²</dd></div>
-        <div><dt>Starting price at Alhambra</dt><dd>AED 865,000</dd></div>
+        <div><dt>Starting price at Alhambra</dt><dd data-aed="865000" data-price-original="AED 865,000">AED 865,000</dd></div>
       </dl>
       <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -1400,7 +1410,7 @@
       <h4 class="card-title">Alhambra at Bloom Living</h4>
       <p>Bloom Holding · Bloom Living</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 865,000</dd></div>
+        <div><dt>From</dt><dd data-aed="865000" data-price-original="AED 865,000">AED 865,000</dd></div>
         <div><dt>Handover</dt><dd>Q3 2030</dd></div>
         <div><dt>Plan</dt><dd>40/60, 5% down</dd></div>
       </dl>
@@ -1419,8 +1429,8 @@
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>AED 14,000/m² (≈ 1,300/sq ft)</dd></div>
-        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>AED 6,000/m²</dd></div>
-        <div><dt>Highest villa price, H1 2026</dt><dd>AED 26,000/m²</dd></div>
+        <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd data-aed="6000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 6,000/m²">AED 6,000/m²</dd></div>
+        <div><dt>Highest villa price, H1 2026</dt><dd data-aed="26000" data-price-style="per" data-price-unit="/m²" data-price-original="AED 26,000/m²">AED 26,000/m²</dd></div>
         <div><dt>New homes expected by 2030</dt><dd>3,294 units (1,938 apartments, 1,356 villas)</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
       </dl>
@@ -1451,7 +1461,7 @@
       <h4 class="card-title">Fay Alreeman II</h4>
       <p>Aldar · Alreeman II</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.88 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2880000" data-price-style="million" data-price-original="AED 2.88 million">AED 2.88 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2027</dd></div>
         <div><dt>Plan</dt><dd>30/70 or 40/60</dd></div>
       </dl>
@@ -1466,14 +1476,14 @@
       <div class="area-intro__text">
         <p class="eyebrow">Between two cities</p>
         <h2 id="area-al-ghadeer-title">Al Ghadeer</h2>
-        <p>Al Ghadeer sits on the main road between Abu Dhabi and Dubai, right on the border of the two emirates. Aldar describes it as an open, quieter setting with quick access to highways, business zones and both cities.</p><p>Aldar has released three new villa and townhouse communities here in 2026, with entry prices under AED 2 million and an Aldar-run British-curriculum school planned.</p>
+        <p>Al Ghadeer sits on the main road between Abu Dhabi and Dubai, right on the border of the two emirates. Aldar describes it as an open, quieter setting with quick access to highways, business zones and both cities.</p><p data-aed="2000000" data-price-style="million" data-price-original="Aldar has released three new villa and townhouse communities here in 2026, with entry prices under AED 2 million and an Aldar-run British-curriculum school planned.">Aldar has released three new villa and townhouse communities here in 2026, with entry prices under AED 2 million and an Aldar-run British-curriculum school planned.</p>
       </div>
       <dl class="area-data">
         <div><dt>Avg apartment sale price, H1 2026</dt><dd>TBC</dd></div>
         <div><dt>Avg villa/townhouse sale price, H1 2026</dt><dd>TBC</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Aldar homes launched in 2026</dt><dd>1,242 across 3 releases</dd></div>
-        <div><dt>Entry price, Al Ghadeer Gardens</dt><dd>AED 1.7 million</dd></div>
+        <div><dt>Entry price, Al Ghadeer Gardens</dt><dd data-aed="1700000" data-price-style="million" data-price-original="AED 1.7 million">AED 1.7 million</dd></div>
       </dl>
       <p class="area-data__src">Prices and sales: ADREC market report, H1 2026 (official). Averages mix product types; sq ft values are our conversion, an estimate. Travel times: developers.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -1502,7 +1512,7 @@
       <h4 class="card-title">Al Ghadeer Parks</h4>
       <p>Aldar · Al Ghadeer (Seih Sdeirah)</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.9 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1900000" data-price-style="million" data-price-original="AED 1.9 million">AED 1.9 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2031</dd></div>
         <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
       </dl>
@@ -1531,7 +1541,7 @@
       <h4 class="card-title">Al Ghadeer Gardens, Phase 2</h4>
       <p>Aldar · Al Ghadeer (Seih Sdeirah)</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.85 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1850000" data-price-style="million" data-price-original="AED 1.85 million">AED 1.85 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2030</dd></div>
         <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
       </dl>
@@ -1560,7 +1570,7 @@
       <h4 class="card-title">Al Ghadeer Gardens, Phase 1</h4>
       <p>Aldar · Al Ghadeer (Seih Sdeirah)</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.7 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1700000" data-price-style="million" data-price-original="AED 1.7 million">AED 1.7 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>55/45, 5% down</dd></div>
       </dl>
@@ -1578,7 +1588,7 @@
   <div class="area-cards" style="grid-template-columns:minmax(0,340px)">
     <a class="area-card area-card--facts" href="#area-ajmal-makan-city" data-area-card="Ajmal Makan City">
       <img src="/images/projects/ajmal-makan-city/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Ajmal Makan City</strong><span>A waterfront city of islands, from studios to private-beach mansions</span><span class="area-card__best">Best for: Families, island lifestyle and long-term buyers</span><span class="area-card__facts"><b>From AED 464K</b> · Studios to mansions · Ajmal Makan</span><em>See all 6 projects →</em></span>
+      <span class="area-card__body"><strong>Ajmal Makan City</strong><span>A waterfront city of islands, from studios to private-beach mansions</span><span class="area-card__best">Best for: Families, island lifestyle and long-term buyers</span><span class="area-card__facts"><b data-aed="464000" data-price-style="k" data-price-original="From AED 464K">From AED 464K</b> · Studios to mansions · Ajmal Makan</span><em>See all 6 projects →</em></span>
     </a>
   </div>
   <section class="area-section" id="area-ajmal-makan-city" data-area-section="Ajmal Makan City" aria-labelledby="area-ajmal-makan-city-title">
@@ -1594,7 +1604,7 @@
         <div><dt>Planned population</dt><dd>60,000 residents</dd></div>
         <div><dt>Average sale price per sq ft</dt><dd>TBC</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 464,000</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="464000" data-price-original="AED 464,000">AED 464,000</dd></div>
         <div><dt>Dubai International Airport</dt><dd>35 min</dd></div>
         <div><dt>Sharjah International Airport</dt><dd>22 min</dd></div>
         <div><dt>Sharjah University City</dt><dd>20 min</dd></div>
@@ -1627,7 +1637,7 @@
       <h4 class="card-title">Al Thuraya Island</h4>
       <p>Ajmal Makan · Ajmal Makan City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4.05 million</dd></div>
+        <div><dt>From</dt><dd data-aed="4050000" data-price-style="million" data-price-original="AED 4.05 million">AED 4.05 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2027</dd></div>
         <div><dt>Plan</dt><dd>10/30/60</dd></div>
       </dl>
@@ -1656,7 +1666,7 @@
       <h4 class="card-title">Blue Bay Walk</h4>
       <p>Ajmal Makan · Ajmal Makan City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 464,000</dd></div>
+        <div><dt>From</dt><dd data-aed="464000" data-price-original="AED 464,000">AED 464,000</dd></div>
         <div><dt>Handover</dt><dd>Ready</dd></div>
         <div><dt>Plan</dt><dd>30/70, 50/50 or cash</dd></div>
       </dl>
@@ -1685,7 +1695,7 @@
       <h4 class="card-title">Sun Island</h4>
       <p>Ajmal Makan · Ajmal Makan City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3,075,000</dd></div>
+        <div><dt>From</dt><dd data-aed="3075000" data-price-original="AED 3,075,000">AED 3,075,000</dd></div>
         <div><dt>Handover</dt><dd>Ready</dd></div>
         <div><dt>Plan</dt><dd>30/70, 50/50 or cash</dd></div>
       </dl>
@@ -1714,7 +1724,7 @@
       <h4 class="card-title">Ajmal Makan City</h4>
       <p>Ajmal Makan · Sharjah Waterfront</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 464,000</dd></div>
+        <div><dt>From</dt><dd data-aed="464000" data-price-original="AED 464,000">AED 464,000</dd></div>
         <div><dt>Handover</dt><dd>By island</dd></div>
         <div><dt>Plan</dt><dd>By project</dd></div>
       </dl>
@@ -1745,7 +1755,7 @@
       <h4 class="card-title">Blue Beach Residence</h4>
       <p>Ajmal Makan · Ajmal Makan City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 827,000</dd></div>
+        <div><dt>From</dt><dd data-aed="827000" data-price-original="AED 827,000">AED 827,000</dd></div>
         <div><dt>Handover</dt><dd>Q1 2028</dd></div>
         <div><dt>Plan</dt><dd>10/30/60 (local plan)</dd></div>
       </dl>
@@ -1774,7 +1784,7 @@
       <h4 class="card-title">The View Island</h4>
       <p>Ajmal Makan · Ajmal Makan City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2,494,000</dd></div>
+        <div><dt>From</dt><dd data-aed="2494000" data-price-original="AED 2,494,000">AED 2,494,000</dd></div>
         <div><dt>Handover</dt><dd>Q1 2028</dd></div>
         <div><dt>Plan</dt><dd>10/30/60</dd></div>
       </dl>
@@ -1792,39 +1802,39 @@
   <div class="area-cards">
     <a class="area-card area-card--facts area-card--noimg" href="#area-dubai-jvc" data-area-card="JVC">
       <span class="area-card__ph" aria-hidden="true">Photo needs permission</span>
-      <span class="area-card__body"><strong>JVC</strong><span>A ring of low-rise streets and parks between the two main highways</span><span class="area-card__best">Best for: Lower entry prices and steady rental demand</span><span class="area-card__facts"><b>From AED 476K</b> · Apartments, duplexes, penthouses, townhouses · Danube, Binghatti</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>JVC</strong><span>A ring of low-rise streets and parks between the two main highways</span><span class="area-card__best">Best for: Lower entry prices and steady rental demand</span><span class="area-card__facts"><b data-aed="476000" data-price-style="k" data-price-original="From AED 476K">From AED 476K</b> · Apartments, duplexes, penthouses, townhouses · Danube, Binghatti</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts area-card--noimg" href="#area-dubai-production-city" data-area-card="Dubai Production City">
       <span class="area-card__ph" aria-hidden="true">Photo needs permission</span>
-      <span class="area-card__body"><strong>Production City</strong><span>A quieter media and residential district off Sheikh Mohammed Bin Zayed Road</span><span class="area-card__best">Best for: Buyers starting with a small budget</span><span class="area-card__facts"><b>From AED 558K</b> · Apartments, duplexes · Vision, ASAK</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>Production City</strong><span>A quieter media and residential district off Sheikh Mohammed Bin Zayed Road</span><span class="area-card__best">Best for: Buyers starting with a small budget</span><span class="area-card__facts"><b data-aed="558000" data-price-style="k" data-price-original="From AED 558K">From AED 558K</b> · Apartments, duplexes · Vision, ASAK</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-downtown" data-area-card="Downtown Dubai">
       <img src="/img/opt/projects_html/one.jpg.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Downtown</strong><span>Burj Khalifa, Dubai Mall and the fountain lake on your doorstep</span><span class="area-card__best">Best for: City living and short-stay rental demand</span><span class="area-card__facts"><b>From AED 2.61M</b> · Apartments, penthouses, branded residences · Binghatti, Arada</span><em>See all 2 projects →</em></span>
+      <span class="area-card__body"><strong>Downtown</strong><span>Burj Khalifa, Dubai Mall and the fountain lake on your doorstep</span><span class="area-card__best">Best for: City living and short-stay rental demand</span><span class="area-card__facts"><b data-aed="2610000" data-price-style="m" data-price-original="From AED 2.61M">From AED 2.61M</b> · Apartments, penthouses, branded residences · Binghatti, Arada</span><em>See all 2 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-creek-harbour" data-area-card="Dubai Creek Harbour">
       <img src="/images/projects/valia/valia-1.webp" alt="" width="800" height="500" loading="lazy" decoding="async" style="object-position:82% center">
-      <span class="area-card__body"><strong>Creek Harbour</strong><span>Emaar’s waterfront district facing the Downtown skyline across the creek</span><span class="area-card__best">Best for: Skyline views and first investments with Emaar</span><span class="area-card__facts"><b>From AED 1.79M</b> · Apartments, townhouses, branded residences · Emaar</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>Creek Harbour</strong><span>Emaar’s waterfront district facing the Downtown skyline across the creek</span><span class="area-card__best">Best for: Skyline views and first investments with Emaar</span><span class="area-card__facts"><b data-aed="1790000" data-price-style="m" data-price-original="From AED 1.79M">From AED 1.79M</b> · Apartments, townhouses, branded residences · Emaar</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-marina" data-area-card="Dubai Marina">
       <img src="/images/projects/marina-cove/marina-cove-1.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Marina</strong><span>Towers around a canal marina, next to JBR beach</span><span class="area-card__best">Best for: Holiday lets and long-term tenants</span><span class="area-card__facts"><b>From AED 4.58M</b> · Apartments, branded residences, penthouses · Emaar, IRTH</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>Marina</strong><span>Towers around a canal marina, next to JBR beach</span><span class="area-card__best">Best for: Holiday lets and long-term tenants</span><span class="area-card__facts"><b data-aed="4580000" data-price-style="m" data-price-original="From AED 4.58M">From AED 4.58M</b> · Apartments, branded residences, penthouses · Emaar, IRTH</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts area-card--noimg" href="#area-dubai-palm" data-area-card="Palm Jumeirah">
       <span class="area-card__ph" aria-hidden="true">Photo needs permission</span>
-      <span class="area-card__body"><strong>Palm</strong><span>The palm-shaped island of beach homes, resorts and branded towers</span><span class="area-card__best">Best for: Prime and beachfront buyers</span><span class="area-card__facts"><b>From AED 6.63M</b> · Apartments, penthouses, duplexes · OMNIYAT, BEYOND</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>Palm</strong><span>The palm-shaped island of beach homes, resorts and branded towers</span><span class="area-card__best">Best for: Prime and beachfront buyers</span><span class="area-card__facts"><b data-aed="6630000" data-price-style="m" data-price-original="From AED 6.63M">From AED 6.63M</b> · Apartments, penthouses, duplexes · OMNIYAT, BEYOND</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-expo-city" data-area-card="Expo City Dubai">
       <img src="/images/projects/terra-woods/terra-woods-1.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Expo City</strong><span>The former Expo 2020 site, now a green city district near Al Maktoum Airport</span><span class="area-card__best">Best for: Patient buyers looking for long-term growth</span><span class="area-card__facts"><b>From AED 1.6M</b> · Apartments, villas, townhouses · Expo City Dubai, Emaar</span><em>See all 3 projects →</em></span>
+      <span class="area-card__body"><strong>Expo City</strong><span>The former Expo 2020 site, now a green city district near Al Maktoum Airport</span><span class="area-card__best">Best for: Patient buyers looking for long-term growth</span><span class="area-card__facts"><b data-aed="1600000" data-price-style="m" data-price-original="From AED 1.6M">From AED 1.6M</b> · Apartments, villas, townhouses · Expo City Dubai, Emaar</span><em>See all 3 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-dubailand" data-area-card="Dubailand">
       <img src="/images/projects/athlon/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Dubailand</strong><span>Aldar’s new master communities off Emirates Road</span><span class="area-card__best">Best for: Families who want a villa, parks and space</span><span class="area-card__facts"><b>From AED 990K</b> · Apartments, townhouses, villas · Aldar</span><em>See all 7 projects →</em></span>
+      <span class="area-card__body"><strong>Dubailand</strong><span>Aldar’s new master communities off Emirates Road</span><span class="area-card__best">Best for: Families who want a villa, parks and space</span><span class="area-card__facts"><b data-aed="990000" data-price-style="k" data-price-original="From AED 990K">From AED 990K</b> · Apartments, townhouses, villas · Aldar</span><em>See all 7 projects →</em></span>
     </a>
     <a class="area-card area-card--facts" href="#area-dubai-islands" data-area-card="Dubai Islands">
       <img src="/images/projects/shione-by-beyond/card.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
-      <span class="area-card__body"><strong>Dubai Islands</strong><span>New beachfront islands off the Deira coast</span><span class="area-card__best">Best for: Beach living close to old Dubai and the airport</span><span class="area-card__facts"><b>From AED 2.75M</b> · Apartments, duplexes · BEYOND</span><em>See the project →</em></span>
+      <span class="area-card__body"><strong>Dubai Islands</strong><span>New beachfront islands off the Deira coast</span><span class="area-card__best">Best for: Beach living close to old Dubai and the airport</span><span class="area-card__facts"><b data-aed="2750000" data-price-style="m" data-price-original="From AED 2.75M">From AED 2.75M</b> · Apartments, duplexes · BEYOND</span><em>See the project →</em></span>
     </a>
   </div>
   <section class="area-section" id="area-dubai-jvc" data-area-section="JVC" aria-labelledby="area-dubai-jvc-title">
@@ -1836,16 +1846,16 @@
         <p class="area-best"><strong>Best for:</strong> Lower entry prices and steady rental demand</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 1.0M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 1,310</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 1.6M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="1000000" data-price-style="m" data-price-original="AED 1.0M">AED 1.0M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="1310" data-price-original="AED 1,310">AED 1,310</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="1600000" data-price-style="m" data-price-original="AED 1.6M">AED 1.6M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Sales in 2025</dt><dd>18,782 transactions</dd></div>
         <div><dt>Dubai Marina</dt><dd>18 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>22 min</dd></div>
         <div><dt>DXB airport</dt><dd>25–35 min</dd></div>
         <div><dt>DWC airport</dt><dd>20–28 min off-peak</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 476K</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="476000" data-price-style="k" data-price-original="AED 476K">AED 476K</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (306 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Sales in 2025: Off Plan Insider. Travel times: Nakheel.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -1861,7 +1871,7 @@
       <h4 class="card-title">Sky Level 1</h4>
       <p>Object 1 · Jumeirah Village Circle</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 966,262</dd></div>
+        <div><dt>From</dt><dd data-aed="966262" data-price-original="AED 966,262">AED 966,262</dd></div>
         <div><dt>Handover</dt><dd>Q2 2029</dd></div>
         <div><dt>Plan</dt><dd>20/20/60</dd></div>
       </dl>
@@ -1877,7 +1887,7 @@
       <h4 class="card-title">Serenz</h4>
       <p>Danube · Jumeirah Village Circle</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 907,000</dd></div>
+        <div><dt>From</dt><dd data-aed="907000" data-price-original="AED 907,000">AED 907,000</dd></div>
         <div><dt>Handover</dt><dd>Q4 2029</dd></div>
         <div><dt>Plan</dt><dd>10/90</dd></div>
       </dl>
@@ -1893,7 +1903,7 @@
       <h4 class="card-title">Binghatti Etherea</h4>
       <p>Binghatti · Jumeirah Village Circle</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 742,049</dd></div>
+        <div><dt>From</dt><dd data-aed="742049" data-price-original="AED 742,049">AED 742,049</dd></div>
         <div><dt>Handover</dt><dd>Q4 2027</dd></div>
         <div><dt>Plan</dt><dd>20/50/30</dd></div>
       </dl>
@@ -1912,15 +1922,15 @@
         <p class="area-best"><strong>Best for:</strong> Buyers starting with a small budget</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 950K</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 1,235</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 1.5M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="950000" data-price-style="k" data-price-original="AED 950K">AED 950K</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="1235" data-price-original="AED 1,235">AED 1,235</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="1500000" data-price-style="m" data-price-original="AED 1.5M">AED 1.5M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Dubai Marina</dt><dd>19 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>23 min</dd></div>
         <div><dt>DXB airport</dt><dd>28 min</dd></div>
         <div><dt>DWC airport</dt><dd>about 20 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 558K</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="558000" data-price-style="k" data-price-original="AED 558K">AED 558K</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (28 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Travel times checked 29 Nov 2026.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -1936,7 +1946,7 @@
       <h4 class="card-title">Lawncrest</h4>
       <p>Zimaya · Dubai Production City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 595,000</dd></div>
+        <div><dt>From</dt><dd data-aed="595000" data-price-original="AED 595,000">AED 595,000</dd></div>
         <div><dt>Handover</dt><dd>Q2 2029</dd></div>
         <div><dt>Plan</dt><dd>15/60/25</dd></div>
       </dl>
@@ -1952,7 +1962,7 @@
       <h4 class="card-title">Floarea Lakes</h4>
       <p>Mashriq Elite · Dubai Production City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 709,000</dd></div>
+        <div><dt>From</dt><dd data-aed="709000" data-price-original="AED 709,000">AED 709,000</dd></div>
         <div><dt>Handover</dt><dd>Q4 2028</dd></div>
         <div><dt>Plan</dt><dd>20/30/50</dd></div>
       </dl>
@@ -1968,7 +1978,7 @@
       <h4 class="card-title">Golf Terrace Residences</h4>
       <p>ASAK · Dubai Production City</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 785,000</dd></div>
+        <div><dt>From</dt><dd data-aed="785000" data-price-original="AED 785,000">AED 785,000</dd></div>
         <div><dt>Handover</dt><dd>Q4 2027</dd></div>
         <div><dt>Plan</dt><dd>5/25/70</dd></div>
       </dl>
@@ -1987,14 +1997,14 @@
         <p class="area-best"><strong>Best for:</strong> City living and short-stay rental demand</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 2.1M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 2,480</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 3.4M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="2100000" data-price-style="m" data-price-original="AED 2.1M">AED 2.1M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="2480" data-price-original="AED 2,480">AED 2,480</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="3400000" data-price-style="m" data-price-original="AED 3.4M">AED 3.4M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>DXB airport</dt><dd>15–25 min</dd></div>
         <div><dt>Dubai Marina</dt><dd>about 20 min</dd></div>
         <div><dt>Palm Jumeirah</dt><dd>20–40 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 2.61M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="2610000" data-price-style="m" data-price-original="AED 2.61M">AED 2.61M</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (63 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Travel times checked 29 Nov 2026.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -2024,7 +2034,7 @@
       <h4 class="card-title">Avarra by Palace</h4>
       <p>Emaar · Business Bay, next to Downtown</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2,720,888</dd></div>
+        <div><dt>From</dt><dd data-aed="2720888" data-price-original="AED 2,720,888">AED 2,720,888</dd></div>
         <div><dt>Handover</dt><dd>June 2031</dd></div>
         <div><dt>Plan</dt><dd>10/80/10</dd></div>
       </dl>
@@ -2040,7 +2050,7 @@
           <h4 class="card-title">One Residence</h4>
           <p>Downtown Dubai · Downtown Dubai</p>
           <dl class="fact-list">
-      <div><dt>From</dt><dd>From AED 1.34 million</dd></div>
+      <div><dt>From</dt><dd data-aed="1340000" data-price-style="million" data-price-original="From AED 1.34 million">From AED 1.34 million</dd></div>
       <div><dt>Handover</dt><dd>March 2027</dd></div>
       <div><dt>Plan</dt><dd>50/50</dd></div>
     </dl>
@@ -2058,15 +2068,15 @@
         <p class="area-best"><strong>Best for:</strong> Skyline views and first investments with Emaar</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 1.8M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 2,400</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 2.8M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="1800000" data-price-style="m" data-price-original="AED 1.8M">AED 1.8M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="2400" data-price-original="AED 2,400">AED 2,400</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="2800000" data-price-style="m" data-price-original="AED 2.8M">AED 2.8M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>DXB airport</dt><dd>10 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>15 min</dd></div>
         <div><dt>Dubai Marina</dt><dd>25 min</dd></div>
         <div><dt>DWC airport</dt><dd>40 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 1.79M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="1790000" data-price-style="m" data-price-original="AED 1.79M">AED 1.79M</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (51 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Travel times: Emaar.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -2097,7 +2107,7 @@
       <h4 class="card-title">Valia</h4>
       <p>Emaar · Dubai Creek Harbour</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.96 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1960000" data-price-style="million" data-price-original="AED 1.96 million">AED 1.96 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2030</dd></div>
         <div><dt>Plan</dt><dd>10/70/20</dd></div>
       </dl>
@@ -2130,7 +2140,7 @@
       <h4 class="card-title">Creek Bay</h4>
       <p>Emaar · Dubai Creek Harbour</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3,252,888</dd></div>
+        <div><dt>From</dt><dd data-aed="3252888" data-price-original="AED 3,252,888">AED 3,252,888</dd></div>
         <div><dt>Handover</dt><dd>Q2 2030</dd></div>
         <div><dt>Plan</dt><dd>10/70/20</dd></div>
       </dl>
@@ -2160,7 +2170,7 @@
       <h4 class="card-title">Creek Haven</h4>
       <p>Emaar · Dubai Creek Harbour</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 3,169,888</dd></div>
+        <div><dt>From</dt><dd data-aed="3169888" data-price-original="AED 3,169,888">AED 3,169,888</dd></div>
         <div><dt>Handover</dt><dd>Q1 2030</dd></div>
         <div><dt>Plan</dt><dd>80/20, 10% down</dd></div>
       </dl>
@@ -2179,14 +2189,14 @@
         <p class="area-best"><strong>Best for:</strong> Holiday lets and long-term tenants</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 1.4M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 1,700</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 2.4M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="1400000" data-price-style="m" data-price-original="AED 1.4M">AED 1.4M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="1700" data-price-original="AED 1,700">AED 1,700</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="2400000" data-price-style="m" data-price-original="AED 2.4M">AED 2.4M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Palm Jumeirah</dt><dd>11 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>20 min</dd></div>
         <div><dt>DXB airport</dt><dd>29 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 4.58M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="4580000" data-price-style="m" data-price-original="AED 4.58M">AED 4.58M</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (85 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Travel times checked 29 Nov 2026.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -2217,7 +2227,7 @@
       <h4 class="card-title">Marina Cove</h4>
       <p>Emaar · Dubai Marina</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4,575,888</dd></div>
+        <div><dt>From</dt><dd data-aed="4575888" data-price-original="AED 4,575,888">AED 4,575,888</dd></div>
         <div><dt>Handover</dt><dd>TBC</dd></div>
         <div><dt>Plan</dt><dd>80/20</dd></div>
       </dl>
@@ -2247,7 +2257,7 @@
       <h4 class="card-title">Sobha SeaHaven</h4>
       <p>Sobha Realty · Dubai Harbour, by Dubai Marina</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4.22 million</dd></div>
+        <div><dt>From</dt><dd data-aed="4220000" data-price-style="million" data-price-original="AED 4.22 million">AED 4.22 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2026</dd></div>
         <div><dt>Plan</dt><dd>80/20</dd></div>
       </dl>
@@ -2276,7 +2286,7 @@
       <h4 class="card-title">Hilton Residences Dubai JLT</h4>
       <p>Emirates Developments · Jumeirah Lake Towers (JLT)</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.8 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2800000" data-price-style="million" data-price-original="AED 2.8 million">AED 2.8 million</dd></div>
         <div><dt>Handover</dt><dd>Sep 2027</dd></div>
         <div><dt>Plan</dt><dd>35/65</dd></div>
       </dl>
@@ -2295,15 +2305,15 @@
         <p class="area-best"><strong>Best for:</strong> Prime and beachfront buyers</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 3.3M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 2,860</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 5.9M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="3300000" data-price-style="m" data-price-original="AED 3.3M">AED 3.3M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="2860" data-price-original="AED 2,860">AED 2,860</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="5900000" data-price-style="m" data-price-original="AED 5.9M">AED 5.9M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>Dubai Marina</dt><dd>15–30 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>20–40 min</dd></div>
         <div><dt>DXB airport</dt><dd>30–60 min</dd></div>
         <div><dt>DWC airport</dt><dd>40–60 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 6.63M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="6630000" data-price-style="m" data-price-original="AED 6.63M">AED 6.63M</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (20 buildings with 1-bed sales). Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Off Plan Insider — Dubai areas and districts tracker, Nov 2026. Travel times checked 29 Nov 2026.</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -2319,7 +2329,7 @@
       <h4 class="card-title">PASSO</h4>
       <p>BEYOND · West Crescent, Palm Jumeirah</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 5.5 million</dd></div>
+        <div><dt>From</dt><dd data-aed="5500000" data-price-style="million" data-price-original="AED 5.5 million">AED 5.5 million</dd></div>
         <div><dt>Handover</dt><dd>Q3 2029</dd></div>
         <div><dt>Plan</dt><dd>10/50/40</dd></div>
       </dl>
@@ -2335,7 +2345,7 @@
       <h4 class="card-title">Como Residences</h4>
       <p>Nakheel · Palm Jumeirah</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 21 million</dd></div>
+        <div><dt>From</dt><dd data-aed="21000000" data-price-style="million" data-price-original="AED 21 million">AED 21 million</dd></div>
         <div><dt>Handover</dt><dd>Q1 2027</dd></div>
         <div><dt>Plan</dt><dd>80/20</dd></div>
       </dl>
@@ -2351,7 +2361,7 @@
       <h4 class="card-title">Palm Beach Towers</h4>
       <p>Nakheel · Palm Jumeirah trunk</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 4.23 million</dd></div>
+        <div><dt>From</dt><dd data-aed="4230000" data-price-style="million" data-price-original="AED 4.23 million">AED 4.23 million</dd></div>
         <div><dt>Handover</dt><dd>December 2026</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -2370,15 +2380,15 @@
         <p class="area-best"><strong>Best for:</strong> Patient buyers looking for long-term growth</p>
       </div>
       <dl class="area-data">
-        <div><dt>Typical 1-bed sale price</dt><dd>AED 1.8M</dd></div>
-        <div><dt>Typical 1-bed price per sq ft</dt><dd>AED 1,990</dd></div>
-        <div><dt>Typical 2-bed sale price</dt><dd>AED 2.6M</dd></div>
+        <div><dt>Typical 1-bed sale price</dt><dd data-aed="1800000" data-price-style="m" data-price-original="AED 1.8M">AED 1.8M</dd></div>
+        <div><dt>Typical 1-bed price per sq ft</dt><dd data-aed="1990" data-price-original="AED 1,990">AED 1,990</dd></div>
+        <div><dt>Typical 2-bed sale price</dt><dd data-aed="2600000" data-price-style="m" data-price-original="AED 2.6M">AED 2.6M</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>DWC airport</dt><dd>20 min</dd></div>
         <div><dt>Dubai Marina</dt><dd>22 min</dd></div>
         <div><dt>Downtown Dubai</dt><dd>30 min</dd></div>
         <div><dt>DXB airport</dt><dd>33 min</dd></div>
-        <div><dt>New-project prices from</dt><dd>AED 1.6M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="1600000" data-price-style="m" data-price-original="AED 1.6M">AED 1.6M</dd></div>
       </dl>
       <p class="area-data__src">Sale prices: DXB Interact (DLD transaction data), checked 29 Nov 2026. Our estimate: the median of the building medians DXB Interact lists for the area (6 buildings with 1-bed sales). Small sample: only 6 buildings have recorded 1-bed sales. Average rent: TBC (not in DXB Interact’s public pages). New-project prices from: Emaar — Terra Woods (official). Travel times: Expo City Dubai (official).</p>
       <details class="area-sources"><summary>Sources for this area</summary>
@@ -2408,7 +2418,7 @@
       <h4 class="card-title">Terra Woods</h4>
       <p>Emaar · Expo Living, Expo City Dubai</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1,596,888</dd></div>
+        <div><dt>From</dt><dd data-aed="1596888" data-price-original="AED 1,596,888">AED 1,596,888</dd></div>
         <div><dt>Handover</dt><dd>Q1 2030</dd></div>
         <div><dt>Plan</dt><dd>TBC</dd></div>
       </dl>
@@ -2457,7 +2467,7 @@
         <p class="area-best"><strong>Best for:</strong> Families who want a villa, parks and space</p>
       </div>
       <dl class="area-data">
-        <div><dt>New-project prices from</dt><dd>AED 990K</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="990000" data-price-style="k" data-price-original="AED 990K">AED 990K</dd></div>
         <div><dt>Typical 1-bed sale price</dt><dd>TBC</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>DXB airport</dt><dd>25 min</dd></div>
@@ -2491,7 +2501,7 @@
       <h4 class="card-title">Verdes by Haven</h4>
       <p>Aldar · Haven by Aldar, Dubailand</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 990K</dd></div>
+        <div><dt>From</dt><dd data-aed="990000" data-price-style="k" data-price-original="AED 990K">AED 990K</dd></div>
         <div><dt>Handover</dt><dd>Q2 2028</dd></div>
         <div><dt>Plan</dt><dd>60/40, 10% down</dd></div>
       </dl>
@@ -2520,7 +2530,7 @@
       <h4 class="card-title">Athlon</h4>
       <p>Aldar · Dubailand, off Emirates Road (E611)</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.8 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2800000" data-price-style="million" data-price-original="AED 2.8 million">AED 2.8 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2028</dd></div>
         <div><dt>Plan</dt><dd>60/40, 5% deposit</dd></div>
       </dl>
@@ -2580,7 +2590,7 @@
       <h4 class="card-title">The Wilds Residences</h4>
       <p>Aldar · The Wilds, opposite Global Village</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.6 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1600000" data-price-style="million" data-price-original="AED 1.6 million">AED 1.6 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2030</dd></div>
         <div><dt>Plan</dt><dd>65/35, 5% down</dd></div>
       </dl>
@@ -2609,7 +2619,7 @@
       <h4 class="card-title">Rise by Athlon</h4>
       <p>Aldar · Athlon, Dubailand</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 1.35 million</dd></div>
+        <div><dt>From</dt><dd data-aed="1350000" data-price-style="million" data-price-original="AED 1.35 million">AED 1.35 million</dd></div>
         <div><dt>Handover</dt><dd>Dec 2029</dd></div>
         <div><dt>Plan</dt><dd>60/40, 5% deposit</dd></div>
       </dl>
@@ -2638,7 +2648,7 @@
       <h4 class="card-title">Athlon Premium Villas</h4>
       <p>Aldar · Athlon, Dubailand</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 10.5 million</dd></div>
+        <div><dt>From</dt><dd data-aed="10500000" data-price-style="million" data-price-original="AED 10.5 million">AED 10.5 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2028</dd></div>
         <div><dt>Plan</dt><dd>60/40, 10% deposit</dd></div>
       </dl>
@@ -2667,7 +2677,7 @@
       <h4 class="card-title">The Wilds</h4>
       <p>Aldar · The Wilds, opposite Global Village</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 5.1 million</dd></div>
+        <div><dt>From</dt><dd data-aed="5100000" data-price-style="million" data-price-original="AED 5.1 million">AED 5.1 million</dd></div>
         <div><dt>Handover</dt><dd>Q2 2029</dd></div>
         <div><dt>Plan</dt><dd>65/35, 10% down</dd></div>
       </dl>
@@ -2686,7 +2696,7 @@
         <p class="area-best"><strong>Best for:</strong> Beach living close to old Dubai and the airport</p>
       </div>
       <dl class="area-data">
-        <div><dt>New-project prices from</dt><dd>AED 2.75M</dd></div>
+        <div><dt>New-project prices from</dt><dd data-aed="2750000" data-price-style="m" data-price-original="AED 2.75M">AED 2.75M</dd></div>
         <div><dt>Typical 1-bed sale price</dt><dd>TBC</dd></div>
         <div><dt>Average rent</dt><dd>TBC</dd></div>
         <div><dt>DXB airport</dt><dd>19 min</dd></div>
@@ -2720,7 +2730,7 @@
       <h4 class="card-title">SHIONE by BEYOND</h4>
       <p>BEYOND Developments · SIORA, Island B</p>
       <dl class="fact-list">
-        <div><dt>From</dt><dd>AED 2.75 million</dd></div>
+        <div><dt>From</dt><dd data-aed="2750000" data-price-style="million" data-price-original="AED 2.75 million">AED 2.75 million</dd></div>
         <div><dt>Handover</dt><dd>Q4 2030</dd></div>
         <div><dt>Plan</dt><dd>50/50</dd></div>
       </dl>
@@ -2738,7 +2748,7 @@
           <h4 class="card-title">Trillionaire Residences</h4>
           <p>Binghatti · Business Bay</p>
           <dl class="fact-list">
-      <div><dt>From</dt><dd>From AED 1,500,000</dd></div>
+      <div><dt>From</dt><dd data-aed="1500000" data-price-original="From AED 1,500,000">From AED 1,500,000</dd></div>
       <div><dt>Handover</dt><dd>Under construction</dd></div>
       <div><dt>Plan</dt><dd>[TBC]</dd></div>
     </dl>
@@ -2752,7 +2762,7 @@
           <h4 class="card-title">Riverside Crescent</h4>
           <p>Sobha · Sobha Hartland II</p>
           <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 1.19M – 1.77M</dd></div>
+      <div><dt>From</dt><dd data-aed-min="1190000" data-aed-max="1770000" data-price-style="m" data-price-original="AED 1.19M – 1.77M">AED 1.19M – 1.77M</dd></div>
       <div><dt>Handover</dt><dd>Under construction</dd></div>
       <div><dt>Plan</dt><dd>[TBC]</dd></div>
     </dl>
@@ -2780,7 +2790,7 @@
           <h4 class="card-title">Dar Al Global Jone</h4>
           <p>Dar Al Arkan · Business Bay</p>
           <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 3.7 million</dd></div>
+      <div><dt>From</dt><dd data-aed="3700000" data-price-style="million" data-price-original="AED 3.7 million">AED 3.7 million</dd></div>
       <div><dt>Handover</dt><dd>Ready</dd></div>
       <div><dt>Plan</dt><dd>[TBC]</dd></div>
     </dl>
@@ -2794,7 +2804,7 @@
           <h4 class="card-title">Meydan</h4>
           <p>Meydan · Meydan District 1</p>
           <dl class="fact-list">
-      <div><dt>From</dt><dd>AED 11.5 million</dd></div>
+      <div><dt>From</dt><dd data-aed="11500000" data-price-style="million" data-price-original="AED 11.5 million">AED 11.5 million</dd></div>
       <div><dt>Handover</dt><dd>Ready</dd></div>
       <div><dt>Plan</dt><dd>[TBC]</dd></div>
     </dl>
@@ -2833,20 +2843,22 @@
       <div>
         <div class="budget-head">
           <label for="enquiry-budget">Budget range</label>
-          <div class="currency-toggle" role="group" aria-label="Currency">
+                    <div class="currency-toggle" role="group" aria-label="Currency">
             <input type="hidden" name="currency" value="AED">
-            <button type="button" class="currency-toggle__btn is-on" data-currency="AED" aria-pressed="true">AED</button>
-            <button type="button" class="currency-toggle__btn" data-currency="USD" aria-pressed="false">USD</button>
+            <button type="button" class="currency-toggle__btn is-on" data-set-currency="AED" aria-pressed="true">AED</button>
+            <button type="button" class="currency-toggle__btn" data-set-currency="USD" aria-pressed="false">USD</button>
+            <button type="button" class="currency-toggle__btn" data-set-currency="EUR" aria-pressed="false">EUR</button>
           </div>
         </div>
         <p class="muted currency-note">USD at the UAE dirham peg of 3.6725</p>
         <select id="enquiry-budget" name="budget" required>
-          <option value="">Choose a range</option>
-          <option value="Under AED 1 million / USD 272K">Under AED 1 million / USD 272K</option>
-          <option value="AED 1–2 million / USD 272K–545K">AED 1–2 million / USD 272K–545K</option>
-          <option value="AED 2–5 million / USD 545K–1.36M">AED 2–5 million / USD 545K–1.36M</option>
-          <option value="AED 5–10 million / USD 1.36M–2.72M">AED 5–10 million / USD 1.36M–2.72M</option>
-          <option value="Over AED 10 million / USD 2.72M">Over AED 10 million / USD 2.72M</option>
+                    <option value="">Choose a range</option>
+          <option value="under-1m" data-budget="under" data-aed="1000000">Under AED 1 million</option>
+          <option value="1-2m" data-budget="range" data-aed-min="1000000" data-aed-max="2000000">AED 1–2 million</option>
+          <option value="2-5m" data-budget="range" data-aed-min="2000000" data-aed-max="5000000">AED 2–5 million</option>
+          <option value="5-10m" data-budget="range" data-aed-min="5000000" data-aed-max="10000000">AED 5–10 million</option>
+          <option value="over-10m" data-budget="over" data-aed="10000000">Over AED 10 million</option>
+
           <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>
@@ -2913,6 +2925,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span>WhatsApp</span>
 </a>
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=20261129-fx2" defer></script>
 </body>
 </html>
