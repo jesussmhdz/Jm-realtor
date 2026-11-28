@@ -483,17 +483,28 @@
         });
         return;
       }
+      var isCommunity = form.classList.contains("community-form");
+      var budget = data.get("budget") || "";
+      if (isCommunity && budget === "Otro") {
+        var extra = (data.get("budget_other") || "").trim();
+        budget = extra ? ("Otro: " + extra) : "Otro";
+      }
       var payload = {
         from_name: (data.get("name") || "").trim(),
-        phone: (data.get("phone") || "").trim(),
+        phone: isCommunity ? "Not provided (community request)" : (data.get("phone") || "").trim(),
         from_email: (data.get("email") || "").trim(),
-        budget: data.get("budget") || "",
-        area: data.get("area") || "",
-        project: (data.get("project") || "").trim() || "Not specified",
-        consent: "Yes, contact me about this enquiry",
+        budget: budget,
+        area: isCommunity ? (data.get("timeline") || "") : (data.get("area") || ""),
+        project: isCommunity ? "Comunidad inversores hispanos" : ((data.get("project") || "").trim() || "Not specified"),
+        consent: isCommunity ? "Yes, contact me about this community request" : "Yes, contact me about this enquiry",
         page: location.href,
         reply_to: (data.get("email") || "").trim() || "jesus@jm-realtor.com"
       };
+      if (isCommunity) {
+        payload.source = "Comunidad inversores hispanos";
+        payload.timeline = data.get("timeline") || "";
+        payload.subject = "Solicitud comunidad inversores hispanos — " + payload.from_name;
+      }
       var button = form.querySelector("[type=submit]");
       if (button) button.disabled = true;
       loadEmailJs().then(function () {
@@ -506,6 +517,7 @@
           success.hidden = false;
         }
         form.reset();
+        if (isCommunity) form.classList.add("is-sent");
       }).catch(function () {
         if (error) {
           error.hidden = false;
@@ -516,6 +528,22 @@
         if (button) button.disabled = false;
       });
     });
+  });
+
+  document.querySelectorAll("form.community-form").forEach(function (form) {
+    var budget = form.querySelector("[name=budget]");
+    var otherWrap = form.querySelector("[data-budget-other]");
+    var otherInput = form.querySelector("[name=budget_other]");
+    function syncOther() {
+      var show = !!(budget && budget.value === "Otro");
+      if (otherWrap) otherWrap.hidden = !show;
+      if (otherInput) {
+        otherInput.required = show;
+        if (!show) otherInput.value = "";
+      }
+    }
+    if (budget) budget.addEventListener("change", syncOther);
+    syncOther();
   });
 
   var grid = document.getElementById("projects-grid");

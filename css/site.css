@@ -1037,3 +1037,97 @@ dialog p { color: var(--muted); }
 }
 .stat-panel .stat-note { margin-top: 14px; }
 .chip-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+
+/* Spanish-speaking investors community */
+.comunidad-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 32px 40px;
+  align-items: start;
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 32px 32px 32px 36px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+.comunidad-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--wa);
+}
+.comunidad-copy h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  line-height: 1.2;
+  max-width: 22ch;
+}
+.comunidad-copy .lede { margin: 0 0 22px; }
+.comunidad-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(37, 211, 102, 0.16);
+  color: var(--wa);
+  margin-bottom: 16px;
+}
+.comunidad-icon svg { width: 28px; height: 28px; display: block; }
+.comunidad-benefits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.comunidad-benefits li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  color: var(--text);
+  font-weight: 550;
+  line-height: 1.45;
+}
+.comunidad-check {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--wa);
+  color: var(--wa-ink);
+  display: grid;
+  place-items: center;
+}
+.comunidad-check svg { width: 16px; height: 16px; display: block; }
+#comunidad-form { margin: 0; min-width: 0; }
+#comunidad-form fieldset { background: var(--bg); }
+#comunidad-form .form-success {
+  background: rgba(37, 211, 102, 0.12);
+  border-color: var(--wa);
+  color: var(--text);
+}
+#comunidad-form .form-success p { margin: 0; font-weight: 650; }
+#comunidad-form.is-sent > *:not(.form-success) { display: none; }
+#comunidad-form.is-sent { margin-bottom: 0; }
+#comunidad-form.is-sent .form-success { padding: 22px 18px; }
+
+@media (max-width: 800px) {
+  .comunidad-card {
+    grid-template-columns: 1fr;
+    padding: 22px 18px 22px 20px;
+    gap: 24px;
+  }
+  .comunidad-copy h2 { max-width: none; }
+}
+
+@media (min-width: 901px) {
+  #site-nav a.nav-community { display: none; }
+}
