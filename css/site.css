@@ -70,6 +70,8 @@ html.theme-animate textarea,
 html.theme-animate .filter-btn,
 html.theme-animate .btn,
 html.theme-animate .lang-switch,
+html.theme-animate .currency-switch,
+html.theme-animate .currency-banner,
 html.theme-animate .theme-toggle,
 html.theme-animate .wa-float,
 html.theme-animate .area-chip,
@@ -839,6 +841,13 @@ dialog p { color: var(--muted); }
   .header-wa { padding: 8px 10px; font-size: 0.8rem; }
   .lang-switch button { min-width: 32px; min-height: 32px; padding: 2px 6px; }
   .theme-toggle { width: 36px; height: 36px; }
+  .logo img { height: 34px; }
+  .currency-switch__now { display: inline-grid; }
+  .currency-switch.is-open .currency-switch__opts { display: flex; }
+  .currency-switch:not(.is-open) .currency-switch__opts { display: none; }
+}
+@media (max-width: 420px) {
+  .header-wa { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1200,7 +1209,7 @@ dialog p { color: var(--muted); }
 .city-block > * { min-width: 0; }
 @media (max-width: 900px) { .area-intro { grid-template-columns: minmax(0, 1fr); } .area-data dd { white-space: normal; } }
 
-/* Budget currency switch (AED / USD) */
+/* Header + form currency switch (AED / USD / EUR) */
 .budget-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .budget-head label { margin: 0; }
 .currency-note { margin: 4px 0 8px; font-size: 0.8rem; }
@@ -1210,3 +1219,105 @@ dialog p { color: var(--muted); }
 .currency-toggle__btn:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
 legend .currency-toggle { margin-left: 10px; vertical-align: middle; }
 legend.income-legend, .income-legend { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; width: 100%; }
+
+
+.currency-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px;
+  background: var(--bg-raise);
+}
+.currency-switch__now {
+  display: none;
+  appearance: none;
+  border: 0;
+  background: var(--gold);
+  color: var(--gold-ink);
+  min-width: 44px;
+  min-height: 32px;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  line-height: 1;
+}
+.currency-switch__now:focus-visible,
+.currency-switch [data-set-currency]:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+.currency-switch__opts {
+  display: inline-flex;
+  align-items: center;
+}
+.currency-switch [data-set-currency] {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  min-width: 36px;
+  min-height: 28px;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.currency-switch [data-set-currency][aria-pressed="true"] {
+  background: var(--gold);
+  color: var(--gold-ink);
+}
+.currency-banner {
+  display: none;
+  margin: 0;
+  padding: 4px 16px 6px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  background: var(--header-bg);
+}
+.currency-banner.is-on { display: block; }
+[data-aed], [data-aed-min] { cursor: help; }
+
+@media (max-width: 900px) {
+  .currency-switch { padding: 0; }
+  .currency-switch__now { min-height: 32px; font-size: 0.7rem; }
+  .currency-switch.is-open .currency-switch__opts {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 50;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 140px;
+    padding: 6px;
+    gap: 2px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg-raise);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+  }
+  html[data-theme="light"] .currency-switch.is-open .currency-switch__opts {
+    box-shadow: 0 10px 24px rgba(20,16,10,0.12);
+  }
+  .currency-switch.is-open [data-set-currency] {
+    min-height: 36px;
+    width: 100%;
+    text-align: left;
+    border-radius: 8px;
+    padding: 6px 10px;
+  }
+}
+
+.currency-toggle [data-currency],
+.currency-toggle [data-set-currency] { /* already styled via __btn */ }
+.currency-toggle__btn.is-on { background: var(--gold); color: var(--gold-ink); }

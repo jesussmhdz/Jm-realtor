@@ -21,8 +21,9 @@
 <meta name="twitter:description" content="A finished island of 321 smart villas with four to seven bedrooms, facing a sandy beach, with home automation, solar water heating and branded kitchens. Homes are ready to move into.">
 <meta name="twitter:image" content="https://jm-realtor.com/images/projects/sun-island/01.webp">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css">
-<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261129-fx">
+<script src="/js/boot.js?v=20261129-fx"></script>
+<script src="/js/fx.js?v=20261129-fx"></script>
 
 </head>
 <body>
@@ -48,6 +49,14 @@
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" lang="es" aria-pressed="false">ES</button>
       </div>
+      <div class="currency-switch" role="group" aria-label="Currency" data-currency-switch>
+        <button type="button" class="currency-switch__now" aria-haspopup="true" aria-expanded="false">AED</button>
+        <div class="currency-switch__opts">
+          <button type="button" data-set-currency="AED" aria-pressed="true">AED</button>
+          <button type="button" data-set-currency="USD" aria-pressed="false">USD</button>
+          <button type="button" data-set-currency="EUR" aria-pressed="false">EUR</button>
+        </div>
+      </div>
       <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="true" aria-label="Dark theme is on. Switch to the light theme.">
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5A8.5 8.5 0 0 1 15.5 3.5z"/></svg>
@@ -56,6 +65,7 @@
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span class="visually-hidden">Menu</span></button>
     </div>
   </div>
+  <p class="currency-banner" data-currency-banner hidden>EUR approximate, rate as of 27 November 2026</p>
 </header>
 <main id="main">
   <div class="wrap project-hero">
@@ -64,7 +74,7 @@
     <h1>Sun Island</h1>
     <p class="lede">A finished island of 321 smart villas with four to seven bedrooms, facing a sandy beach, with home automation, solar water heating and branded kitchens. Homes are ready to move into.</p>
     <div class="fact-bar">
-  <article><span>Starting from</span><strong>AED 3,075,000</strong></article>
+  <article><span>Starting from</span><strong data-aed="3075000" data-price-original="AED 3,075,000">AED 3,075,000</strong></article>
   <article><span>Handover</span><strong>Ready</strong></article>
   <article><span>Payment plan</span><strong>30/70, 50/50 or cash</strong></article>
   <article><span>Homes</span><strong>321 villas</strong></article>
@@ -108,7 +118,7 @@
     <div class="table-scroll"><table class="facts-table">
       <thead><tr><th scope="col">Item</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Starting price</th><td><strong>AED 3,075,000</strong><span class="muted">Four-bedroom villa. Five-bedrooms from AED 4.125 million and seven-bedrooms about AED 7.9 million. Most homes have sold, so stock is limited and resales exist.</span><span class="muted">Confirm price, availability and handover with Jesús on WhatsApp or via the form.</span></td><td class="src-cell"><span class="muted">Confirm with Jesús</span></td></tr>
+        <tr><th scope="row">Starting price</th><td><strong data-aed="3075000" data-price-original="AED 3,075,000">AED 3,075,000</strong><span class="muted">Four-bedroom villa. Five-bedrooms from AED 4.125 million and seven-bedrooms about AED 7.9 million. Most homes have sold, so stock is limited and resales exist.</span><span class="muted">Confirm price, availability and handover with Jesús on WhatsApp or via the form.</span></td><td class="src-cell"><span class="muted">Confirm with Jesús</span></td></tr>
         <tr><th scope="row">Payment plan</th><td><strong>30/70, 50/50 or cash</strong><span class="muted">Ready-villa plans: 30% down with 70% over five years after handover, 50/50 over five years, or cash with a rebate.</span><span class="muted">Confirm price, availability and handover with Jesús on WhatsApp or via the form.</span></td><td class="src-cell"><span class="muted">Confirm with Jesús</span></td></tr>
         <tr><th scope="row">Handover</th><td><strong>Ready</strong><span class="muted">Completed. The scheduled handover was December 2024.</span><span class="muted">Confirm price, availability and handover with Jesús on WhatsApp or via the form.</span></td><td class="src-cell"><span class="muted">Confirm with Jesús</span></td></tr>
         <tr><th scope="row">Unit types</th><td><strong>4–7 bed villas</strong><span class="muted">Built-up area: 4-bed 2,774 sq ft, 5-bed 3,078–3,799, 6-bed 4,734, 7-bed 5,120 sq ft.</span></td><td class="src-cell"><span class="muted">Confirm with Jesús</span></td></tr>
@@ -161,20 +171,22 @@
       <div>
         <div class="budget-head">
           <label for="enquiry-budget">Budget range</label>
-          <div class="currency-toggle" role="group" aria-label="Currency">
+                    <div class="currency-toggle" role="group" aria-label="Currency">
             <input type="hidden" name="currency" value="AED">
-            <button type="button" class="currency-toggle__btn is-on" data-currency="AED" aria-pressed="true">AED</button>
-            <button type="button" class="currency-toggle__btn" data-currency="USD" aria-pressed="false">USD</button>
+            <button type="button" class="currency-toggle__btn is-on" data-set-currency="AED" aria-pressed="true">AED</button>
+            <button type="button" class="currency-toggle__btn" data-set-currency="USD" aria-pressed="false">USD</button>
+            <button type="button" class="currency-toggle__btn" data-set-currency="EUR" aria-pressed="false">EUR</button>
           </div>
         </div>
         <p class="muted currency-note">USD at the UAE dirham peg of 3.6725</p>
         <select id="enquiry-budget" name="budget" required>
-          <option value="">Choose a range</option>
-          <option value="Under AED 1 million / USD 272K">Under AED 1 million / USD 272K</option>
-          <option value="AED 1–2 million / USD 272K–545K">AED 1–2 million / USD 272K–545K</option>
-          <option value="AED 2–5 million / USD 545K–1.36M">AED 2–5 million / USD 545K–1.36M</option>
-          <option value="AED 5–10 million / USD 1.36M–2.72M">AED 5–10 million / USD 1.36M–2.72M</option>
-          <option value="Over AED 10 million / USD 2.72M">Over AED 10 million / USD 2.72M</option>
+                    <option value="">Choose a range</option>
+          <option value="under-1m" data-budget="under" data-aed="1000000">Under AED 1 million</option>
+          <option value="1-2m" data-budget="range" data-aed-min="1000000" data-aed-max="2000000">AED 1–2 million</option>
+          <option value="2-5m" data-budget="range" data-aed-min="2000000" data-aed-max="5000000">AED 2–5 million</option>
+          <option value="5-10m" data-budget="range" data-aed-min="5000000" data-aed-max="10000000">AED 5–10 million</option>
+          <option value="over-10m" data-budget="over" data-aed="10000000">Over AED 10 million</option>
+
           <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>
@@ -242,6 +254,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span>WhatsApp</span>
 </a>
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=20261129-fx" defer></script>
 </body>
 </html>

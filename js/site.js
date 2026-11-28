@@ -172,6 +172,7 @@
     });
     attrOriginals.forEach(function (pair) {
       if (pair[0].id === "theme-toggle") return;
+      if (pair[0].hasAttribute("data-aed") || pair[0].hasAttribute("data-aed-min") || pair[0].closest("[data-currency-switch], [data-currency-banner], .currency-note, .currency-toggle")) return;
       var next = phrases ? translateString(pair[2]) : null;
       pair[0].setAttribute(pair[1], next == null ? pair[2] : next);
     });
@@ -179,7 +180,9 @@
     document.title = title || titleOriginal;
   }
 
+  var i18nDict = null;
   function applyDict(dict) {
+    i18nDict = dict;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       if (!dict) {
         el.textContent = originals.get(el);
@@ -217,6 +220,7 @@
       applyDict(null);
       document.documentElement.classList.remove("i18n-wait");
       paintThemeButton();
+      if (typeof paintCurrency === "function") paintCurrency();
       updateFloatCopy();
       return;
     }
@@ -229,6 +233,7 @@
       applyDict(pair[0]);
       document.documentElement.classList.remove("i18n-wait");
       paintThemeButton();
+      if (typeof paintCurrency === "function") paintCurrency();
       updateFloatCopy();
     }).catch(function () {
       phrases = null;
@@ -236,6 +241,7 @@
       applyDict(null);
       paintLang("en");
       document.documentElement.classList.remove("i18n-wait");
+      if (typeof paintCurrency === "function") paintCurrency();
     });
   }
 
@@ -363,28 +369,293 @@
       "Phone: " + (data.phone || ""),
       "Email: " + (data.from_email || ""),
       "Budget: " + (data.budget || ""),
+      "Currency: " + (data.currency || ""),
+      "Budget (AED): " + (data.budget_aed || ""),
       "Area: " + (data.area || ""),
       "Project: " + (data.project || "")
     ];
     return "https://wa.me/971526259218?text=" + encodeURIComponent(lines.join("\n"));
   }
 
-  document.querySelectorAll(".currency-toggle").forEach(function (toggle) {
-    var form = toggle.closest("form") || toggle.parentElement;
-    var hidden = (form && form.querySelector("input[name=currency]")) || toggle.querySelector("input[name=currency]");
-    toggle.addEventListener("click", function (event) {
-      var btn = event.target.closest("[data-currency]");
-      if (!btn) return;
+
+  // ===== Currency (AED / USD / EUR) =====
+  var fx = window.jmFx;
+  var currentCurrency = (fx && fx.storedCurrency()) || "AED";
+  var priceTextEntries = [];
+  var priceAttrEntries = [];
+
+  function isCurrencyManaged(el) {
+    if (!el || !el.closest) return true;
+    if (el.closest("script, style, noscript, .currency-switch, .currency-toggle, [data-currency-banner], .currency-note, [data-income-label]")) return true;
+    if (el.closest("option") && el.closest("select[name=budget]")) return true;
+    return false;
+  }
+
+  (function snapshotPrices() {
+    if (!fx) return;
+    textOriginals.forEach(function (pair) {
+      var node = pair[0];
+      var original = pair[1];
+      if (!node.parentElement || isCurrencyManaged(node.parentElement)) return;
+      if (node.parentElement.closest("[data-i18n]")) return;
+      var prices = fx.extractPrices(original);
+      if (!prices.length) return;
+      priceTextEntries.push({ node: node, original: original, prices: prices });
+    });
+    attrOriginals.forEach(function (pair) {
+      var el = pair[0];
+      if (el.id === "theme-toggle") return;
+      if (isCurrencyManaged(el)) return;
+      var prices = fx.extractPrices(pair[2]);
+      if (!prices.length) return;
+      priceAttrEntries.push({ el: el, name: pair[1], original: pair[2], prices: prices });
+    });
+  })();
+
+  function localizedOriginal(original) {
+    if (!phrases) return original;
+    var next = translateString(original);
+    return next == null ? original : original.replace(original.trim(), next);
+  }
+
+  function aedTitle(original) {
+    var prices = fx.extractPrices(original);
+    if (!prices.length) return original;
+    if (prices.length === 1 && !prices[0].maxAed) {
+      return fx.formatConverted(prices[0].aed, prices[0].style || "plain", "AED", "en", prices[0].unit);
+    }
+    return prices.map(function (p) {
+      return p.maxAed
+        ? fx.formatRange(p.aed, p.maxAed, p.style || "m", "AED", "en", p.unit)
+        : fx.formatConverted(p.aed, p.style || "plain", "AED", "en", p.unit);
+    }).join("; ");
+  }
+
+  function paintMarkedPrice(el, currency, lang) {
+    if (el.tagName === "OPTION") return;
+    if (el.hasAttribute("data-income-label") || el.closest("[data-income-label]")) return;
+    var original = el.getAttribute("data-price-original") || "";
+    if (!original) {
+      original = el.textContent;
+      el.setAttribute("data-price-original", original);
+    }
+    if (fx.isTbcOrPlaceholder(original)) return;
+    var base = localizedOriginal(original);
+    var min = el.getAttribute("data-aed-min");
+    var max = el.getAttribute("data-aed-max");
+    var aed = el.getAttribute("data-aed");
+    var style = el.getAttribute("data-price-style") || "";
+    var unit = el.getAttribute("data-price-unit") || "";
+    var extracted = fx.extractPrices(original);
+    var lone = extracted.length === 1 && original.replace(/^\s*(From|from|Starting from|Desde)\s+/i, "").trim().indexOf(extracted[0].raw) === 0 && original.replace(/^\s*(From|from|Starting from|Desde)\s+/i, "").trim().length <= extracted[0].raw.length + 16;
+    var text;
+    if (currency === "AED") {
+      text = base;
+    } else if (lone && min && max) {
+      var prefix = (original.match(/^\s*(From|from|Starting from|Desde)\s+/i) || [""])[0];
+      if (lang === "es" && prefix) prefix = prefix.replace(/Starting from|From|from/i, "Desde ");
+      text = prefix + fx.formatRange(parseFloat(min), parseFloat(max), style || "m", currency, lang, unit);
+    } else if (lone && aed && extracted.length <= 1) {
+      var prefix2 = (original.match(/^\s*(From|from|Starting from|Desde)\s+/i) || [""])[0];
+      if (lang === "es" && prefix2) prefix2 = prefix2.replace(/Starting from|From|from/i, "Desde ");
+      var fmt = fx.formatConverted(parseFloat(aed), style || extracted[0] && extracted[0].style || "plain", currency, lang, unit || (extracted[0] && extracted[0].unit) || "");
+      var rest = "";
+      if (extracted[0]) {
+        var after = original.trim().slice((prefix2 + extracted[0].raw).trim().length);
+        rest = after;
+      }
+      text = prefix2 + fmt + rest;
+    } else {
+      text = fx.replacePrices(base, extracted.length ? extracted : fx.extractPrices(base), currency, lang);
+    }
+    el.textContent = text;
+    el.setAttribute("title", aedTitle(original));
+  }
+
+  function paintCurrency() {
+    if (!fx) return;
+    var currency = currentCurrency;
+    var lang = currentLang();
+    document.documentElement.setAttribute("data-currency", currency);
+
+    document.querySelectorAll("[data-currency-switch]").forEach(function (sw) {
+      var now = sw.querySelector(".currency-switch__now");
+      if (now) {
+        now.textContent = currency;
+        now.setAttribute("aria-label", (lang === "es" ? "Moneda: " : "Currency: ") + currency + ". " + (lang === "es" ? "Cambiar moneda." : "Change currency."));
+      }
+      sw.querySelectorAll("[data-set-currency]").forEach(function (btn) {
+        var on = btn.getAttribute("data-set-currency") === currency;
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        btn.classList.toggle("is-on", on);
+      });
+      sw.setAttribute("aria-label", lang === "es" ? "Moneda" : "Currency");
+    });
+
+    document.querySelectorAll(".currency-toggle").forEach(function (toggle) {
+      var form = toggle.closest("form");
+      var hidden = toggle.querySelector("input[name=currency]") || (form && form.querySelector("input[name=currency]"));
+      if (hidden) hidden.value = currency;
+      toggle.querySelectorAll("[data-currency], [data-set-currency]").forEach(function (btn) {
+        var code = btn.getAttribute("data-set-currency") || btn.getAttribute("data-currency");
+        var on = code === currency;
+        btn.classList.toggle("is-on", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    });
+
+    document.querySelectorAll("[data-currency-banner]").forEach(function (el) {
+      if (currency === "EUR") {
+        el.hidden = false;
+        el.classList.add("is-on");
+        el.textContent = fx.eurNote(lang);
+      } else {
+        el.hidden = true;
+        el.classList.remove("is-on");
+      }
+    });
+
+    document.querySelectorAll(".currency-note").forEach(function (el) {
+      if (currency === "EUR") {
+        el.hidden = false;
+        el.textContent = fx.eurNote(lang);
+      } else if (currency === "USD") {
+        el.hidden = false;
+        el.textContent = fx.usdNote(lang);
+      } else {
+        el.hidden = true;
+      }
+    });
+
+    document.querySelectorAll("[data-aed], [data-aed-min]").forEach(function (el) {
+      if (el.hasAttribute("data-i18n")) return;
+      paintMarkedPrice(el, currency, lang);
+    });
+
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var en = originals.get(el);
+      if (!en || !fx.extractPrices(en).length) return;
+      var base = en;
+      if (lang === "es" && i18nDict) {
+        var v = lookup(i18nDict, el.getAttribute("data-i18n"));
+        if (typeof v === "string" && v) base = v;
+      } else if (lang === "es") {
+        base = localizedOriginal(en);
+      }
+      if (currency === "AED") el.textContent = base;
+      else el.textContent = fx.replacePrices(base, fx.extractPrices(en), currency, lang);
+    });
+
+    priceTextEntries.forEach(function (entry) {
+      if (!entry.node.parentElement) return;
+      if (entry.node.parentElement.closest("[data-aed], [data-aed-min]")) return;
+      var base = localizedOriginal(entry.original);
+      if (currency === "AED") {
+        entry.node.nodeValue = base;
+        return;
+      }
+      entry.node.nodeValue = fx.replacePrices(base, entry.prices, currency, lang);
+    });
+
+    priceAttrEntries.forEach(function (entry) {
+      var base = localizedOriginal(entry.original);
+      if (currency === "AED") {
+        entry.el.setAttribute(entry.name, base);
+        return;
+      }
+      entry.el.setAttribute(entry.name, fx.replacePrices(base, entry.prices, currency, lang));
+    });
+
+    document.querySelectorAll("select[name=budget] option[data-budget]").forEach(function (opt) {
+      var kind = opt.getAttribute("data-budget");
+      var min = opt.getAttribute("data-aed-min");
+      var max = opt.getAttribute("data-aed-max");
+      var aed = opt.getAttribute("data-aed");
+      opt.textContent = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aed ? parseFloat(aed) : null, currency, lang);
+    });
+
+    document.querySelectorAll("input[name=income][data-income]").forEach(function (input) {
+      var kind = input.getAttribute("data-income");
+      var aed = parseFloat(input.getAttribute("data-aed") || "0");
+      var label = fx.formatIncome(kind, aed, currency, lang);
+      var slot = input.parentElement && input.parentElement.querySelector("[data-income-label]");
+      if (slot) slot.textContent = label;
+      else {
+        // Fallback: keep the input and replace the rest of the label text
+        var host = input.parentElement;
+        if (host) {
+          var hold = input;
+          host.textContent = "";
+          host.appendChild(hold);
+          host.appendChild(document.createTextNode(" " + label));
+        }
+      }
+    });
+  }
+
+  function setCurrency(currency, persist) {
+    if (!fx || fx.CURRENCIES.indexOf(currency) < 0) currency = "AED";
+    currentCurrency = currency;
+    if (persist !== false) fx.saveCurrency(currency);
+    paintCurrency();
+  }
+
+  document.querySelectorAll("[data-set-currency]").forEach(function (btn) {
+    btn.addEventListener("click", function (event) {
       event.preventDefault();
-      var cur = btn.getAttribute("data-currency");
-      if (hidden) hidden.value = cur;
-      toggle.querySelectorAll("[data-currency]").forEach(function (b) {
-        var on = b === btn;
-        b.classList.toggle("is-on", on);
-        b.setAttribute("aria-pressed", on ? "true" : "false");
+      var code = btn.getAttribute("data-set-currency");
+      setCurrency(code, true);
+      document.querySelectorAll(".currency-switch.is-open").forEach(function (sw) {
+        sw.classList.remove("is-open");
+        var now = sw.querySelector(".currency-switch__now");
+        if (now) now.setAttribute("aria-expanded", "false");
       });
     });
   });
+
+  document.querySelectorAll("[data-currency-switch]").forEach(function (sw) {
+    var now = sw.querySelector(".currency-switch__now");
+    if (!now) return;
+    now.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      var open = !sw.classList.contains("is-open");
+      document.querySelectorAll(".currency-switch.is-open").forEach(function (other) {
+        other.classList.remove("is-open");
+        var n = other.querySelector(".currency-switch__now");
+        if (n) n.setAttribute("aria-expanded", "false");
+      });
+      sw.classList.toggle("is-open", open);
+      now.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  document.addEventListener("click", function (event) {
+    document.querySelectorAll(".currency-switch.is-open").forEach(function (sw) {
+      if (!sw.contains(event.target)) {
+        sw.classList.remove("is-open");
+        var now = sw.querySelector(".currency-switch__now");
+        if (now) now.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    document.querySelectorAll(".currency-switch.is-open").forEach(function (sw) {
+      sw.classList.remove("is-open");
+      var now = sw.querySelector(".currency-switch__now");
+      if (now) {
+        now.setAttribute("aria-expanded", "false");
+        now.focus();
+      }
+    });
+  });
+
+  window.jmCurrency = { set: setCurrency, current: function () { return currentCurrency; }, paint: paintCurrency };
+
+  paintCurrency();
+
 
   document.querySelectorAll("form.lead-form").forEach(function (form) {
     form.addEventListener("submit", function (event) {
@@ -405,15 +676,31 @@
         return;
       }
       var isCommunity = form.classList.contains("community-form");
-      var currency = (data.get("currency") || "AED").toUpperCase();
-      if (currency !== "USD") currency = "AED";
-      var budget = data.get("budget") || "";
-      if (isCommunity && budget === "Otro") {
+      var currency = (data.get("currency") || currentCurrency || "AED").toUpperCase();
+      if (currency !== "USD" && currency !== "EUR") currency = "AED";
+      var budgetRaw = data.get("budget") || "";
+      var budget = budgetRaw;
+      var budgetAed = "";
+      var budgetEl = form.querySelector("[name=budget]");
+      var opt = budgetEl && budgetEl.options && budgetEl.options[budgetEl.selectedIndex];
+      if (opt && opt.getAttribute("data-budget") && fx) {
+        var kind = opt.getAttribute("data-budget");
+        var min = opt.getAttribute("data-aed-min");
+        var max = opt.getAttribute("data-aed-max");
+        var aedAmt = opt.getAttribute("data-aed");
+        budget = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, currency, "en");
+        budgetAed = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, "AED", "en");
+      } else if (budgetRaw === "not-sure" || budgetRaw === "Not sure yet") {
+        budget = "Not sure yet";
+        budgetAed = "Not sure yet";
+      }
+      if (isCommunity && (budgetRaw === "Otro" || budgetRaw === "other")) {
         var extra = (data.get("budget_other") || "").trim();
         budget = extra ? ("Otro: " + extra) : "Otro";
+        budgetAed = budget;
       }
-      if (budget && budget !== "Not sure yet") {
-        budget = budget + " (currency chosen: " + currency + ")";
+      if (budgetAed && currency !== "AED" && budget !== "Not sure yet" && budget !== "Otro" && budget.indexOf("Otro:") !== 0) {
+        budget = budget + " (AED: " + budgetAed + ")";
       }
       var payload = {
         from_name: (data.get("name") || "").trim(),
@@ -421,6 +708,7 @@
         from_email: (data.get("email") || "").trim(),
         budget: budget,
         currency: currency,
+        budget_aed: budgetAed,
         area: isCommunity ? (data.get("timeline") || "") : (data.get("area") || ""),
         project: isCommunity ? "Comunidad inversores hispanos" : ((data.get("project") || "").trim() || "Not specified"),
         consent: isCommunity ? "Yes, contact me about this community request" : "Yes, contact me about this enquiry",
