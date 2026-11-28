@@ -248,50 +248,42 @@
   });
 
   var themeBtn = document.getElementById("theme-toggle");
+  function currentTheme() {
+    var mode = document.documentElement.getAttribute("data-theme");
+    if (mode === "light" || mode === "dark") return mode;
+    if (window.jmTheme && window.jmTheme.stored) return window.jmTheme.stored();
+    return "dark";
+  }
   function paintThemeButton() {
-    if (!themeBtn || !window.jmTheme) return;
-    var mode = null;
-    try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-    var manual = mode === "light" || mode === "dark";
-    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (!themeBtn) return;
+    var dark = currentTheme() === "dark";
     var es = currentLang() === "es";
-    themeBtn.setAttribute("aria-pressed", mode === "dark" ? "true" : "false");
-    var now = es ? (dark ? "oscuro" : "claro") : (dark ? "dark" : "light");
-    var next = manual ? (mode === "light" ? "dark" : "light") : (dark ? "light" : "dark");
-    var nextLabel = { light: es ? "el tema claro" : "the light theme", dark: es ? "el tema oscuro" : "the dark theme", auto: es ? "la hora local" : "the time of day" };
-    var currentLabel = manual
-      ? (es ? (mode === "dark" ? "Tema oscuro fijado." : "Tema claro fijado.") : (mode === "dark" ? "Dark theme is on." : "Light theme is on."))
-      : (es ? "El tema sigue la hora local y ahora es " + now + "." : "Colour theme follows the local time and is currently " + now + ".");
-    themeBtn.setAttribute("aria-label", currentLabel + (es ? " Activar " : " Switch to ") + nextLabel[next] + ".");
+    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+    var currentLabel = dark
+      ? (es ? "Tema oscuro activado." : "Dark theme is on.")
+      : (es ? "Tema claro activado." : "Light theme is on.");
+    var nextLabel = dark
+      ? (es ? "Activar el tema claro." : "Switch to the light theme.")
+      : (es ? "Activar el tema oscuro." : "Switch to the dark theme.");
+    themeBtn.setAttribute("aria-label", currentLabel + " " + nextLabel);
   }
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
-      var mode = null;
-      try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      var next = (mode === "light" || mode === "dark") ? (mode === "light" ? "dark" : "light") : (dark ? "light" : "dark");
-      try {
-        if (next === "auto") localStorage.removeItem("jm-theme");
-        else localStorage.setItem("jm-theme", next);
-      } catch (e) {}
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      window.jmTheme.apply(!reduce);
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      try { localStorage.setItem("jm-theme", next); } catch (e) {}
+      if (window.jmTheme) window.jmTheme.apply();
+      else {
+        document.documentElement.setAttribute("data-theme", next);
+        document.documentElement.style.colorScheme = next;
+      }
       paintThemeButton();
-      if (next === "light" || next === "dark") track("theme_toggle", { theme: next });
+      track("theme_toggle", { theme: next });
     });
   }
-  if (window.jmTheme) {
-    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reduceMotion) document.documentElement.classList.add("theme-animate");
-    window.setInterval(function () {
-      var mode = null;
-      try { mode = localStorage.getItem("jm-theme"); } catch (e) {}
-      if (mode === "light" || mode === "dark") return;
-      window.jmTheme.apply(!reduceMotion);
-      paintThemeButton();
-    }, 120000);
-    paintThemeButton();
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("theme-animate");
   }
+  paintThemeButton();
 
   if (currentLang() === "es") setLang("es", false);
 
