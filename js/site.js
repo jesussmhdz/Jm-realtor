@@ -1,11 +1,45 @@
 (function () {
   "use strict";
 
-  function track(name, data) {
-    if (typeof window.va !== "function") return;
-    if (data) window.va("event", { name: name, data: data });
-    else window.va("event", { name: name });
+  // Replace G-XXXXXXXXXX with the GA4 measurement ID. The tag stays unloaded until then.
+  var GA_MEASUREMENT_ID = "G-XXXXXXXXXX";
+
+  function gaMeasurementIdIsReal(id) {
+    return typeof id === "string" && /^G-[A-Z0-9]+$/.test(id) && id !== "G-XXXXXXXXXX";
   }
+
+  function loadGoogleAnalytics() {
+    if (!gaMeasurementIdIsReal(GA_MEASUREMENT_ID)) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_MEASUREMENT_ID);
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
+    document.head.appendChild(script);
+  }
+
+  function track(name, data) {
+    if (!gaMeasurementIdIsReal(GA_MEASUREMENT_ID) || typeof window.gtag !== "function") return;
+    var allowed = {
+      lead_form_submitted: true,
+      whatsapp_click: true,
+      calendly_click: true,
+      language_toggle: true,
+      theme_toggle: true
+    };
+    if (!allowed[name]) return;
+    var params = {};
+    if (name === "language_toggle" && data && (data.lang === "en" || data.lang === "es")) {
+      params.lang = data.lang;
+    } else if (name === "theme_toggle" && data && (data.theme === "light" || data.theme === "dark")) {
+      params.theme = data.theme;
+    }
+    window.gtag("event", name, params);
+  }
+
+  loadGoogleAnalytics();
 
   document.addEventListener("click", function (event) {
     var link = event.target.closest && event.target.closest("a[href]");
