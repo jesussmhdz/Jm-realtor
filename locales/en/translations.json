@@ -79,7 +79,7 @@
       "dubaiTitle": "Dubai market data",
       "dubaiIntro": "Official figures from the Dubai Land Department (DLD). They describe registered transactions in the past. They are not a forecast or a promise of returns.",
       "d25Head": "Dubai, full year 2025",
-      "d25Src": "Source: DLD, Dubai Real Estate Market Annual Data Review 2025 (published 12 October 2026). DLD reports prices per sq m (AED 20,666/m²); sq ft values are our conversion.",
+      "d25Src": "Source: DLD, Dubai Real Estate Market Annual Data Review 2025 (published 12 October 2026). DLD publishes square-metre prices; any sq ft value is our conversion.",
       "dNovHead": "Dubai, 1–28 November 2026",
       "dNovSrc": "Source: DLD, open data on sales registered 1–28 November 2026, data as of 29 Nov 2026. Median price uses apartment and villa sales with a recorded size.",
       "dubaiMore": "See the full Dubai data in Market insights",
