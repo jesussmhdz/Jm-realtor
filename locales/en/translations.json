@@ -314,5 +314,16 @@
   },
   "tools": {
     "lede": "Work out yield, a UAE mortgage, Golden Visa eligibility and an off-plan payment schedule. Everything runs in your browser and follows the AED / USD / EUR / GBP and sq ft / m² selectors at the top of the page."
+  },
+  "search": {
+    "placeholder": "Search projects",
+    "open": "Open search",
+    "close": "Close search",
+    "clear": "Clear search",
+    "empty": "No results",
+    "projects": "Projects",
+    "developers": "Developers",
+    "areas": "Areas",
+    "pages": "Pages"
   }
 }
