@@ -1,143 +1,107 @@
-# Draft only — Home hero and About rewrite
+# Home copy now live: positioning, Why invest, Off-plan, Additional services
 
-This is a **draft for Jesús to review**. It has not been published. Nothing on [jm-realtor.com](https://www.jm-realtor.com) has been changed to this copy.
+Approved by Jesús (t199u, t200u, t203u, 29 Nov 2026). English says “project manager”; Spanish says “jefe de obras”. Never a salesman; projections are analysis based on official DLD and ADREC data, never promised returns. No outbound links, no agency names, no videos.
 
-**Positioning:** Jesús is a financial advisor in real estate, with a long background as a project manager (23 years, including SeaWorld and Atlantis The Royal). He is never a salesman.
+Source of truth: `/workspace/site-nav/positioning.py` and `why_invest.py` (called from `build_sections.py`, so rebuilds keep this copy).
 
-**Job title:** English copy uses “project manager”. Spanish copy uses “jefe de obras” (Jesús, 29 Nov 2026). Do not use “director de proyectos” or the English term in the Spanish text.
+## English
 
-**Kept as they are:** WhatsApp, Book a meeting and enquiry-form CTAs; meeting places (Atlantis The Royal, Hilton Yas Bay); email and phone; additional services (business setup, mortgages via external experts, crypto); no outbound links.
+**Hero title:** Off-plan property in the UAE, *advised as an investment* by Jesús M. Hernandez
 
-**Not in this draft:** the FAQ still uses older “brokerage / consultant” wording. That can be a follow-up once this copy is approved.
-
-**Note for whoever publishes this:** `about.description2` currently carries `data-aed="36725000"` because the sentence mentions “USD 10 million”. That attribute should be removed with the sales-track-record sentence. Do not add a price markup to the new text.
-
----
-
-## English — before (live today)
-
-### Home hero
-
-**Eyebrow:** Dubai · Abu Dhabi · Ras Al Khaimah
-
-**Title:** Off-plan property in the UAE, *personally guided* by Jesús M. Hernandez
-
-**Lede:** Independent advice on off-plan homes, from the first shortlist to the SPA signing. In English or Spanish, in person or by video call from your home country.
-
-**CTAs:** Chat on WhatsApp +971 52 625 9218 · Book a meeting
-
-**Trust row:** 23 years in construction · 4.5 years in real estate · English · Español bilingual service
-
-**Hero card:** Jesús M. Hernandez. Meet in person: Atlantis The Royal, Dubai · Hilton Yas Bay, Abu Dhabi
-
-### About
-
-Jesús is an independent real estate consultant in the UAE, with 4.5 years advising on off-plan homes after 23 years as a Project Manager in construction in Spain and the UAE. He worked on world-iconic projects such as SeaWorld in Abu Dhabi and Atlantis The Royal in Dubai.
-
-He has a proven sales track record of over USD 10 million, and offers technical, financial and private consultancy.
-
-As an independent advisor, Jesús works with in-depth consultations and market analysis to help clients compare off-plan options.
-
-Additional Services, meeting places, email and phone stay as they are (see “Kept as they are” above).
-
----
-
-## English — after (proposed)
-
-### Home hero
-
-**Eyebrow:** Dubai · Abu Dhabi · Ras Al Khaimah *(unchanged)*
-
-**Title:** Off-plan property in the UAE, *advised as an investment* by Jesús M. Hernandez
-
-**Lede:** Jesús is a financial advisor in real estate, with 23 years as a project manager — including SeaWorld and Atlantis The Royal — never a salesman. He helps you compare off-plan homes and their numbers, from the first shortlist to the SPA, in English or Spanish, in person or by video call.
-
-**CTAs:** Chat on WhatsApp +971 52 625 9218 · Book a meeting *(unchanged)*
+**Hero lede:** Jesús is a financial advisor in real estate, with 23 years as a project manager — including SeaWorld and Atlantis The Royal — never a salesman. Above all, he analyses risks, projects possible future returns such as annual capital appreciation and rental yield, and builds investment strategies, based on official DLD and ADREC data. He helps you compare off-plan homes and their numbers, from the first shortlist to the SPA, in English or Spanish, in person or by video call.
 
 **Trust row:** 23 years as a project manager · 4.5 years in real estate advice · English · Español bilingual service
 
-**Hero card:** Jesús M. Hernandez. Meet in person: Atlantis The Royal, Dubai · Hilton Yas Bay, Abu Dhabi *(unchanged)*
-
-**Hero image alt (if updated):** Portrait of Jesús M. Hernandez, financial advisor in real estate in Dubai
-
 ### About
-
 Jesús is a financial advisor in real estate in the UAE. He spent 23 years as a project manager in construction in Spain and the UAE, including work on SeaWorld in Abu Dhabi and Atlantis The Royal in Dubai, and has spent the last 4.5 years advising clients on off-plan homes.
 
 He is not a salesman. He offers independent financial and technical advice on off-plan property, so you can weigh the payment plan, the price and the handover with a clear head.
 
-He works through in-depth consultations and market analysis, helping clients read an off-plan purchase as an investment, not a transaction.
+Above all, he analyses risks, prepares projections of possible future returns — such as annual capital appreciation and rental yield — and builds investment strategies, based on official DLD and ADREC data. These are analyses and projections, not a promise of returns.
 
-Additional Services, “Meet JMREALTOR”, email and phone stay as they are.
+**How he works**
+- Risk analysis
+- Return projections, such as annual capital appreciation and rental yield, based on official DLD and ADREC data
+- Investment strategy
 
----
+**Additional Services** — Provided through trusted third-party partners:
+- Golden Visa advisory
+- UAE company formation
+- Bank account opening
+- Connections to external experts for private loans and mortgages
+- Crypto payment options available
 
-## Spanish — before (live today)
+### Why Invest in Dubai?
+Calm, factual reasons the UAE attracts international property investors. Jesús analyses each one against your own goals and risk, using official DLD and ADREC data, and none of it is a promise of returns.
 
-### Inicio (hero)
+- **Safety:** Dubai and Abu Dhabi rank among the safest cities in the world. The UAE is a stable country with neutral diplomacy and strong national defence.
+- **Zero taxes:** No personal income tax, no capital gains tax, no tax on rental income and no annual property tax. A one-time DLD registration fee applies when you buy.
+- **Rental returns:** Rental returns in Dubai are among the highest of the major world cities. They depend on the area, the property and the market, and they are never guaranteed.
+- **Off-plan:** Lower entry prices than ready property, flexible payment plans with small instalments and appreciation potential. Developers often offer extras such as a DLD fee waiver or free property management.
+- **Golden Visa:** A 10-year residency for the investor and family, from AED 2 million in property.
+- **Stable currency:** The dirham has been pegged to the US dollar since 1997, at 3.6725 dirhams to the dollar.
+- **Regulated market:** Escrow accounts hold buyers’ off-plan payments, and DLD and RERA regulate the market and protect buyers.
+- **Growth:** The population grows every year, and the Dubai 2040 Urban Master Plan guides the city’s long-term development.
+- **Connectivity:** A few hours from Europe, Asia and Africa, with one of the world’s busiest international airports.
+- **Open economic system:** Open economic policies and minimal government control make it straightforward for foreign investors to buy.
+- **Communal harmony:** Home to over 200 nationalities, Dubai is a model of inclusion and diversity.
+- **Remote investment:** You can invest directly with us without moving from your home country.
 
-**Ceja:** Dubai · Abu Dhabi · Ras Al Khaimah
+### Why Choose Off-Plan Property in Dubai?
+Buying off-plan directly from a developer in Dubai has clear advantages, and also risks that are worth analysing before you commit. Developers often offer extras such as DLD fee waivers or free property management.
 
-**Título:** Propiedad sobre plano en los EAU, *guiada personalmente* por Jesús M. Hernandez
+- Lower entry prices than ready property
+- Flexible payment plans with small instalments
+- Appreciation potential, analysed project by project and never guaranteed
+- Frequent developer offers, such as DLD fee waivers or free property management
 
-**Entradilla:** Asesoramiento independiente sobre viviendas sobre plano, desde la primera selección hasta la firma del SPA. En inglés o en español, en persona o por videollamada desde tu país.
-
-**Botones:** Chatear por WhatsApp +971 52 625 9218 · Reservar cita / Book a meeting
-
-**Fila de confianza:** 23 años en construcción · 4,5 años en el sector inmobiliario · English · Español servicio bilingüe
-
-### Acerca
-
-Jesús es consultor inmobiliario independiente en los EAU, con 4,5 años asesorando en viviendas sobre plano, tras 23 años como director de proyectos de construcción en España y en los EAU. Participó en proyectos icónicos a nivel mundial, como SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai.
-
-Tiene un historial contrastado de ventas de más de 10 millones de dólares, y ofrece consultoría técnica, financiera y privada.
-
-Como asesor independiente, Jesús trabaja con consultas a fondo y análisis de mercado para ayudar a sus clientes a comparar opciones sobre plano.
-
----
-
-## Spanish — after (propuesto)
-
-### Inicio (hero)
-
-**Ceja:** Dubai · Abu Dhabi · Ras Al Khaimah *(sin cambios)*
+## Español
 
 **Título:** Propiedad sobre plano en los EAU, *asesorada como inversión* por Jesús M. Hernandez
 
-**Entradilla:** Jesús es asesor financiero inmobiliario, con 23 años como jefe de obras — incluidos SeaWorld y Atlantis The Royal — nunca un vendedor. Te ayuda a comparar viviendas sobre plano y sus cifras, desde la primera selección hasta la firma del SPA, en inglés o en español, en persona o por videollamada.
-
-**Botones:** Chatear por WhatsApp +971 52 625 9218 · Reservar cita / Book a meeting *(sin cambios)*
+**Entradilla:** Jesús es asesor financiero inmobiliario, con 23 años como jefe de obras — incluidos SeaWorld y Atlantis The Royal — nunca un vendedor. Sobre todo, analiza riesgos, proyecta posibles retornos futuros como la revalorización anual y la rentabilidad por alquiler, y diseña estrategias de inversión, a partir de datos oficiales de DLD y ADREC. Te ayuda a comparar viviendas sobre plano y sus cifras, desde la primera selección hasta la firma del SPA, en inglés o en español, en persona o por videollamada.
 
 **Fila de confianza:** 23 años como jefe de obras · 4,5 años en asesoramiento inmobiliario · English · Español servicio bilingüe
 
-**Tarjeta del hero:** Jesús M. Hernandez. Meet in person: Atlantis The Royal, Dubai · Hilton Yas Bay, Abu Dhabi *(sin cambios)*
-
 ### Acerca
-
 Jesús es asesor financiero inmobiliario en los EAU. Pasó 23 años como jefe de obras en España y en los EAU, incluido su trabajo en SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai, y lleva 4,5 años asesorando a clientes en viviendas sobre plano.
 
 No es un vendedor. Ofrece asesoramiento financiero y técnico independiente sobre propiedad sobre plano, para que puedas sopesar el plan de pago, el precio y la entrega con la cabeza clara.
 
-Trabaja con consultas a fondo y análisis de mercado, para ayudar a sus clientes a leer una compra sobre plano como una inversión, no como una transacción.
+Sobre todo, analiza riesgos, elabora proyecciones de posibles retornos futuros — como la revalorización anual y la rentabilidad por alquiler — y diseña estrategias de inversión, a partir de datos oficiales de DLD y ADREC. Son análisis y proyecciones, no una promesa de rentabilidad.
 
-Los servicios adicionales, los lugares de reunión, el correo y el teléfono se quedan como están.
+**En qué consiste su trabajo**
+- Análisis de riesgos
+- Proyecciones de retorno, como la revalorización anual y la rentabilidad por alquiler, a partir de datos oficiales de DLD y ADREC
+- Estrategias de inversión
 
----
+**Servicios Adicionales** — Prestados a través de socios de confianza (terceros):
+- Asesoramiento para la Golden Visa
+- Constitución de empresas en los EAU
+- Apertura de cuentas bancarias
+- Conexiones con expertos externos para préstamos e hipotecas privados
+- Opciones de pago con criptomonedas disponibles
 
-## i18n keys to change when this is approved
+### ¿Por qué invertir en Dubai?
+Razones tranquilas y objetivas por las que los EAU atraen a inversores inmobiliarios internacionales. Jesús las analiza según tus objetivos y tu riesgo, con datos oficiales de DLD y ADREC, y nada de esto es una promesa de rentabilidad.
 
-Only these strings (English in `index.html`, Spanish in `locales/es/translations.json`). Do not publish until Jesús approves the wording.
+- **Seguridad:** Dubai y Abu Dabi figuran entre las ciudades más seguras del mundo. Los EAU son un país estable, con una diplomacia neutral y una defensa nacional sólida.
+- **Cero impuestos:** Sin impuesto sobre la renta personal, sin impuesto sobre las plusvalías, sin impuestos sobre los ingresos por alquiler y sin impuesto anual sobre la propiedad. Al comprar se paga una única tasa de registro de DLD.
+- **Rentabilidad por alquiler:** La rentabilidad por alquiler en Dubai está entre las más altas de las grandes ciudades del mundo. Depende de la zona, de la propiedad y del mercado, y nunca está garantizada.
+- **Sobre plano:** Precios de entrada más bajos que la propiedad terminada, planes de pago flexibles con cuotas pequeñas y potencial de revalorización. Los developers suelen ofrecer extras como la exención de la tasa de DLD o la gestión gratuita de la propiedad.
+- **Golden Visa:** Una residencia de 10 años para el inversor y su familia, desde AED 2 millones en propiedad.
+- **Moneda estable:** El dírham está vinculado al dólar estadounidense desde 1997, a 3,6725 dírhams por dólar.
+- **Mercado regulado:** Las cuentas de garantía (escrow) custodian los pagos de los compradores sobre plano, y DLD y RERA regulan el mercado y protegen a los compradores.
+- **Crecimiento:** La población crece cada año, y el Plan Maestro Urbano Dubai 2040 orienta el desarrollo de la ciudad a largo plazo.
+- **Conectividad:** A pocas horas de Europa, Asia y África, con uno de los aeropuertos internacionales más concurridos del mundo.
+- **Sistema económico abierto:** Las políticas económicas abiertas y el mínimo control gubernamental facilitan la compra a los inversores extranjeros.
+- **Armonía social:** Con más de 200 nacionalidades, Dubai es un modelo de inclusión y diversidad.
+- **Inversión remota:** Puedes invertir directamente con nosotros sin moverte de tu país de origen.
 
-| Key | English (proposed) | Spanish (proposed) |
-|---|---|---|
-| `hero.titleLead` | Off-plan property in the UAE, | Propiedad sobre plano en los EAU, |
-| `hero.titleEm` | advised as an investment | asesorada como inversión |
-| `hero.titleBy` | by Jesús M. Hernandez | por Jesús M. Hernandez |
-| `hero.sub` | Jesús is a financial advisor in real estate, with 23 years as a project manager — including SeaWorld and Atlantis The Royal — never a salesman. He helps you compare off-plan homes and their numbers, from the first shortlist to the SPA, in English or Spanish, in person or by video call. | Jesús es asesor financiero inmobiliario, con 23 años como jefe de obras — incluidos SeaWorld y Atlantis The Royal — nunca un vendedor. Te ayuda a comparar viviendas sobre plano y sus cifras, desde la primera selección hasta la firma del SPA, en inglés o en español, en persona o por videollamada. |
-| `hero.yearsLabel` | as a project manager | como jefe de obras |
-| `hero.consultLabel` | in real estate advice | en asesoramiento inmobiliario |
-| `about.description1` | Jesús is a financial advisor in real estate in the UAE. He spent 23 years as a project manager in construction in Spain and the UAE, including work on SeaWorld in Abu Dhabi and Atlantis The Royal in Dubai, and has spent the last 4.5 years advising clients on off-plan homes. | Jesús es asesor financiero inmobiliario en los EAU. Pasó 23 años como jefe de obras en España y en los EAU, incluido su trabajo en SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai, y lleva 4,5 años asesorando a clientes en viviendas sobre plano. |
-| `about.description2` | He is not a salesman. He offers independent financial and technical advice on off-plan property, so you can weigh the payment plan, the price and the handover with a clear head. | No es un vendedor. Ofrece asesoramiento financiero y técnico independiente sobre propiedad sobre plano, para que puedas sopesar el plan de pago, el precio y la entrega con la cabeza clara. |
-| `about.description3` | He works through in-depth consultations and market analysis, helping clients read an off-plan purchase as an investment, not a transaction. | Trabaja con consultas a fondo y análisis de mercado, para ayudar a sus clientes a leer una compra sobre plano como una inversión, no como una transacción. |
+### ¿Por qué elegir propiedades en plano en Dubai?
+Comprar sobre plano directamente a un developer en Dubai tiene ventajas claras, y también riesgos que conviene analizar antes de comprometerse. Los developers suelen ofrecer extras como la exención de la tasa de DLD o la gestión gratuita de la propiedad.
 
-Unchanged: `hero.eyebrow`, `hero.titleLead` comma form already matches, `hero.titleBy`, `hero.whatsapp`, `hero.years`, `hero.consultYears`, `hero.langsLabel`, all `about.additionalServices.*`, all `about.meetJMREALTOR.*`, About heading and name.
+- Precios de entrada más bajos que la propiedad terminada
+- Planes de pago flexibles con cuotas pequeñas
+- Potencial de revalorización, analizado proyecto a proyecto y nunca garantizado
+- Ofertas frecuentes de los developers, como exención de la tasa de DLD o gestión gratuita de la propiedad

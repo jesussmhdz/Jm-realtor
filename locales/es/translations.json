@@ -32,27 +32,30 @@
     "bookConsultation": "Reserva tu consulta con JMREALTOR",
     "eyebrow": "Dubai · Abu Dhabi · Ras Al Khaimah",
     "titleLead": "Propiedad sobre plano en los EAU,",
-    "titleEm": "guiada personalmente",
+    "titleEm": "asesorada como inversión",
     "titleBy": "por Jesús M. Hernandez",
-    "sub": "Asesoramiento independiente sobre viviendas sobre plano, desde la primera selección hasta la firma del SPA. En inglés o en español, en persona o por videollamada desde tu país.",
+    "sub": "Jesús es asesor financiero inmobiliario, con 23 años como jefe de obras — incluidos SeaWorld y Atlantis The Royal — nunca un vendedor. Sobre todo, analiza riesgos, proyecta posibles retornos futuros como la revalorización anual y la rentabilidad por alquiler, y diseña estrategias de inversión, a partir de datos oficiales de DLD y ADREC. Te ayuda a comparar viviendas sobre plano y sus cifras, desde la primera selección hasta la firma del SPA, en inglés o en español, en persona o por videollamada.",
     "whatsapp": "Chatear por WhatsApp  +971 52 625 9218",
     "consult": "Reservar cita",
     "years": "23 años",
-    "yearsLabel": "en construcción",
+    "yearsLabel": "como jefe de obras",
     "langsLabel": "servicio bilingüe",
     "consultYears": "4,5 años",
-    "consultLabel": "en el sector inmobiliario"
+    "consultLabel": "en asesoramiento inmobiliario"
   },
   "about": {
     "name": "Jesús M. Hernandez",
-    "description1": "Jesús es consultor inmobiliario independiente en los EAU, con 4,5 años asesorando en viviendas sobre plano, tras 23 años como director de proyectos de construcción en España y en los EAU. Participó en proyectos icónicos a nivel mundial, como SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai.",
-    "description2": "Tiene un historial contrastado de ventas de más de 10 millones de dólares, y ofrece consultoría técnica, financiera y privada.",
-    "description3": "Como asesor independiente, Jesús trabaja con consultas a fondo y análisis de mercado para ayudar a sus clientes a comparar opciones sobre plano.",
+    "description1": "Jesús es asesor financiero inmobiliario en los EAU. Pasó 23 años como jefe de obras en España y en los EAU, incluido su trabajo en SeaWorld en Abu Dhabi y Atlantis The Royal en Dubai, y lleva 4,5 años asesorando a clientes en viviendas sobre plano.",
+    "description2": "No es un vendedor. Ofrece asesoramiento financiero y técnico independiente sobre propiedad sobre plano, para que puedas sopesar el plan de pago, el precio y la entrega con la cabeza clara.",
+    "description3": "Sobre todo, analiza riesgos, elabora proyecciones de posibles retornos futuros — como la revalorización anual y la rentabilidad por alquiler — y diseña estrategias de inversión, a partir de datos oficiales de DLD y ADREC. Son análisis y proyecciones, no una promesa de rentabilidad.",
     "additionalServices": {
       "title": "Servicios Adicionales",
-      "item1": "Asistencia en la creación de empresas en los EAU",
-      "item2": "Conexiones con Expertos Externos para Préstamos/Hipotecas Privados",
-      "item3": "Opciones de pago con criptomonedas disponibles"
+      "item1": "Constitución de empresas en los EAU",
+      "item2": "Conexiones con expertos externos para préstamos e hipotecas privados",
+      "item3": "Opciones de pago con criptomonedas disponibles",
+      "intro": "Prestados a través de socios de confianza (terceros):",
+      "item4": "Asesoramiento para la Golden Visa",
+      "item5": "Apertura de cuentas bancarias"
     },
     "meetJMREALTOR": {
       "title": "Conoce a JMREALTOR",
@@ -62,68 +65,65 @@
       "abuDhabiLocation": "Hilton, Yas Bay",
       "email": "Correo electrónico:",
       "phone": "Teléfono:"
+    },
+    "focus": {
+      "title": "En qué consiste su trabajo",
+      "item1": "Análisis de riesgos",
+      "item2": "Proyecciones de retorno, como la revalorización anual y la rentabilidad por alquiler, a partir de datos oficiales de DLD y ADREC",
+      "item3": "Estrategias de inversión"
     }
   },
   "investDubai": {
-    "title": "¿Por qué invertir en Dubai? 🏙️💼",
-    "easyConnectivity": {
-      "title": "Fácil conectividad:",
-      "description": "Dubai está a un vuelo directo de 97 países, con aerolíneas líderes mundiales operando desde sus aeropuertos."
+    "title": "¿Por qué invertir en Dubai?",
+    "intro": "Razones tranquilas y objetivas por las que los EAU atraen a inversores inmobiliarios internacionales. Jesús las analiza según tus objetivos y tu riesgo, con datos oficiales de DLD y ADREC, y nada de esto es una promesa de rentabilidad.",
+    "safety": {
+      "title": "Seguridad:",
+      "description": "Dubai y Abu Dabi figuran entre las ciudades más seguras del mundo. Los EAU son un país estable, con una diplomacia neutral y una defensa nacional sólida."
+    },
+    "zeroTaxes": {
+      "title": "Cero impuestos:",
+      "description": "Sin impuesto sobre la renta personal, sin impuesto sobre las plusvalías, sin impuestos sobre los ingresos por alquiler y sin impuesto anual sobre la propiedad. Al comprar se paga una única tasa de registro de DLD."
+    },
+    "rentalReturns": {
+      "title": "Rentabilidad por alquiler:",
+      "description": "La rentabilidad por alquiler en Dubai está entre las más altas de las grandes ciudades del mundo. Depende de la zona, de la propiedad y del mercado, y nunca está garantizada."
+    },
+    "offPlan": {
+      "title": "Sobre plano:",
+      "description": "Precios de entrada más bajos que la propiedad terminada, planes de pago flexibles con cuotas pequeñas y potencial de revalorización. Los developers suelen ofrecer extras como la exención de la tasa de DLD o la gestión gratuita de la propiedad."
+    },
+    "goldenVisa": {
+      "title": "Golden Visa:",
+      "description": "Una residencia de 10 años para el inversor y su familia, desde AED 2 millones en propiedad."
     },
     "stableCurrency": {
       "title": "Moneda estable:",
-      "description": "El Dirham de los EAU ha estado vinculado al Dólar estadounidense desde 1973, convirtiéndolo en una de las monedas más estables del mundo."
+      "description": "El dírham está vinculado al dólar estadounidense desde 1997, a 3,6725 dírhams por dólar."
     },
-    "taxIncentives": {
-      "title": "Incentivos fiscales:",
-      "description": "Disfrute de cero impuestos sobre la renta, ganancias de capital e impuesto sobre el patrimonio, maximizando sus retornos de inversión."
+    "regulatedMarket": {
+      "title": "Mercado regulado:",
+      "description": "Las cuentas de garantía (escrow) custodian los pagos de los compradores sobre plano, y DLD y RERA regulan el mercado y protegen a los compradores."
     },
-    "communalHarmony": {
-      "title": "Armonía comunitaria:",
-      "description": "Hogar de más de 200 nacionalidades, Dubai es un modelo de inclusión y diversidad."
+    "growth": {
+      "title": "Crecimiento:",
+      "description": "La población crece cada año, y el Plan Maestro Urbano Dubai 2040 orienta el desarrollo de la ciudad a largo plazo."
     },
-    "safetyForAll": {
-      "title": "Seguridad para todos:",
-      "description": "Dubai es uno de los países más seguros del mundo, con un sistema de aplicación de la ley avanzado."
-    },
-    "covidResponse": {
-      "title": "Respuesta al Covid-19:",
-      "description": "La ciudad se ha convertido en un modelo global de preparación para crisis y protección contra pandemias."
+    "connectivity": {
+      "title": "Conectividad:",
+      "description": "A pocas horas de Europa, Asia y África, con uno de los aeropuertos internacionales más concurridos del mundo."
     },
     "openEconomicSystem": {
       "title": "Sistema económico abierto:",
-      "description": "Las políticas económicas abiertas y el mínimo control gubernamental facilitan la Inversión Extranjera Directa, dando a Dubai una ventaja competitiva a nivel global."
+      "description": "Las políticas económicas abiertas y el mínimo control gubernamental facilitan la compra a los inversores extranjeros."
     },
-    "capitalAppreciation": {
-      "title": "Apreciación del capital:",
-      "description": "La mayoría de los proyectos en plano ofrecen entre un 10% y un 15% de apreciación, algunos incluso más altos."
-    },
-    "highRentalYields": {
-      "title": "Altos rendimientos de alquiler:",
-      "description": "Dubai ofrece rendimientos de alquiler relativamente altos, con algunas áreas que proporcionan rendimientos de hasta 7-9%. Los alquileres a corto plazo pueden incluso alcanzar del 12% al 18%."
-    },
-    "goldenVisa": {
-      "title": "Oportunidad de Visa Dorada:",
-      "description": "Invierta en una propiedad valorada en más de 2 millones de AED (545,000 USD) y obtenga una Visa de Inversor de Propiedad Dorada de 10 años."
-    },
-    "affordablePropertyPrices": {
-      "title": "Precios de propiedades asequibles:",
-      "description": "El precio promedio de las propiedades en Dubai es de alrededor de 6,450 USD/m² o 2,200 AED/ft², a menudo más bajo que en otras grandes ciudades."
-    },
-    "diversePropertyOptions": {
-      "title": "Opciones de propiedades diversas:",
-      "description": "Elija entre una amplia gama de opciones para generar ingresos pasivos o vivir con su familia, incluyendo apartamentos de hotel y unidades residenciales."
-    },
-    "flexiblePaymentOptions": {
-      "title": "Opciones de pago flexibles:",
-      "description": "Dubai es único al ofrecer pagos en cuotas para propiedades, a veces incluso después de la finalización."
+    "communalHarmony": {
+      "title": "Armonía social:",
+      "description": "Con más de 200 nacionalidades, Dubai es un modelo de inclusión y diversidad."
     },
     "remoteInvestment": {
       "title": "Inversión remota:",
-      "description": "Puede invertir directamente con nosotros sin moverse de su país de origen."
-    },
-    "tailoredInvestment": "Podemos adaptar su inversión inmobiliaria perfecta a sus preferencias, necesidades y sueños.",
-    "scheduleMeeting": "Programe una reunión con nuestro consultor experto 🤝"
+      "description": "Puedes invertir directamente con nosotros sin moverte de tu país de origen."
+    }
   },
   "projects": {
     "title": "Propiedades Exclusivas",
@@ -179,18 +179,19 @@
     },
     "step5": {
       "title": "DISFRUTA TU INVERSIÓN O CASA/APARTAMENTO",
-      "description1": "Una vez que el Proyecto esté completado, será el momento de disfrutarlo o revenderlo durante la construcción y obtener una buena Apreciación de Capital y Ganancias. En Dubai, la Apreciación de Capital varía entre el 10% y el 15% en la mayoría de los proyectos, y algunos proyectos especiales o de lujo superan el +20% anual.",
+      "description1": "Una vez completado el proyecto, puedes disfrutarlo, alquilarlo o, si el mercado lo permite, revenderlo. La revalorización y el beneficio dependen del proyecto y del mercado y nunca están garantizados; Jesús los analiza contigo con datos oficiales de DLD y ADREC.",
       "description2": "Es tu elección, nuestros consultores también pueden voltear o revender tu Inversión."
     }
   },
   "offPlan": {
     "title": "¿Por qué elegir propiedades en plano en Dubai?",
-    "description": "Comprar propiedades en plano directamente de un desarrollador en Dubai ofrece numerosos beneficios. Muchos desarrolladores inmobiliarios ofrecen ofertas especiales como exención de DLD o administración gratuita de la propiedad.",
+    "description": "Comprar sobre plano directamente a un developer en Dubai tiene ventajas claras, y también riesgos que conviene analizar antes de comprometerse. Los developers suelen ofrecer extras como la exención de la tasa de DLD o la gestión gratuita de la propiedad.",
     "advantages": {
       "title": "Ventajas clave:",
-      "item1": "Precios más bajos en comparación con propiedades listas",
+      "item1": "Precios de entrada más bajos que la propiedad terminada",
       "item2": "Planes de pago flexibles con cuotas pequeñas",
-      "item3": "Alto potencial de retorno de inversión (ROI)"
+      "item3": "Potencial de revalorización, analizado proyecto a proyecto y nunca garantizado",
+      "item4": "Ofertas frecuentes de los developers, como exención de la tasa de DLD o gestión gratuita de la propiedad"
     },
     "popularity": "Durante la última década, los apartamentos en plano en Dubai se han vuelto muy populares entre compradores e inversores, tanto locales como extranjeros. La creciente demanda en el sector inmobiliario de Dubai es impulsada por estos atractivos beneficios y la creciente popularidad de la ciudad."
   },
