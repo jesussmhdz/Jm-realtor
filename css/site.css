@@ -585,6 +585,8 @@ legend { font-weight: 700; padding: 0 6px; }
 }
 .form-success p { margin: 0 0 12px; }
 .form-error { color: var(--danger); font-weight: 700; }
+.form-send-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.form-send-row .btn { width: auto; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 22px; }
 .filter-btn {
