@@ -71,6 +71,7 @@ html.theme-animate .filter-btn,
 html.theme-animate .btn,
 html.theme-animate .lang-switch,
 html.theme-animate .currency-switch,
+html.theme-animate .unit-switch,
 html.theme-animate .currency-banner,
 html.theme-animate .theme-toggle,
 html.theme-animate .wa-float,
@@ -842,9 +843,11 @@ dialog p { color: var(--muted); }
   .lang-switch button { min-width: 32px; min-height: 32px; padding: 2px 6px; }
   .theme-toggle { width: 36px; height: 36px; }
   .logo img { height: 34px; }
-  .currency-switch__now { display: inline-grid; }
-  .currency-switch.is-open .currency-switch__opts { display: flex; }
-  .currency-switch:not(.is-open) .currency-switch__opts { display: none; }
+  .currency-switch__now, .unit-switch__now { display: inline-grid; }
+  .currency-switch.is-open .currency-switch__opts,
+  .unit-switch.is-open .unit-switch__opts { display: flex; }
+  .currency-switch:not(.is-open) .currency-switch__opts,
+  .unit-switch:not(.is-open) .unit-switch__opts { display: none; }
 }
 @media (max-width: 420px) {
   .header-wa { display: none; }
@@ -1209,7 +1212,7 @@ dialog p { color: var(--muted); }
 .city-block > * { min-width: 0; }
 @media (max-width: 900px) { .area-intro { grid-template-columns: minmax(0, 1fr); } .area-data dd { white-space: normal; } }
 
-/* Header + form currency switch (AED / USD / EUR) */
+/* Header + form currency switch (AED / USD / EUR / GBP) and area unit (sq ft / m²) */
 .budget-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .budget-head label { margin: 0; }
 .currency-note { margin: 4px 0 8px; font-size: 0.8rem; }
@@ -1221,7 +1224,7 @@ legend .currency-toggle { margin-left: 10px; vertical-align: middle; }
 legend.income-legend, .income-legend { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; width: 100%; }
 
 
-.currency-switch {
+.currency-switch, .unit-switch {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -1230,7 +1233,7 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
   padding: 2px;
   background: var(--bg-raise);
 }
-.currency-switch__now {
+.currency-switch__now, .unit-switch__now {
   display: none;
   appearance: none;
   border: 0;
@@ -1247,15 +1250,17 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
   line-height: 1;
 }
 .currency-switch__now:focus-visible,
-.currency-switch [data-set-currency]:focus-visible {
+.currency-switch [data-set-currency]:focus-visible,
+.unit-switch__now:focus-visible,
+.unit-switch [data-set-area-unit]:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 1px;
 }
-.currency-switch__opts {
+.currency-switch__opts, .unit-switch__opts {
   display: inline-flex;
   align-items: center;
 }
-.currency-switch [data-set-currency] {
+.currency-switch [data-set-currency], .unit-switch [data-set-area-unit] {
   appearance: none;
   border: 0;
   background: transparent;
@@ -1270,7 +1275,8 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
   cursor: pointer;
   line-height: 1.2;
 }
-.currency-switch [data-set-currency][aria-pressed="true"] {
+.currency-switch [data-set-currency][aria-pressed="true"],
+.unit-switch [data-set-area-unit][aria-pressed="true"] {
   background: var(--gold);
   color: var(--gold-ink);
 }
@@ -1288,10 +1294,12 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
 [data-aed], [data-aed-min] { cursor: help; }
 
 @media (max-width: 900px) {
-  .currency-switch { padding: 0; }
-  .currency-switch__now { display: inline-grid; min-height: 32px; font-size: 0.7rem; }
-  .currency-switch:not(.is-open) .currency-switch__opts { display: none; }
-  .currency-switch.is-open .currency-switch__opts {
+  .currency-switch, .unit-switch { padding: 0; }
+  .currency-switch__now, .unit-switch__now { display: inline-grid; min-height: 32px; font-size: 0.7rem; }
+  .currency-switch:not(.is-open) .currency-switch__opts,
+  .unit-switch:not(.is-open) .unit-switch__opts { display: none; }
+  .currency-switch.is-open .currency-switch__opts,
+  .unit-switch.is-open .unit-switch__opts {
     display: flex;
     position: absolute;
     top: calc(100% + 6px);
@@ -1307,10 +1315,12 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
     background: var(--bg-raise);
     box-shadow: 0 10px 30px rgba(0,0,0,0.28);
   }
-  html[data-theme="light"] .currency-switch.is-open .currency-switch__opts {
+  html[data-theme="light"] .currency-switch.is-open .currency-switch__opts,
+  html[data-theme="light"] .unit-switch.is-open .unit-switch__opts {
     box-shadow: 0 10px 24px rgba(20,16,10,0.12);
   }
-  .currency-switch.is-open [data-set-currency] {
+  .currency-switch.is-open [data-set-currency],
+  .unit-switch.is-open [data-set-area-unit] {
     min-height: 36px;
     width: 100%;
     text-align: left;
@@ -1322,6 +1332,16 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
 .currency-toggle [data-currency],
 .currency-toggle [data-set-currency] { /* already styled via __btn */ }
 .currency-toggle__btn.is-on { background: var(--gold); color: var(--gold-ink); }
+
+
+.unit-switch__now,
+.unit-switch [data-set-area-unit] {
+  min-width: 52px;
+  white-space: nowrap;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+[data-area], [data-sqm], [data-sqft] { cursor: help; }
 
 /* == nav redesign (t184u) == */
 #site-nav .nav-secondary { display: none; }

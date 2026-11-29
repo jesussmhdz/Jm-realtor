@@ -34,6 +34,22 @@
   document.documentElement.lang = lang;
   if (lang === "es") document.documentElement.classList.add("i18n-wait");
   apply();
+  try {
+    var cur = localStorage.getItem("jm-currency");
+    if (cur === "USD" || cur === "EUR" || cur === "GBP" || cur === "AED") {
+      document.documentElement.setAttribute("data-currency", cur);
+    } else {
+      document.documentElement.setAttribute("data-currency", "AED");
+    }
+  } catch (e2) {
+    document.documentElement.setAttribute("data-currency", "AED");
+  }
+  try {
+    var unit = localStorage.getItem("jm-area-unit");
+    document.documentElement.setAttribute("data-area-unit", unit === "sqm" ? "sqm" : "sqft");
+  } catch (e3) {
+    document.documentElement.setAttribute("data-area-unit", "sqft");
+  }
   window.jmTheme = { apply: apply, stored: storedTheme };
   if (lang === "es") {
     window.setTimeout(function () { document.documentElement.classList.remove("i18n-wait"); }, 2500);
