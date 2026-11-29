@@ -53,6 +53,22 @@
       </div>
     </nav>
     <div class="header-tools">
+      <!-- ===== JM search header ===== -->
+      <div class="jm-search jm-search--header" data-jm-search data-jm-search-role="header">
+        <button type="button" class="jm-search__toggle" aria-expanded="false" aria-controls="jm-search-header-panel" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 15.5 21 21"/></svg></button>
+        <div class="jm-search__panel" id="jm-search-header-panel">
+          <div class="jm-search__box">
+            <span class="jm-search__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 15.5 21 21"/></svg></span>
+            <label class="visually-hidden" for="jm-search-header-input">Search projects</label>
+            <input id="jm-search-header-input" class="jm-search__input" type="search" placeholder="Search projects" autocomplete="off" spellcheck="false">
+            <button type="button" class="jm-search__clear" aria-label="Clear search">×</button>
+          </div>
+          <ul class="jm-search__list" id="jm-search-header-list" hidden></ul>
+        </div>
+      </div>
+      <!-- ===== /JM search header ===== -->
+      
+      
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" lang="es" aria-pressed="false">ES</button>
@@ -233,5 +249,6 @@
 </a>
 <script src="/js/site.js?v=20261129-share1" defer></script>
 <script src="/js/share.js?v=20261129-share1" defer></script>
+<script src="/js/search.js?v=20261129-search1" defer></script>
 </body>
 </html>
