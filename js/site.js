@@ -347,31 +347,83 @@
 
   var EMAILJS_PUBLIC_KEY = "vzVUbtkPjvHWfrKma";
   var EMAILJS_SERVICE_ID = "service_23h1tzg";
-  var EMAILJS_LEAD_TEMPLATE = "template_lead_register";
-  var emailjsReady = null;
+  // template_lead_register is not in this EmailJS account (the API returns
+  // "The template ID not found"). Lead, enquiry and community forms use the
+  // existing notification template that already emails Jesús.
+  var EMAILJS_LEAD_TEMPLATE = "template_l0hdbkn";
+  var EMAILJS_SEMINAR_CONFIRM = "template_j86sv0h";
+  var EMAILJS_SEMINAR_NOTIFY = "template_l0hdbkn";
+  var EMAILJS_API = "https://api.emailjs.com/api/v1.0/email/send";
+  var WHATSAPP_NUMBER = "971526259218";
 
-  function loadEmailJs() {
-    if (window.emailjs) {
-      window.emailjs.init(EMAILJS_PUBLIC_KEY);
-      return Promise.resolve();
-    }
-    if (emailjsReady) return emailjsReady;
-    emailjsReady = new Promise(function (resolve, reject) {
-      var script = document.createElement("script");
-      script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js";
-      script.async = true;
-      script.onload = function () {
-        window.emailjs.init(EMAILJS_PUBLIC_KEY);
-        resolve();
-      };
-      script.onerror = function () { reject(new Error("emailjs")); };
-      document.body.appendChild(script);
-    });
-    return emailjsReady;
+  function formLabel(en) {
+    return translateString(en) || en;
   }
 
-  function whatsappLeadUrl(data) {
-    var lines = [
+  function normalizeCurrency(code) {
+    var c = (code || "AED").toString().toUpperCase();
+    if (c === "USD" || c === "EUR" || c === "GBP") return c;
+    return "AED";
+  }
+
+  function isCommunityLead(data) {
+    return !!(data && (data.source === "Comunidad inversores hispanos" || (data.project || "").indexOf("Comunidad inversores") === 0));
+  }
+
+  function leadSummaryLines(data, es) {
+    if (isCommunityLead(data)) {
+      return es ? [
+        "Hola Jesús, acabo de solicitar acceso a la comunidad de inversores hispanos en jm-realtor.com.",
+        "Nombre: " + (data.from_name || ""),
+        "Email: " + (data.from_email || ""),
+        "Presupuesto: " + (data.budget || ""),
+        "Moneda: " + (data.currency || ""),
+        "Presupuesto (AED): " + (data.budget_aed || ""),
+        "Cuándo invertir: " + (data.timeline || data.area || ""),
+        "Página: " + (data.page || "")
+      ] : [
+        "Hello Jesús, I just requested access to the Spanish-speaking investors community on jm-realtor.com.",
+        "Name: " + (data.from_name || ""),
+        "Email: " + (data.from_email || ""),
+        "Budget: " + (data.budget || ""),
+        "Currency: " + (data.currency || ""),
+        "Budget (AED): " + (data.budget_aed || ""),
+        "When they want to invest: " + (data.timeline || data.area || ""),
+        "Page: " + (data.page || "")
+      ];
+    }
+    if (data && data.kind === "seminar") {
+      return es ? [
+        "Hola Jesús, me quiero inscribir en el seminario desde jm-realtor.com.",
+        "Nombre: " + (data.from_name || data.name || ""),
+        "Teléfono: " + (data.phone || ""),
+        "Email: " + (data.from_email || data.email || ""),
+        "Ingresos: " + (data.income || data.budget || ""),
+        "Moneda: " + (data.currency || ""),
+        "Sede: " + (data.seminar_venue || ""),
+        "Seminario: " + (data.seminar_title || "")
+      ] : [
+        "Hello Jesús, I would like to register for the seminar from jm-realtor.com.",
+        "Name: " + (data.from_name || data.name || ""),
+        "Phone: " + (data.phone || ""),
+        "Email: " + (data.from_email || data.email || ""),
+        "Income: " + (data.income || data.budget || ""),
+        "Currency: " + (data.currency || ""),
+        "Venue: " + (data.seminar_venue || ""),
+        "Seminar: " + (data.seminar_title || "")
+      ];
+    }
+    return es ? [
+      "Hola Jesús, acabo de registrar mi interés en jm-realtor.com.",
+      "Nombre: " + (data.from_name || ""),
+      "Teléfono: " + (data.phone || ""),
+      "Email: " + (data.from_email || ""),
+      "Presupuesto: " + (data.budget || ""),
+      "Moneda: " + (data.currency || ""),
+      "Presupuesto (AED): " + (data.budget_aed || ""),
+      "Zona: " + (data.area || ""),
+      "Proyecto: " + (data.project || "")
+    ] : [
       "Hello Jesús, I just registered my interest on jm-realtor.com.",
       "Name: " + (data.from_name || ""),
       "Phone: " + (data.phone || ""),
@@ -382,7 +434,57 @@
       "Area: " + (data.area || ""),
       "Project: " + (data.project || "")
     ];
-    return "https://wa.me/971526259218?text=" + encodeURIComponent(lines.join("\n"));
+  }
+
+  function whatsappLeadUrl(data) {
+    var es = currentLang() === "es";
+    return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(leadSummaryLines(data, es).join("\n"));
+  }
+
+  function emailJsPayload(lead) {
+    var payload = {};
+    Object.keys(lead).forEach(function (key) { payload[key] = lead[key]; });
+    var summary = leadSummaryLines(lead, false).join("\n");
+    payload.to_name = "Jesus";
+    payload.to_email = "jesus@jm-realtor.com";
+    payload.email = "jesus@jm-realtor.com";
+    payload.registrant_name = lead.from_name || lead.name || "";
+    payload.registrant_email = lead.from_email || lead.registrant_email || "";
+    payload.registrant_phone = lead.phone || "";
+    payload.registrant_income = lead.budget || lead.income || "";
+    payload.seminar_title = lead.seminar_title || lead.subject || ("Website enquiry: " + (lead.project || "JM Realtor"));
+    payload.seminar_date = lead.seminar_date || lead.page || "";
+    payload.seminar_venue = lead.seminar_venue || lead.timeline || lead.area || "";
+    payload.message = summary;
+    payload.reply_to = lead.reply_to || lead.from_email || "jesus@jm-realtor.com";
+    return payload;
+  }
+
+  function sendViaEmailJs(templateId, params) {
+    return fetch(EMAILJS_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        service_id: EMAILJS_SERVICE_ID,
+        template_id: templateId,
+        user_id: EMAILJS_PUBLIC_KEY,
+        template_params: params
+      })
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        if (!res.ok) {
+          var err = new Error(text || ("EmailJS " + res.status));
+          err.status = res.status;
+          err.body = text;
+          throw err;
+        }
+        return text;
+      });
+    });
+  }
+
+  function openWhatsApp(data) {
+    window.location.href = whatsappLeadUrl(data);
   }
 
 
@@ -803,91 +905,179 @@
   paintCurrency();
 
 
+  function buildLeadPayload(form) {
+    var data = new FormData(form);
+    var isCommunity = form.classList.contains("community-form");
+    var currency = normalizeCurrency(data.get("currency") || currentCurrency || "AED");
+    var budgetRaw = data.get("budget") || "";
+    var budget = budgetRaw;
+    var budgetAed = "";
+    var budgetEl = form.querySelector("[name=budget]");
+    var opt = budgetEl && budgetEl.options && budgetEl.options[budgetEl.selectedIndex];
+    if (opt && opt.getAttribute("data-budget") && fx) {
+      var kind = opt.getAttribute("data-budget");
+      var min = opt.getAttribute("data-aed-min");
+      var max = opt.getAttribute("data-aed-max");
+      var aedAmt = opt.getAttribute("data-aed");
+      budget = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, currency, "en");
+      budgetAed = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, "AED", "en");
+    } else if (budgetRaw === "not-sure" || budgetRaw === "Not sure yet") {
+      budget = "Not sure yet";
+      budgetAed = "Not sure yet";
+    }
+    if (isCommunity && (budgetRaw === "Otro" || budgetRaw === "other")) {
+      var extra = (data.get("budget_other") || "").trim();
+      budget = extra ? ("Otro: " + extra) : "Otro";
+      budgetAed = budget;
+    }
+    if (budgetAed && currency !== "AED" && budget !== "Not sure yet" && budget !== "Otro" && budget.indexOf("Otro:") !== 0) {
+      budget = budget + " (AED: " + budgetAed + ")";
+    }
+    var payload = {
+      from_name: (data.get("name") || "").trim(),
+      phone: isCommunity ? "Not provided (community request)" : (data.get("phone") || "").trim(),
+      from_email: (data.get("email") || "").trim(),
+      budget: budget,
+      currency: currency,
+      budget_aed: budgetAed,
+      area: isCommunity ? (data.get("timeline") || "") : (data.get("area") || ""),
+      project: isCommunity ? "Comunidad inversores hispanos" : ((data.get("project") || "").trim() || "Not specified"),
+      consent: isCommunity ? "Yes, contact me about this community request" : "Yes, contact me about this enquiry",
+      page: location.href,
+      reply_to: (data.get("email") || "").trim() || "jesus@jm-realtor.com"
+    };
+    if (isCommunity) {
+      payload.source = "Comunidad inversores hispanos";
+      payload.timeline = data.get("timeline") || "";
+      payload.subject = "Solicitud comunidad inversores hispanos — " + payload.from_name;
+    }
+    return payload;
+  }
+
+  function enhanceLeadForm(form) {
+    var isCommunity = form.classList.contains("community-form");
+    var submit = form.querySelector("[type=submit]");
+    if (submit && !form.querySelector(".form-send-row")) {
+      var row = document.createElement("div");
+      row.className = "form-send-row";
+      submit.parentNode.insertBefore(row, submit);
+      row.appendChild(submit);
+      if (isCommunity) {
+        submit.classList.remove("btn-wa");
+        submit.classList.add("btn-gold");
+        submit.textContent = formLabel("Request access by email");
+      } else {
+        submit.textContent = formLabel("Send by email");
+      }
+      var waBtn = document.createElement("button");
+      waBtn.type = "button";
+      waBtn.className = "btn btn-wa";
+      waBtn.setAttribute("data-wa-send", "true");
+      waBtn.textContent = isCommunity ? formLabel("Request access by WhatsApp") : formLabel("Send by WhatsApp");
+      row.appendChild(waBtn);
+    }
+    var success = form.querySelector(".form-success");
+    if (success && !success.querySelector("[data-wa-continue]")) {
+      var cont = document.createElement("a");
+      cont.className = "btn btn-wa";
+      cont.setAttribute("data-wa-continue", "");
+      cont.href = "https://wa.me/" + WHATSAPP_NUMBER;
+      cont.textContent = formLabel("Continue on WhatsApp");
+      success.appendChild(cont);
+    }
+    var error = form.querySelector(".form-error");
+    if (error && !form.querySelector("[data-wa-fallback]")) {
+      var fallback = document.createElement("a");
+      fallback.className = "btn btn-wa";
+      fallback.setAttribute("data-wa-fallback", "");
+      fallback.hidden = true;
+      fallback.href = "https://wa.me/" + WHATSAPP_NUMBER;
+      fallback.textContent = formLabel("Send by WhatsApp");
+      error.insertAdjacentElement("afterend", fallback);
+    }
+  }
+
+  function leadFormIsValid(form) {
+    var error = form.querySelector(".form-error");
+    var success = form.querySelector(".form-success");
+    var fallback = form.querySelector("[data-wa-fallback]");
+    if (error) error.hidden = true;
+    if (fallback) fallback.hidden = true;
+    if (success) success.hidden = true;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return false;
+    }
+    var data = new FormData(form);
+    if ((data.get("company_website") || "").trim()) {
+      if (success) success.hidden = false;
+      form.querySelectorAll("input, select, textarea, button").forEach(function (el) {
+        if (!el.closest(".form-success")) el.disabled = true;
+      });
+      return false;
+    }
+    return true;
+  }
+
+  function showLeadSuccess(form, payload) {
+    var success = form.querySelector(".form-success");
+    var error = form.querySelector(".form-error");
+    var fallback = form.querySelector("[data-wa-fallback]");
+    if (error) error.hidden = true;
+    if (fallback) fallback.hidden = true;
+    if (success) {
+      var link = success.querySelector("[data-wa-continue]");
+      if (link) link.href = whatsappLeadUrl(payload);
+      success.hidden = false;
+    }
+    form.reset();
+    if (form.classList.contains("community-form")) form.classList.add("is-sent");
+  }
+
+  function showLeadError(form, payload) {
+    var error = form.querySelector(".form-error");
+    var fallback = form.querySelector("[data-wa-fallback]");
+    var fail = "The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.";
+    if (error) {
+      error.hidden = false;
+      error.textContent = formLabel(fail);
+    }
+    if (fallback) {
+      fallback.href = whatsappLeadUrl(payload);
+      fallback.hidden = false;
+    }
+  }
+
   document.querySelectorAll("form.lead-form").forEach(function (form) {
+    enhanceLeadForm(form);
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      var error = form.querySelector(".form-error");
-      var success = form.querySelector(".form-success");
-      if (error) error.hidden = true;
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      var data = new FormData(form);
-      if ((data.get("company_website") || "").trim()) {
-        if (success) success.hidden = false;
-        form.querySelectorAll("input, select, textarea, button").forEach(function (el) {
-          if (!el.closest(".form-success")) el.disabled = true;
-        });
-        return;
-      }
-      var isCommunity = form.classList.contains("community-form");
-      var currency = (data.get("currency") || currentCurrency || "AED").toUpperCase();
-      if (currency !== "USD" && currency !== "EUR") currency = "AED";
-      var budgetRaw = data.get("budget") || "";
-      var budget = budgetRaw;
-      var budgetAed = "";
-      var budgetEl = form.querySelector("[name=budget]");
-      var opt = budgetEl && budgetEl.options && budgetEl.options[budgetEl.selectedIndex];
-      if (opt && opt.getAttribute("data-budget") && fx) {
-        var kind = opt.getAttribute("data-budget");
-        var min = opt.getAttribute("data-aed-min");
-        var max = opt.getAttribute("data-aed-max");
-        var aedAmt = opt.getAttribute("data-aed");
-        budget = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, currency, "en");
-        budgetAed = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aedAmt ? parseFloat(aedAmt) : null, "AED", "en");
-      } else if (budgetRaw === "not-sure" || budgetRaw === "Not sure yet") {
-        budget = "Not sure yet";
-        budgetAed = "Not sure yet";
-      }
-      if (isCommunity && (budgetRaw === "Otro" || budgetRaw === "other")) {
-        var extra = (data.get("budget_other") || "").trim();
-        budget = extra ? ("Otro: " + extra) : "Otro";
-        budgetAed = budget;
-      }
-      if (budgetAed && currency !== "AED" && budget !== "Not sure yet" && budget !== "Otro" && budget.indexOf("Otro:") !== 0) {
-        budget = budget + " (AED: " + budgetAed + ")";
-      }
-      var payload = {
-        from_name: (data.get("name") || "").trim(),
-        phone: isCommunity ? "Not provided (community request)" : (data.get("phone") || "").trim(),
-        from_email: (data.get("email") || "").trim(),
-        budget: budget,
-        currency: currency,
-        budget_aed: budgetAed,
-        area: isCommunity ? (data.get("timeline") || "") : (data.get("area") || ""),
-        project: isCommunity ? "Comunidad inversores hispanos" : ((data.get("project") || "").trim() || "Not specified"),
-        consent: isCommunity ? "Yes, contact me about this community request" : "Yes, contact me about this enquiry",
-        page: location.href,
-        reply_to: (data.get("email") || "").trim() || "jesus@jm-realtor.com"
-      };
-      if (isCommunity) {
-        payload.source = "Comunidad inversores hispanos";
-        payload.timeline = data.get("timeline") || "";
-        payload.subject = "Solicitud comunidad inversores hispanos — " + payload.from_name;
-      }
+      if (!leadFormIsValid(form)) return;
+      var payload = buildLeadPayload(form);
       var button = form.querySelector("[type=submit]");
+      var waHref = whatsappLeadUrl(payload);
+      var link = form.querySelector("[data-wa-continue]");
+      var fallback = form.querySelector("[data-wa-fallback]");
+      if (link) link.href = waHref;
+      if (fallback) fallback.href = waHref;
       if (button) button.disabled = true;
-      loadEmailJs().then(function () {
-        return window.emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_LEAD_TEMPLATE, payload);
-      }).then(function () {
+      sendViaEmailJs(EMAILJS_LEAD_TEMPLATE, emailJsPayload(payload)).then(function () {
         track("lead_form_submitted");
-        if (success) {
-          var link = success.querySelector("[data-wa-continue]");
-          if (link) link.href = whatsappLeadUrl(payload);
-          success.hidden = false;
-        }
-        form.reset();
-        if (isCommunity) form.classList.add("is-sent");
+        showLeadSuccess(form, payload);
       }).catch(function () {
-        if (error) {
-          error.hidden = false;
-          var fail = "The email could not be sent. Please use WhatsApp or call +971 52 625 9218.";
-          error.textContent = translateString(fail) || fail;
-        }
+        showLeadError(form, payload);
       }).then(function () {
         if (button) button.disabled = false;
       });
+    });
+    form.addEventListener("click", function (event) {
+      var waBtn = event.target.closest && event.target.closest("[data-wa-send]");
+      if (!waBtn || !form.contains(waBtn)) return;
+      event.preventDefault();
+      if (!leadFormIsValid(form)) return;
+      var payload = buildLeadPayload(form);
+      track("whatsapp_click");
+      openWhatsApp(payload);
     });
   });
 
@@ -906,6 +1096,134 @@
     if (budget) budget.addEventListener("change", syncOther);
     syncOther();
   });
+
+  (function bindSeminarForm() {
+    var form = document.getElementById("registration-form");
+    if (!form) return;
+    var btn = document.getElementById("submit-btn") || form.querySelector("[type=submit]");
+    var ok = document.getElementById("success-message");
+    var err = document.getElementById("error-message");
+    if (btn && !form.querySelector(".form-send-row")) {
+      var row = document.createElement("div");
+      row.className = "form-send-row";
+      btn.parentNode.insertBefore(row, btn);
+      row.appendChild(btn);
+      btn.textContent = formLabel("Send by email");
+      var waBtn = document.createElement("button");
+      waBtn.type = "button";
+      waBtn.className = "btn btn-wa";
+      waBtn.setAttribute("data-wa-send", "true");
+      waBtn.id = "seminar-wa-btn";
+      waBtn.textContent = formLabel("Send by WhatsApp");
+      row.appendChild(waBtn);
+    }
+    if (err && !form.querySelector("[data-wa-fallback]")) {
+      var fallback = document.createElement("a");
+      fallback.className = "btn btn-wa";
+      fallback.setAttribute("data-wa-fallback", "");
+      fallback.hidden = true;
+      fallback.href = "https://wa.me/" + WHATSAPP_NUMBER;
+      fallback.textContent = formLabel("Send by WhatsApp");
+      err.insertAdjacentElement("afterend", fallback);
+    }
+    function seminarPayload() {
+      var venueEl = form.querySelector('input[name="venue"]:checked');
+      var incomeInput = form.querySelector('input[name="income"]:checked');
+      var currencyEl = form.querySelector('input[name="currency"]');
+      var currency = normalizeCurrency((currencyEl && currencyEl.value) || currentCurrency || "AED");
+      var income = incomeInput ? incomeInput.value : "";
+      var incomeAed = income;
+      if (incomeInput && incomeInput.getAttribute("data-income") && fx) {
+        var kind = incomeInput.getAttribute("data-income");
+        var aedAmt = parseFloat(incomeInput.getAttribute("data-aed") || "0");
+        income = fx.formatIncome(kind, aedAmt, currency, "en");
+        incomeAed = fx.formatIncome(kind, aedAmt, "AED", "en");
+        if (currency !== "AED") income = income + " (AED: " + incomeAed + ")";
+      }
+      var name = (form.user_name && form.user_name.value || "").trim();
+      var email = (form.user_email && form.user_email.value || "").trim();
+      var phone = (form.user_phone && form.user_phone.value || "").trim();
+      return {
+        kind: "seminar",
+        from_name: name,
+        name: name,
+        phone: phone,
+        from_email: email,
+        email: email,
+        income: income,
+        currency: currency,
+        income_aed: incomeAed,
+        budget: income,
+        budget_aed: incomeAed,
+        seminar_title: "How to make wealth through UAE Real Estate",
+        seminar_date: "[Date & time TBC]",
+        seminar_venue: venueEl ? venueEl.value : "",
+        page: location.href,
+        reply_to: email || "jesus@jm-realtor.com"
+      };
+    }
+    function seminarValid() {
+      if (ok) ok.hidden = true;
+      if (err) err.hidden = true;
+      var fallback = form.querySelector("[data-wa-fallback]");
+      if (fallback) fallback.hidden = true;
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return false;
+      }
+      return true;
+    }
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (!seminarValid()) return;
+      var params = seminarPayload();
+      if (btn) btn.disabled = true;
+      var notify = emailJsPayload(params);
+      sendViaEmailJs(EMAILJS_SEMINAR_NOTIFY, notify).then(function () {
+        return sendViaEmailJs(EMAILJS_SEMINAR_CONFIRM, {
+          name: params.name,
+          email: params.from_email,
+          phone: params.phone,
+          income: params.income,
+          currency: params.currency,
+          income_aed: params.income_aed,
+          seminar_title: params.seminar_title,
+          seminar_date: params.seminar_date,
+          seminar_venue: params.seminar_venue,
+          reply_to: "jesus@jm-realtor.com"
+        }).catch(function () { return null; });
+      }).then(function () {
+        track("lead_form_submitted");
+        if (ok) {
+          ok.hidden = false;
+          ok.textContent = formLabel("Thank you. Your details were emailed to Jesús.");
+        }
+        form.reset();
+      }).catch(function () {
+        if (err) {
+          err.hidden = false;
+          err.textContent = formLabel("The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.");
+        }
+        var fallback = form.querySelector("[data-wa-fallback]");
+        if (fallback) {
+          fallback.href = whatsappLeadUrl(params);
+          fallback.hidden = false;
+        }
+      }).then(function () {
+        if (btn) btn.disabled = false;
+      });
+    });
+    form.addEventListener("click", function (event) {
+      var waBtn = event.target.closest && event.target.closest("[data-wa-send]");
+      if (!waBtn || !form.contains(waBtn)) return;
+      event.preventDefault();
+      if (!seminarValid()) return;
+      var params = seminarPayload();
+      track("whatsapp_click");
+      openWhatsApp(params);
+    });
+  })();
 
   var grid = document.getElementById("projects-grid");
   if (grid) {
