@@ -357,6 +357,16 @@
   var EMAILJS_API = "https://api.emailjs.com/api/v1.0/email/send";
   var WHATSAPP_NUMBER = "971526259218";
 
+  function formPhoneValue(form) {
+    var input = form.querySelector("input[type=tel], input[name=phone], input[name=user_phone]");
+    if (!input) return "";
+    if (window.jmPhone && typeof window.jmPhone.getE164 === "function") {
+      return window.jmPhone.getE164(input) || (input.value || "").trim();
+    }
+    return (input.value || "").trim();
+  }
+
+
   function formLabel(en) {
     return translateString(en) || en;
   }
@@ -376,6 +386,7 @@
       return es ? [
         "Hola Jesús, acabo de solicitar acceso a la comunidad de inversores hispanos en jm-realtor.com.",
         "Nombre: " + (data.from_name || ""),
+        "Teléfono: " + (data.phone || ""),
         "Email: " + (data.from_email || ""),
         "Presupuesto: " + (data.budget || ""),
         "Moneda: " + (data.currency || ""),
@@ -385,6 +396,7 @@
       ] : [
         "Hello Jesús, I just requested access to the Spanish-speaking investors community on jm-realtor.com.",
         "Name: " + (data.from_name || ""),
+        "Phone: " + (data.phone || ""),
         "Email: " + (data.from_email || ""),
         "Budget: " + (data.budget || ""),
         "Currency: " + (data.currency || ""),
@@ -944,7 +956,7 @@
     }
     var payload = {
       from_name: (data.get("name") || "").trim(),
-      phone: isCommunity ? "Not provided (community request)" : (data.get("phone") || "").trim(),
+      phone: formPhoneValue(form) || (isCommunity ? "No indicado (solicitud de comunidad)" : (data.get("phone") || "").trim()),
       from_email: (data.get("email") || "").trim(),
       budget: budget,
       currency: currency,
@@ -1034,16 +1046,7 @@
       cont.textContent = isCommunity ? "Seguir por WhatsApp" : formLabel("Continue on WhatsApp");
       success.appendChild(cont);
     }
-    var error = form.querySelector(".form-error");
-    if (error && !form.querySelector("[data-wa-fallback]")) {
-      var fallback = document.createElement("a");
-      fallback.className = "btn btn-wa";
-      fallback.setAttribute("data-wa-fallback", "");
-      fallback.hidden = true;
-      fallback.href = "https://wa.me/" + WHATSAPP_NUMBER;
-      fallback.textContent = isCommunity ? "Enviar por WhatsApp" : formLabel("Send by WhatsApp");
-      error.insertAdjacentElement("afterend", fallback);
-    }
+    // Duplicate WhatsApp button under the error was removed; the send-row button remains.
   }
 
   function leadFormIsValid(form) {
@@ -1096,8 +1099,7 @@
       error.textContent = form.classList.contains("community-form") ? fail : formLabel(fail);
     }
     if (fallback) {
-      fallback.href = whatsappLeadUrl(payload);
-      fallback.hidden = false;
+      fallback.hidden = true;
     }
   }
 
@@ -1117,7 +1119,10 @@
       sendViaEmailJs(EMAILJS_LEAD_TEMPLATE, emailJsPayload(payload)).then(function () {
         track("lead_form_submitted");
         showLeadSuccess(form, payload);
-      }).catch(function () {
+      }).catch(function (err) {
+        if (typeof console !== "undefined" && console.warn) {
+          console.warn("EmailJS lead send failed", err && err.status, err && err.body ? err.body : err);
+        }
         showLeadError(form, payload);
       }).then(function () {
         if (button) button.disabled = false;
@@ -1170,15 +1175,7 @@
       waBtn.textContent = formLabel("Send by WhatsApp");
       row.appendChild(waBtn);
     }
-    if (err && !form.querySelector("[data-wa-fallback]")) {
-      var fallback = document.createElement("a");
-      fallback.className = "btn btn-wa";
-      fallback.setAttribute("data-wa-fallback", "");
-      fallback.hidden = true;
-      fallback.href = "https://wa.me/" + WHATSAPP_NUMBER;
-      fallback.textContent = formLabel("Send by WhatsApp");
-      err.insertAdjacentElement("afterend", fallback);
-    }
+    // No duplicate WhatsApp button under seminar errors.
     function seminarPayload() {
       var venueEl = form.querySelector('input[name="venue"]:checked');
       var incomeInput = form.querySelector('input[name="income"]:checked');
@@ -1195,7 +1192,7 @@
       }
       var name = (form.user_name && form.user_name.value || "").trim();
       var email = (form.user_email && form.user_email.value || "").trim();
-      var phone = (form.user_phone && form.user_phone.value || "").trim();
+      var phone = formPhoneValue(form) || (form.user_phone && form.user_phone.value || "").trim();
       return {
         kind: "seminar",
         from_name: name,
@@ -1253,16 +1250,16 @@
           ok.textContent = formLabel("Thank you. Your details were emailed to Jesús.");
         }
         form.reset();
-      }).catch(function () {
+      }).catch(function (sendErr) {
+        if (typeof console !== "undefined" && console.warn) {
+          console.warn("EmailJS seminar send failed", sendErr && sendErr.status, sendErr && sendErr.body ? sendErr.body : sendErr);
+        }
         if (err) {
           err.hidden = false;
           err.textContent = formLabel("The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.");
         }
         var fallback = form.querySelector("[data-wa-fallback]");
-        if (fallback) {
-          fallback.href = whatsappLeadUrl(params);
-          fallback.hidden = false;
-        }
+        if (fallback) fallback.hidden = true;
       }).then(function () {
         if (btn) btn.disabled = false;
       });

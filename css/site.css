@@ -1814,3 +1814,110 @@ html[data-theme="dark"] .jm-search__thumb--logo {
 /* Live card filter on projects.html */
 [data-search-miss="true"] { display: none !important; }
 /* ===== /JM search ===== */
+
+/* === phone-prefix === */
+.phone-prefix {
+  display: flex;
+  align-items: stretch;
+  position: relative;
+  width: 100%;
+}
+.phone-prefix__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  min-height: 48px;
+  min-width: 6.25rem;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-right: 0;
+  border-radius: 10px 0 0 10px;
+  background: var(--bg-raise);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.phone-prefix__btn:focus-visible,
+.phone-prefix__search:focus-visible,
+.phone-prefix__opt:focus-visible,
+.phone-prefix input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+.phone-prefix.is-open .phone-prefix__btn {
+  border-color: var(--gold);
+}
+.phone-prefix__flag { font-size: 1.2rem; line-height: 1; }
+.phone-prefix__code { font-variant-numeric: tabular-nums; font-weight: 650; }
+.phone-prefix__caret { font-size: 0.7rem; color: var(--muted); }
+.phone-prefix input[type=tel],
+.phone-prefix input[name=phone],
+.phone-prefix input[name=user_phone] {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  border-radius: 0 10px 10px 0;
+}
+.phone-prefix.is-open { z-index: 120; }
+.phone-prefix__panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 120;
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  max-height: min(60vh, 380px);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+.phone-prefix.is-open .phone-prefix__panel,
+.phone-prefix__panel:not([hidden]) {
+  display: flex;
+}
+.phone-prefix__panel[hidden] { display: none !important; }
+.phone-prefix__search {
+  margin: 8px;
+  width: auto;
+}
+.phone-prefix__list {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 8px;
+}
+.phone-prefix__opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.phone-prefix__opt[aria-selected="true"],
+.phone-prefix__opt:hover,
+.phone-prefix__opt:focus {
+  background: var(--bg-raise-2);
+}
+.phone-prefix__name { flex: 1 1 auto; }
+.phone-prefix__dial {
+  margin-left: auto;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.phone-prefix__empty {
+  padding: 12px;
+  color: var(--muted);
+}
+/* === /phone-prefix === */
