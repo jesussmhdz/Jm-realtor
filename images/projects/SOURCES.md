@@ -1020,3 +1020,13 @@ Project: Palm Beach Towers (Nakheel)
 - `palm-beach-towers-3.webp` (1200x625) — Images: official renders from Nakheel, Nov 2026. Source file: 02_palm-beach-towers---main-banner---gallery-1200x625-6.jpg
 - `palm-beach-towers-4.webp` (1200x625) — Images: official renders from Nakheel, Nov 2026. Source file: 05_palm-beach-towers---main-banner---gallery-1200x625-9.jpg
 
+## binghatti-circle
+Project: Binghatti Circle (Binghatti)
+
+- `binghatti-circle-1.webp` (1600x900) — Images: official renders from Binghatti, Nov 2026. Source file: hero-banner-new.webp
+- `binghatti-circle-2.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: footer.webp
+- `binghatti-circle-3.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: exterior-3.webp
+- `binghatti-circle-4.webp` (1280x910) — Images: official renders from Binghatti, Nov 2026. Source file: amenties-2.webp
+- `binghatti-circle-5.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: living-room-1.webp
+- `binghatti-circle-6.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: bedroom-1.webp
+

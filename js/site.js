@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  // Replace G-XXXXXXXXXX with the GA4 measurement ID. The tag stays unloaded until then.
-  var GA_MEASUREMENT_ID = "G-XXXXXXXXXX";
+  // GA4. The official gtag snippet also lives in every page <head>.
+  var GA_MEASUREMENT_ID = "G-0FSP4HSYG3";
 
   function gaMeasurementIdIsReal(id) {
     return typeof id === "string" && /^G-[A-Z0-9]+$/.test(id) && id !== "G-XXXXXXXXXX";
@@ -10,6 +10,8 @@
 
   function loadGoogleAnalytics() {
     if (!gaMeasurementIdIsReal(GA_MEASUREMENT_ID)) return;
+    // Head already loads gtag. Skip a second injection so we do not send a duplicate page view.
+    if (typeof window.gtag === "function") return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
