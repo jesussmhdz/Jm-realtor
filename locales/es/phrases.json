@@ -126,7 +126,6 @@
   "Off-plan property in the UAE,": "Propiedad sobre plano en los EAU,",
   "by Jesús M. Hernandez": "por Jesús M. Hernandez",
   "personally guided": "guiada personalmente",
-  "Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, plus portfolio homes this site already presents as new off-plan.": "Filtra por ciudad, zona o estado. Los nuevos lanzamientos son los proyectos de Abu Dhabi de 2026 añadidos desde fuentes públicas, más las viviendas de la cartera que este sitio ya presenta como nuevas sobre plano.",
   "Tell Jesús which new launch you want to hear about. This emails him directly.": "Dile a Jesús qué nuevo lanzamiento te interesa. Este formulario le escribe directamente.",
   "Registration is emailed through the existing EmailJS setup. It is not written to the public database.": "El registro se envía por correo con el EmailJS que ya usa el sitio. No se escribe en la base de datos pública.",
   "Registration could not be sent. Please WhatsApp or call +971 52 625 9218.": "No se pudo enviar el registro. Escribe por WhatsApp o llama al +971 52 625 9218.",
@@ -1376,7 +1375,6 @@
   "Source: Developer website": "Fuente: web del promotor",
   "Figures checked 29 Nov 2026, based on developer materials. TBC means no public source gives it yet.": "Cifras comprobadas el 29 nov 2026, a partir de materiales del developer. TBC significa que ninguna fuente pública lo indica aún.",
   "Launch press coverage, Jan 2025": "Cobertura de prensa del lanzamiento, ene 2025",
-  "Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, the January 2025 Sharjah launches, plus portfolio homes this site already presents as new off-plan.": "Filtra por ciudad, zona o estado. Los nuevos lanzamientos son los proyectos de Abu Dhabi de 2026 añadidos desde fuentes públicas, los lanzamientos de Sharjah de enero de 2025, más las viviendas de la cartera que este sitio ya presenta como nuevas sobre plano.",
   "· Studios to mansions · Ajmal Makan": "· Estudios a mansiones · Ajmal Makan",
   "AED 464,000": "AED 464.000",
   "AED 3,075,000": "AED 3.075.000",
@@ -1600,7 +1598,6 @@
   "Al Marjan Island, Mina Al Arab, Al Hamra": "Al Marjan Island, Mina Al Arab, Al Hamra",
   "See 1 project →": "Ver 1 proyecto →",
   "See all 2 projects →": "Ver los 2 proyectos →",
-  "Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, the January 2025 Sharjah launches, 2025–2026 Ras Al Khaimah releases, plus portfolio homes this site already presents as new off-plan.": "Filtra por ciudad, zona o estado. Los nuevos lanzamientos son los proyectos de Abu Dhabi de 2026 añadidos a partir de fuentes públicas, los lanzamientos de Sharjah de enero de 2025, las promociones de Ras Al Khaimah de 2025–2026, más viviendas del porfolio que esta web ya presenta como nuevos sobre plano.",
   "Ras Al Khaimah": "Ras Al Khaimah",
   "Al Marjan Island": "Al Marjan Island",
   "Mina Al Arab": "Mina Al Arab",
@@ -1876,5 +1873,6 @@
   "Clear search": "Borrar búsqueda",
   "No results": "Sin resultados",
   "Areas": "Zonas",
-  "Pages": "Páginas"
+  "Pages": "Páginas",
+  "Filter by city, area or status. New launches show the latest off-plan releases in Dubai, Abu Dhabi, Sharjah and Ras Al Khaimah.": "Filtra por ciudad, zona o estado. En Nuevos lanzamientos verás las últimas promociones sobre plano en Dubái, Abu Dabi, Sharjah y Ras Al Khaimah."
 }

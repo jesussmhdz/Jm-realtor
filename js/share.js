@@ -466,7 +466,7 @@
     event.preventDefault();
     event.stopPropagation();
     openPanel(btn);
-  });
+  }, true);
 
   var observer = new MutationObserver(function () { paintButtons(); });
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
