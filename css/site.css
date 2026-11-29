@@ -1437,22 +1437,74 @@ legend.income-legend, .income-legend { display: flex; align-items: center; justi
 .cards > .jm-share-wrap > .card,
 .comm-grid > .jm-share-wrap > .comm-card,
 .area-cards > .jm-share-wrap > .area-card { height: 100%; }
-.jm-share-btn { gap: 8px; }
+
+.jm-share-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px 16px;
+  flex-wrap: wrap;
+}
+.jm-share-heading h1,
+.jm-share-heading h2 {
+  flex: 1 1 200px;
+  min-width: 0;
+  margin: 0;
+}
+.jm-share-heading--sub { margin: 0 0 8px; align-items: center; }
+
+.jm-share-btn { gap: 6px; }
 .jm-share-btn svg { width: 18px; height: 18px; flex: none; }
+
+.jm-share-btn--pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: auto !important;
+  max-width: 100%;
+  flex: 0 0 auto;
+  align-self: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+.jm-share-btn--pill:hover {
+  color: var(--text);
+  background: rgba(200, 146, 90, 0.12);
+}
+.cta-row .jm-share-btn,
+.cta-row .btn.jm-share-btn,
+.cta-row .jm-share-btn--pill {
+  width: auto !important;
+  align-self: flex-start;
+}
+
 .jm-share-btn--icon {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 3;
-  width: 40px;
-  height: 40px;
+  top: 8px;
+  left: auto;
+  right: 56px;
+  z-index: 5;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border-radius: 999px;
   background: rgba(14, 17, 22, 0.78);
   color: #f4efe8;
   border: 1px solid rgba(244, 239, 232, 0.35);
+  cursor: pointer;
+  pointer-events: auto;
 }
-.jm-share-btn--icon svg { width: 18px; height: 18px; }
+.jm-share-btn--icon svg { width: 16px; height: 16px; }
 .jm-share-btn--icon:hover { color: #f4efe8; filter: brightness(1.08); }
 html[data-theme="light"] .jm-share-btn--icon {
   background: rgba(255, 252, 247, 0.92);
@@ -1461,9 +1513,18 @@ html[data-theme="light"] .jm-share-btn--icon {
 }
 html[data-theme="light"] .jm-share-btn--icon:hover { color: var(--text); }
 .card-media { position: relative; }
+.project-slider__count { z-index: 4; }
+.status-pill { z-index: 2; }
+
 .jm-share-form-row,
 .jm-share-page-row,
 .jm-share-community-row { margin: 16px 0 0; }
+.jm-share-heading + .lede,
+.jm-share-heading + p.lede { margin-top: 12px; }
+.page-intro .jm-share-heading,
+.hero .jm-share-heading,
+.project-hero .jm-share-heading { width: 100%; }
+
 .jm-share-overlay {
   position: fixed;
   inset: 0;
