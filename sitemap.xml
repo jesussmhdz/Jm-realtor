@@ -92,4 +92,9 @@
   <url><loc>https://jm-realtor.com/market-insights.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jm-realtor.com/tools.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jm-realtor.com/es/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://jm-realtor.com/projects/solea-residences.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jm-realtor.com/projects/w-residences-abu-dhabi.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jm-realtor.com/projects/fay-gardens.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jm-realtor.com/projects/fay-valley.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jm-realtor.com/projects/cello.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
