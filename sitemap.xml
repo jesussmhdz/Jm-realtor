@@ -94,4 +94,5 @@
   <url><loc>https://jm-realtor.com/communities.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jm-realtor.com/market-insights.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jm-realtor.com/tools.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jm-realtor.com/es/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
 </urlset>
