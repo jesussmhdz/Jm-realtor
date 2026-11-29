@@ -250,6 +250,12 @@
   document.querySelectorAll("[data-set-lang]").forEach(function (button) {
     button.addEventListener("click", function () {
       var chosen = button.getAttribute("data-set-lang");
+      if (chosen === "en" && /^\/es(\/|$)/.test(location.pathname)) {
+        try { localStorage.setItem("jm-lang", "en"); } catch (e) {}
+        track("language_toggle", { lang: "en" });
+        location.href = "/";
+        return;
+      }
       setLang(chosen, true);
       if (chosen === "en" || chosen === "es") track("language_toggle", { lang: chosen });
     });

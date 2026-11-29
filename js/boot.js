@@ -31,6 +31,11 @@
   } catch (e) {
     if ((navigator.language || "").toLowerCase().indexOf("es") === 0) lang = "es";
   }
+  /* The static Spanish home lives at /es/: it is always Spanish and keeps later pages Spanish. */
+  if (/^\/es(\/|$)/.test(location.pathname)) {
+    lang = "es";
+    try { localStorage.setItem("jm-lang", "es"); } catch (e0) {}
+  }
   document.documentElement.lang = lang;
   if (lang === "es") document.documentElement.classList.add("i18n-wait");
   apply();
