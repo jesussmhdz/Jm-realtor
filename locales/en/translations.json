@@ -84,9 +84,17 @@
       "title": "Zero taxes:",
       "description": "No personal income tax, no capital gains tax, no tax on rental income and no annual property tax. A one-time DLD registration fee applies when you buy."
     },
+    "freeholdOwnership": {
+      "title": "Freehold ownership:",
+      "description": "Foreign buyers can own property outright, as freehold, in designated areas."
+    },
     "rentalReturns": {
       "title": "Rental returns:",
       "description": "Rental returns in Dubai are among the highest of the major world cities. They depend on the area, the property and the market, and they are never guaranteed."
+    },
+    "tenantDemand": {
+      "title": "Rental demand:",
+      "description": "A large expatriate population and a steady flow of visitors keep demand for rental homes active."
     },
     "offPlan": {
       "title": "Off-plan:",
@@ -100,13 +108,33 @@
       "title": "Stable currency:",
       "description": "The dirham has been pegged to the US dollar since 1997, at 3.6725 dirhams to the dollar."
     },
+    "capitalFlow": {
+      "title": "Free movement of capital:",
+      "description": "There are no restrictions on moving capital and profits in and out of the UAE."
+    },
     "regulatedMarket": {
       "title": "Regulated market:",
       "description": "Escrow accounts hold buyers’ off-plan payments, and DLD and RERA regulate the market and protect buyers."
     },
+    "marketDepth": {
+      "title": "Active market:",
+      "description": "Dubai’s property market is deep and active, and DLD publishes its transaction data openly. The community and the property you choose still matter."
+    },
     "growth": {
       "title": "Growth:",
       "description": "The population grows every year, and the Dubai 2040 Urban Master Plan guides the city’s long-term development."
+    },
+    "diversifiedEconomy": {
+      "title": "Diversified economy:",
+      "description": "Tourism, finance, technology, trade and logistics support the economy beyond oil."
+    },
+    "qualityOfLife": {
+      "title": "Quality of life:",
+      "description": "Modern infrastructure, healthcare, international schools, beaches and leisure make the cities attractive to live in."
+    },
+    "wideChoice": {
+      "title": "Wide choice:",
+      "description": "Apartments, villas and off-plan homes across many communities and price points suit different budgets and holding periods."
     },
     "connectivity": {
       "title": "Connectivity:",
