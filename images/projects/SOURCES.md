@@ -1030,3 +1030,13 @@ Project: Binghatti Circle (Binghatti)
 - `binghatti-circle-5.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: living-room-1.webp
 - `binghatti-circle-6.webp` (1280x720) — Images: official renders from Binghatti, Nov 2026. Source file: bedroom-1.webp
 
+## jw-marriott-residences-yas-island
+Project: JW Marriott Residences Yas Island (Taraf)
+
+- `jw-marriott-residences-yas-island-1.webp` (1600x900) — Images: official renders from Taraf, Nov 2026. Source file: 04_26037_201_Aerial_Hero_Cam005 1.jpg (hero aerial)
+- `jw-marriott-residences-yas-island-2.webp` (1280x768) — Images: official renders from Taraf, Nov 2026. Source file: taraf_batach_01
+- `jw-marriott-residences-yas-island-3.webp` (1280x768) — Images: official renders from Taraf, Nov 2026. Source file: taraf_batach_02
+- `jw-marriott-residences-yas-island-4.webp` (1280x768) — Images: official renders from Taraf, Nov 2026. Source file: taraf_batach_03
+- `jw-marriott-residences-yas-island-5.webp` (1280x768) — Images: official renders from Taraf, Nov 2026. Source file: taraf_batach_04
+- `jw-marriott-residences-yas-island-6.webp` (1280x800) — Images: official renders from Taraf, Nov 2026. Source file: TM1678_VP06_Interior_Living_rev08
+
