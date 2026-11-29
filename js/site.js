@@ -380,37 +380,43 @@
   }
 
 
-  // ===== Currency (AED / USD / EUR) =====
+  // ===== Currency (AED / USD / EUR / GBP) and area units (sq ft / sq m) =====
   var fx = window.jmFx;
+  var area = window.jmArea;
   var currentCurrency = (fx && fx.storedCurrency()) || "AED";
+  var currentAreaUnit = (area && area.storedUnit()) || "sqft";
   var priceTextEntries = [];
   var priceAttrEntries = [];
+  var areaTextEntries = [];
+  var areaAttrEntries = [];
 
   function isCurrencyManaged(el) {
     if (!el || !el.closest) return true;
-    if (el.closest("script, style, noscript, .currency-switch, .currency-toggle, [data-currency-banner], .currency-note, [data-income-label]")) return true;
+    if (el.closest("script, style, noscript, .currency-switch, .currency-toggle, [data-currency-banner], .currency-note, [data-income-label], .unit-switch, [data-unit-switch]")) return true;
     if (el.closest("option") && el.closest("select[name=budget]")) return true;
     return false;
   }
 
   (function snapshotPrices() {
-    if (!fx) return;
+    if (!fx && !area) return;
     textOriginals.forEach(function (pair) {
       var node = pair[0];
       var original = pair[1];
       if (!node.parentElement || isCurrencyManaged(node.parentElement)) return;
       if (node.parentElement.closest("[data-i18n]")) return;
-      var prices = fx.extractPrices(original);
-      if (!prices.length) return;
-      priceTextEntries.push({ node: node, original: original, prices: prices });
+      var prices = fx ? fx.extractPrices(original) : [];
+      var areas = area ? area.extractAreas(original, false) : [];
+      if (prices.length) priceTextEntries.push({ node: node, original: original, prices: prices });
+      else if (areas.length) areaTextEntries.push({ node: node, original: original, areas: areas });
     });
     attrOriginals.forEach(function (pair) {
       var el = pair[0];
       if (el.id === "theme-toggle") return;
       if (isCurrencyManaged(el)) return;
-      var prices = fx.extractPrices(pair[2]);
-      if (!prices.length) return;
-      priceAttrEntries.push({ el: el, name: pair[1], original: pair[2], prices: prices });
+      var prices = fx ? fx.extractPrices(pair[2]) : [];
+      var areas = area ? area.extractAreas(pair[2], false) : [];
+      if (prices.length) priceAttrEntries.push({ el: el, name: pair[1], original: pair[2], prices: prices });
+      else if (areas.length) areaAttrEntries.push({ el: el, name: pair[1], original: pair[2], areas: areas });
     });
   })();
 
@@ -450,25 +456,34 @@
     var unit = el.getAttribute("data-price-unit") || "";
     var extracted = fx.extractPrices(original);
     var lone = extracted.length === 1 && original.replace(/^\s*(From|from|Starting from|Desde)\s+/i, "").trim().indexOf(extracted[0].raw) === 0 && original.replace(/^\s*(From|from|Starting from|Desde)\s+/i, "").trim().length <= extracted[0].raw.length + 16;
+    var areaUnit = currentAreaUnit;
+    var areaChanges = function (u) {
+      return !!(fx.areaKind(u) && fx.areaKind(u) !== areaUnit);
+    };
+    var pricesNeedArea = extracted.some(function (pr) { return areaChanges(pr.unit); }) || areaChanges(unit);
     var text;
-    if (currency === "AED") {
-      text = base;
-    } else if (lone && min && max) {
+    if (lone && min && max && (currency !== "AED" || pricesNeedArea)) {
       var prefix = (original.match(/^\s*(From|from|Starting from|Desde)\s+/i) || [""])[0];
       if (lang === "es" && prefix) prefix = prefix.replace(/Starting from|From|from/i, "Desde ");
-      text = prefix + fx.formatRange(parseFloat(min), parseFloat(max), style || "m", currency, lang, unit);
-    } else if (lone && aed && extracted.length <= 1) {
+      text = prefix + fx.formatRange(parseFloat(min), parseFloat(max), style || "m", currency, lang, unit, areaUnit);
+    } else if (lone && aed && extracted.length <= 1 && (currency !== "AED" || pricesNeedArea)) {
       var prefix2 = (original.match(/^\s*(From|from|Starting from|Desde)\s+/i) || [""])[0];
       if (lang === "es" && prefix2) prefix2 = prefix2.replace(/Starting from|From|from/i, "Desde ");
-      var fmt = fx.formatConverted(parseFloat(aed), style || extracted[0] && extracted[0].style || "plain", currency, lang, unit || (extracted[0] && extracted[0].unit) || "");
+      var fmt = fx.formatConverted(parseFloat(aed), style || extracted[0] && extracted[0].style || "plain", currency, lang, unit || (extracted[0] && extracted[0].unit) || "", areaUnit);
       var rest = "";
       if (extracted[0]) {
         var after = original.trim().slice((prefix2 + extracted[0].raw).trim().length);
         rest = after;
       }
       text = prefix2 + fmt + rest;
+    } else if (currency === "AED" && !pricesNeedArea) {
+      text = base;
     } else {
-      text = fx.replacePrices(base, extracted.length ? extracted : fx.extractPrices(base), currency, lang);
+      text = fx.replacePrices(base, extracted.length ? extracted : fx.extractPrices(base), currency, lang, areaUnit);
+    }
+    if (area) {
+      var areaHits = area.extractAreas(text, lang === "es");
+      if (areaHits.length) text = area.replaceAreas(text, areaHits, areaUnit, lang);
     }
     el.textContent = text;
     el.setAttribute("title", aedTitle(original));
@@ -479,6 +494,7 @@
     var currency = currentCurrency;
     var lang = currentLang();
     document.documentElement.setAttribute("data-currency", currency);
+    document.documentElement.setAttribute("data-area-unit", currentAreaUnit);
 
     document.querySelectorAll("[data-currency-switch]").forEach(function (sw) {
       var now = sw.querySelector(".currency-switch__now");
@@ -511,6 +527,10 @@
         el.hidden = false;
         el.classList.add("is-on");
         el.textContent = fx.eurNote(lang);
+      } else if (currency === "GBP") {
+        el.hidden = false;
+        el.classList.add("is-on");
+        el.textContent = fx.gbpNote(lang);
       } else {
         el.hidden = true;
         el.classList.remove("is-on");
@@ -521,12 +541,33 @@
       if (currency === "EUR") {
         el.hidden = false;
         el.textContent = fx.eurNote(lang);
+      } else if (currency === "GBP") {
+        el.hidden = false;
+        el.textContent = fx.gbpNote(lang);
       } else if (currency === "USD") {
         el.hidden = false;
         el.textContent = fx.usdNote(lang);
       } else {
         el.hidden = true;
       }
+    });
+
+    document.querySelectorAll("[data-unit-switch]").forEach(function (sw) {
+      var now = sw.querySelector(".unit-switch__now");
+      var label = area ? area.compactLabel(currentAreaUnit, lang) : (currentAreaUnit === "sqm" ? "m²" : "sq ft");
+      if (now) {
+        now.textContent = label;
+        now.setAttribute("aria-label", (lang === "es" ? "Unidad de superficie: " : "Area unit: ") + label + ". " + (lang === "es" ? "Cambiar unidad." : "Change unit."));
+      }
+      sw.querySelectorAll("[data-set-area-unit]").forEach(function (btn) {
+        var code = btn.getAttribute("data-set-area-unit");
+        var on = code === currentAreaUnit;
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        btn.classList.toggle("is-on", on);
+        if (code === "sqft") btn.textContent = lang === "es" ? "pies²" : "sq ft";
+        if (code === "sqm") btn.textContent = "m²";
+      });
+      sw.setAttribute("aria-label", lang === "es" ? "Unidad de superficie" : "Area unit");
     });
 
     document.querySelectorAll("[data-aed], [data-aed-min]").forEach(function (el) {
@@ -544,28 +585,84 @@
       } else if (lang === "es") {
         base = localizedOriginal(en);
       }
-      if (currency === "AED") el.textContent = base;
-      else el.textContent = fx.replacePrices(base, fx.extractPrices(en), currency, lang);
+      var next = (currency === "AED")
+        ? fx.replacePrices(base, fx.extractPrices(en), currency, lang, currentAreaUnit)
+        : fx.replacePrices(base, fx.extractPrices(en), currency, lang, currentAreaUnit);
+      if (currency === "AED" && !fx.extractPrices(en).some(function (pr) { return fx.areaKind(pr.unit) && fx.areaKind(pr.unit) !== currentAreaUnit; })) {
+        next = base;
+      }
+      if (area) {
+        var aHits = area.extractAreas(next, lang === "es");
+        if (aHits.length) {
+          next = area.replaceAreas(next, aHits, currentAreaUnit, lang);
+          if (!el.hasAttribute("data-aed") && !el.hasAttribute("data-aed-min")) el.setAttribute("title", en);
+        }
+      }
+      el.textContent = next;
     });
 
     priceTextEntries.forEach(function (entry) {
       if (!entry.node.parentElement) return;
       if (entry.node.parentElement.closest("[data-aed], [data-aed-min]")) return;
       var base = localizedOriginal(entry.original);
-      if (currency === "AED") {
-        entry.node.nodeValue = base;
-        return;
+      var next = fx.replacePrices(base, entry.prices, currency, lang, currentAreaUnit);
+      var priceAreaChange = entry.prices.some(function (pr) { return fx.areaKind(pr.unit) && fx.areaKind(pr.unit) !== currentAreaUnit; });
+      if (currency === "AED" && !priceAreaChange) next = base;
+      if (area) {
+        var hits = area.extractAreas(next, lang === "es");
+        if (hits.length) {
+          next = area.replaceAreas(next, hits, currentAreaUnit, lang);
+          var parent = entry.node.parentElement;
+          if (parent && !parent.hasAttribute("data-aed") && !parent.hasAttribute("data-aed-min")) {
+            parent.setAttribute("title", entry.original.trim());
+            parent.style.cursor = "help";
+          }
+        }
       }
-      entry.node.nodeValue = fx.replacePrices(base, entry.prices, currency, lang);
+      entry.node.nodeValue = next;
     });
 
     priceAttrEntries.forEach(function (entry) {
       var base = localizedOriginal(entry.original);
-      if (currency === "AED") {
-        entry.el.setAttribute(entry.name, base);
-        return;
+      var next = fx.replacePrices(base, entry.prices, currency, lang, currentAreaUnit);
+      var priceAreaChange = entry.prices.some(function (pr) { return fx.areaKind(pr.unit) && fx.areaKind(pr.unit) !== currentAreaUnit; });
+      if (currency === "AED" && !priceAreaChange) next = base;
+      if (area) {
+        var hits = area.extractAreas(next, lang === "es");
+        if (hits.length) next = area.replaceAreas(next, hits, currentAreaUnit, lang);
       }
-      entry.el.setAttribute(entry.name, fx.replacePrices(base, entry.prices, currency, lang));
+      entry.el.setAttribute(entry.name, next);
+    });
+
+    areaTextEntries.forEach(function (entry) {
+      if (!entry.node.parentElement) return;
+      if (entry.node.parentElement.closest("[data-aed], [data-aed-min]")) return;
+      var base = localizedOriginal(entry.original);
+      var next = base;
+      if (area) {
+        var hits = area.extractAreas(base, lang === "es");
+        if (!hits.length) hits = entry.areas;
+        if (hits.length) {
+          next = area.replaceAreas(base, hits, currentAreaUnit, lang);
+          var parent = entry.node.parentElement;
+          if (parent && !parent.hasAttribute("data-aed") && !parent.hasAttribute("data-aed-min")) {
+            parent.setAttribute("title", entry.original.trim());
+            parent.style.cursor = "help";
+          }
+        }
+      }
+      entry.node.nodeValue = next;
+    });
+
+    areaAttrEntries.forEach(function (entry) {
+      var base = localizedOriginal(entry.original);
+      var next = base;
+      if (area) {
+        var hits = area.extractAreas(base, lang === "es");
+        if (!hits.length) hits = entry.areas;
+        if (hits.length) next = area.replaceAreas(base, hits, currentAreaUnit, lang);
+      }
+      entry.el.setAttribute(entry.name, next);
     });
 
     document.querySelectorAll("select[name=budget] option[data-budget]").forEach(function (opt) {
@@ -633,10 +730,10 @@
   });
 
   document.addEventListener("click", function (event) {
-    document.querySelectorAll(".currency-switch.is-open").forEach(function (sw) {
+    document.querySelectorAll(".currency-switch.is-open, .unit-switch.is-open").forEach(function (sw) {
       if (!sw.contains(event.target)) {
         sw.classList.remove("is-open");
-        var now = sw.querySelector(".currency-switch__now");
+        var now = sw.querySelector(".currency-switch__now, .unit-switch__now");
         if (now) now.setAttribute("aria-expanded", "false");
       }
     });
@@ -644,9 +741,9 @@
 
   document.addEventListener("keydown", function (event) {
     if (event.key !== "Escape") return;
-    document.querySelectorAll(".currency-switch.is-open").forEach(function (sw) {
+    document.querySelectorAll(".currency-switch.is-open, .unit-switch.is-open").forEach(function (sw) {
       sw.classList.remove("is-open");
-      var now = sw.querySelector(".currency-switch__now");
+      var now = sw.querySelector(".currency-switch__now, .unit-switch__now");
       if (now) {
         now.setAttribute("aria-expanded", "false");
         now.focus();
@@ -654,7 +751,48 @@
     });
   });
 
+  function setAreaUnit(unit, persist) {
+    if (!area || area.UNITS.indexOf(unit) < 0) unit = "sqft";
+    currentAreaUnit = unit;
+    if (persist !== false) area.saveUnit(unit);
+    document.documentElement.setAttribute("data-area-unit", unit);
+    paintCurrency();
+  }
+
+  document.querySelectorAll("[data-unit-switch]").forEach(function (sw) {
+    var now = sw.querySelector(".unit-switch__now");
+    if (!now) return;
+    now.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      var open = !sw.classList.contains("is-open");
+      document.querySelectorAll(".unit-switch.is-open, .currency-switch.is-open").forEach(function (other) {
+        other.classList.remove("is-open");
+        var n = other.querySelector(".unit-switch__now, .currency-switch__now");
+        if (n) n.setAttribute("aria-expanded", "false");
+      });
+      sw.classList.toggle("is-open", open);
+      now.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  document.querySelectorAll("[data-set-area-unit]").forEach(function (btn) {
+    btn.addEventListener("click", function (event) {
+      event.preventDefault();
+      var code = btn.getAttribute("data-set-area-unit");
+      setAreaUnit(code, true);
+      document.querySelectorAll(".unit-switch.is-open").forEach(function (sw) {
+        sw.classList.remove("is-open");
+        var n = sw.querySelector(".unit-switch__now");
+        if (n) n.setAttribute("aria-expanded", "false");
+      });
+    });
+  });
+
+  document.documentElement.setAttribute("data-area-unit", currentAreaUnit);
+
   window.jmCurrency = { set: setCurrency, current: function () { return currentCurrency; }, paint: paintCurrency };
+  window.jmAreaUi = { set: setAreaUnit, current: function () { return currentAreaUnit; } };
 
   paintCurrency();
 
