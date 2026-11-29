@@ -1,22 +1,28 @@
 /* Site-wide currency conversion.
    USD uses the UAE dirham peg (AED 3.6725 = USD 1).
-   EUR uses a fixed rate from the ECB euro reference rate of 27 November 2026
-   (latest published figure as of 29 November 2026, a Sunday):
-   EUR 1 = USD 1.0957, so AED per EUR = 3.6725 * 1.0957. */
+   EUR and GBP use fixed rates from the ECB euro reference rates of 27 November 2026
+   (latest published figures as of 29 November 2026, a Sunday):
+   EUR 1 = USD 1.0957, so AED per EUR = 3.6725 * 1.0957.
+   EUR 1 = GBP 0.83504, so AED per GBP = AED per EUR / 0.83504.
+   GBP is labelled approximate, like EUR. */
 (function (root) {
   "use strict";
 
   var AED_PER_USD = 3.6725;
   var USD_PER_EUR = 1.0957;
-  var AED_PER_EUR = AED_PER_USD * USD_PER_EUR; // 4.02586825
+  var GBP_PER_EUR = 0.83504;
+  var AED_PER_EUR = AED_PER_USD * USD_PER_EUR; // 4.02395825
+  var AED_PER_GBP = AED_PER_EUR / GBP_PER_EUR; // 4.818880832...
   var EUR_RATE_DATE_EN = "27 November 2026";
   var EUR_RATE_DATE_ES = "27 de noviembre de 2026";
   var STORAGE_KEY = "jm-currency";
-  var CURRENCIES = { AED: true, USD: true, EUR: true };
+  var CURRENCIES = { AED: true, USD: true, EUR: true, GBP: true };
+  var SQFT_PER_SQM = 10.7639;
 
   function rateToAed(currency) {
     if (currency === "USD") return AED_PER_USD;
     if (currency === "EUR") return AED_PER_EUR;
+    if (currency === "GBP") return AED_PER_GBP;
     return 1;
   }
 
@@ -153,23 +159,27 @@
     return formatStyled(aed, style, "AED", lang, unit);
   }
 
-  function formatConverted(aed, style, currency, lang, unit) {
-    if (currency === "AED") return formatAedOriginalStyle(aed, style, lang, unit);
-    return formatStyled(toCurrency(aed, currency), style, currency, lang, unit);
+  function formatConverted(aed, style, currency, lang, unit, areaUnit) {
+    var adj = adjustPerArea(aed, unit, areaUnit);
+    var u = adj.unit ? displayPerUnit(adj.unit, lang) : adj.unit;
+    if (currency === "AED") return formatAedOriginalStyle(adj.aed, style, lang, u);
+    return formatStyled(toCurrency(adj.aed, currency), style, currency, lang, u);
   }
 
-  function formatRange(minAed, maxAed, style, currency, lang, unit) {
-    var a = currency === "AED" ? minAed : toCurrency(minAed, currency);
-    var b = currency === "AED" ? maxAed : toCurrency(maxAed, currency);
+  function formatRange(minAed, maxAed, style, currency, lang, unit, areaUnit) {
+    var adjA = adjustPerArea(minAed, unit, areaUnit);
+    var adjB = adjustPerArea(maxAed, unit, areaUnit);
+    var a = currency === "AED" ? adjA.aed : toCurrency(adjA.aed, currency);
+    var b = currency === "AED" ? adjB.aed : toCurrency(adjB.aed, currency);
     if ((style === "million" || style === "m") && a >= 1e6 && b >= 1e6) {
       var fa = formatFixed(a / 1e6, prettyDecimals(a / 1e6, 2), lang);
       var fb = formatFixed(b / 1e6, prettyDecimals(b / 1e6, 2), lang);
       var word = style === "million" ? " " + wordMillion(lang) : "M";
       return currency + " " + fa + "–" + fb + word;
     }
-    var left = formatConverted(minAed, style, currency, lang, unit);
-    var right = formatConverted(maxAed, style, currency, lang, unit);
-    var stripped = right.replace(/^(AED|USD|EUR)\s+/, "");
+    var left = formatConverted(adjA.aed, style, currency, lang, adjA.unit);
+    var right = formatConverted(adjB.aed, style, currency, lang, adjB.unit);
+    var stripped = right.replace(/^(AED|USD|EUR|GBP)\s+/, "");
     return left + "–" + stripped;
   }
 
@@ -191,7 +201,7 @@
     var stL = toCurrency(minAed, currency) >= 1e6 ? "m" : "k";
     var stR = toCurrency(maxAed, currency) >= 1e6 ? "m" : "k";
     var left = formatConverted(minAed, stL, currency, lang);
-    var right = formatConverted(maxAed, stR, currency, lang).replace(/^(AED|USD|EUR)\s+/, "");
+    var right = formatConverted(maxAed, stR, currency, lang).replace(/^(AED|USD|EUR|GBP)\s+/, "");
     return left + "–" + right;
   }
 
@@ -207,7 +217,7 @@
       if (Math.abs(usd - 100000) < 1) amount = 100000;
       return prefix + " " + currency + " " + formatFixed(amount, 0, lang);
     }
-    if (currency === "EUR") {
+    if (currency === "EUR" || currency === "GBP") {
       return prefix + " " + currency + " " + formatFixed(Math.round(amount / 100) * 100, 0, lang);
     }
     return prefix + " " + currency + " " + formatFixed(Math.round(amount / 1000) * 1000, 0, lang);
@@ -218,6 +228,13 @@
     return lang === "es"
       ? "EUR aproximado, tipo de cambio del " + date
       : "EUR approximate, rate as of " + date;
+  }
+
+  function gbpNote(lang) {
+    var date = lang === "es" ? EUR_RATE_DATE_ES : EUR_RATE_DATE_EN;
+    return lang === "es"
+      ? "GBP aproximado, tipo de cambio del " + date
+      : "GBP approximate, rate as of " + date;
   }
 
   function usdNote(lang) {
@@ -231,7 +248,7 @@
   var UNIT = "(?:\\s*/\\s*(sq\\.?\\s*ft|sqft|m²|ft²|pie²))?";
   var NUM_EN = "(\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.(\\d+))?";
   var NUM_ES = "(\\d{1,3}(?:\\.\\d{3})+|\\d+)(?:\\,(\\d+))?";
-  var CUR = "(AED|USD|EUR)";
+  var CUR = "(AED|USD|EUR|GBP)";
 
   function parseNum(intPart, decPart, suffix, es) {
     var whole = String(intPart || "0");
@@ -258,12 +275,35 @@
 
   function normalizeUnit(unit) {
     if (!unit) return "";
-    var u = unit.replace(/\s+/g, " ").trim();
-    if (/^sq\.?\s*ft$|^sqft$/i.test(u)) return "/sq ft";
-    if (/^pie²$/i.test(u)) return "/sq ft";
-    if (/^ft²$/i.test(u)) return "/ft²";
-    if (/^m²$/i.test(u)) return "/m²";
+    var u = unit.replace(/\s+/g, " ").trim().replace(/^\//, "");
+    if (/^(sq\.?\s*ft|sqft|ft²|pies?²|pies?\s*cuadrados?)$/i.test(u)) return "/sq ft";
+    if (/^(m²|m2|sq\.?\s*m|sqm|metros?\s*cuadrados?)$/i.test(u)) return "/m²";
     return "/" + u;
+  }
+
+  function areaKind(unit) {
+    if (!unit) return null;
+    var u = String(unit);
+    if (/(m²|m2|sqm|sq\.?\s*m|metros?\s*cuadrados?)/i.test(u) && !/sq\.?\s*ft|sqft|ft²|pie/i.test(u)) return "sqm";
+    if (/(sq\.?\s*ft|sqft|ft²|pies?²|pies?\s*cuadrados?)/i.test(u)) return "sqft";
+    return null;
+  }
+
+  function displayPerUnit(unit, lang) {
+    var kind = areaKind(unit);
+    if (kind === "sqm") return "/m²";
+    if (kind === "sqft") return lang === "es" ? "/pie²" : "/sq ft";
+    return unit || "";
+  }
+
+  /* Convert a price-per-area figure into the visitor's chosen area unit. */
+  function adjustPerArea(aed, unit, areaUnit) {
+    var from = areaKind(unit);
+    if (!areaUnit || !from) return { aed: aed, unit: unit || "" };
+    if (from === areaUnit) return { aed: aed, unit: areaUnit === "sqm" ? "/m²" : "/sq ft" };
+    if (from === "sqft" && areaUnit === "sqm") return { aed: aed * SQFT_PER_SQM, unit: "/m²" };
+    if (from === "sqm" && areaUnit === "sqft") return { aed: aed / SQFT_PER_SQM, unit: "/sq ft" };
+    return { aed: aed, unit: unit || "" };
   }
 
   function extractPrices(text) {
@@ -574,7 +614,7 @@
     return out;
   }
 
-  function replacePrices(text, prices, currency, lang, skipIfAedUnchanged) {
+  function replacePrices(text, prices, currency, lang, areaUnit) {
     if (!prices || !prices.length) return text;
     var loc = lang === "es" ? extractPricesEs(text) : extractPrices(text);
     // If counts differ, try the other parser
@@ -591,16 +631,17 @@
     for (var i = prices.length - 1; i >= 0; i--) {
       var src = prices[i];
       var at = loc[i];
-      if (currency === "AED" && skipIfAedUnchanged) {
-        // Restore original token from the English snapshot? For ES we want translated AED.
-        // Leave the localized token as-is when showing AED.
+      var fromKind = areaKind(src.unit);
+      var areaChanges = !!(areaUnit && fromKind && fromKind !== areaUnit);
+      if (currency === "AED" && !areaChanges) {
+        // Leave the localized AED token as-is when the area unit is unchanged.
         continue;
       }
       var formatted;
       if (src.maxAed != null) {
-        formatted = formatRange(src.aed, src.maxAed, src.style || "m", currency, lang, src.unit);
+        formatted = formatRange(src.aed, src.maxAed, src.style || "m", currency, lang, src.unit, areaUnit);
       } else {
-        formatted = formatConverted(src.aed, src.style || "plain", currency, lang, src.unit);
+        formatted = formatConverted(src.aed, src.style || "plain", currency, lang, src.unit, areaUnit);
       }
       if (src.approx) formatted = "(≈ " + formatted + ")";
       out = out.slice(0, at.start) + formatted + out.slice(at.end);
@@ -621,6 +662,9 @@
     AED_PER_USD: AED_PER_USD,
     USD_PER_EUR: USD_PER_EUR,
     AED_PER_EUR: AED_PER_EUR,
+    GBP_PER_EUR: GBP_PER_EUR,
+    AED_PER_GBP: AED_PER_GBP,
+    SQFT_PER_SQM: SQFT_PER_SQM,
     EUR_RATE_DATE_EN: EUR_RATE_DATE_EN,
     EUR_RATE_DATE_ES: EUR_RATE_DATE_ES,
     STORAGE_KEY: STORAGE_KEY,
@@ -634,12 +678,15 @@
     formatIncome: formatIncome,
     formatCompact: formatCompact,
     eurNote: eurNote,
+    gbpNote: gbpNote,
     usdNote: usdNote,
+    adjustPerArea: adjustPerArea,
+    areaKind: areaKind,
     extractPrices: extractPrices,
     extractPricesEs: extractPricesEs,
     replacePrices: replacePrices,
     isTbcOrPlaceholder: isTbcOrPlaceholder,
-    CURRENCIES: ["AED", "USD", "EUR"]
+    CURRENCIES: ["AED", "USD", "EUR", "GBP"]
   };
 
   if (typeof module === "object" && module.exports) module.exports = api;
