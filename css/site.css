@@ -1986,3 +1986,37 @@ html[data-theme="dark"] .jm-search__thumb--logo {
 /* Live card filter on projects.html */
 [data-search-miss="true"] { display: none !important; }
 /* ===== /JM search ===== */
+
+/* ===== JM lead type ===== */
+.lead-type {
+  margin: 0;
+  border-color: var(--gold);
+  background: var(--bg-raise);
+  padding: 14px 14px 8px;
+}
+.lead-type legend {
+  color: var(--text);
+  font-size: 1.02rem;
+}
+.lead-type__hint {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+}
+.lead-type .choice {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  margin: 8px 0;
+  cursor: pointer;
+}
+.lead-type .choice:has(input:checked) {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(196, 142, 86, 0.25);
+}
+.lead-type .choice input { margin-top: 0.2rem; }
+@media (max-width: 640px) {
+  .lead-type .choice { padding: 12px; min-height: 44px; align-items: center; }
+  .lead-type .choice input { margin-top: 0; }
+}
+/* ===== /JM lead type ===== */

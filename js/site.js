@@ -357,6 +357,125 @@
   var EMAILJS_API = "https://api.emailjs.com/api/v1.0/email/send";
   var WHATSAPP_NUMBER = "971526259218";
 
+
+  // ===== JM lead type =====
+  var LEAD_TYPE_COMMUNITY = "Unirse a la comunidad hispana / Join the Hispanic community";
+  var LEAD_TYPE_APPOINTMENT = "Reservar cita / Book appointment";
+  var LEAD_TYPE_VIDEO = "Videollamada / Video call";
+  var LEAD_TYPE_SEMINAR = "Seminario / Seminar";
+
+  function isCommunityForm(form) {
+    return !!(form && (form.classList.contains("community-form") || form.getAttribute("data-lead-scope") === "community"));
+  }
+
+  function isSeminarForm(form) {
+    return !!(form && (form.id === "registration-form" || form.getAttribute("data-lead-scope") === "seminar"));
+  }
+
+  function isProjectPageForm(form) {
+    if (!form) return false;
+    if (form.getAttribute("data-lead-scope") === "project") return true;
+    var path = (location.pathname || "").replace(/\/+$/, "");
+    if (/\/projects\/[^/]+\.html$/i.test(path) || /\/projects\/[^/.]+$/i.test(path)) return true;
+    var input = form.querySelector("input[name=project]");
+    var preset = input && (input.getAttribute("value") || "").trim();
+    return !!(input && input.hasAttribute("required") && preset);
+  }
+
+  function formProjectName(form) {
+    if (!form) return "";
+    var attr = (form.getAttribute("data-project-name") || "").trim();
+    var input = form.querySelector("input[name=project]");
+    var typed = input ? (input.value || "").trim() : "";
+    return typed || attr;
+  }
+
+  function leadTypeKeyFromForm(form) {
+    if (isCommunityForm(form)) return "community";
+    if (isSeminarForm(form)) return "seminar";
+    var checked = form.querySelector("[name=lead_type]:checked");
+    return checked ? (checked.value || "") : "";
+  }
+
+  function leadTypeLabelFor(key, projectName) {
+    if (key === "community") return LEAD_TYPE_COMMUNITY;
+    if (key === "appointment") return LEAD_TYPE_APPOINTMENT;
+    if (key === "video") return LEAD_TYPE_VIDEO;
+    if (key === "seminar") return LEAD_TYPE_SEMINAR;
+    if (key === "project") return "Proyecto específico: " + ((projectName || "").trim());
+    return "";
+  }
+
+  function prependLeadType(lines, data) {
+    var typ = data && data.lead_type;
+    if (!typ) return lines || [];
+    var head = "Tipo / Type: " + typ;
+    if (lines && lines.length && lines[0] === head) return lines;
+    return [head, ""].concat(lines || []);
+  }
+
+  function syncProjectRequired(form) {
+    if (!form || isCommunityForm(form) || isSeminarForm(form) || isProjectPageForm(form)) return;
+    var input = form.querySelector("input[name=project]");
+    if (!input) return;
+    var need = leadTypeKeyFromForm(form) === "project";
+    input.required = need;
+    if (need && !(input.value || "").trim()) {
+      input.setCustomValidity("Indica el nombre del proyecto. / Please enter the project name.");
+    } else {
+      input.setCustomValidity("");
+    }
+  }
+
+  function enhanceLeadTypeField(form) {
+    if (!form || isCommunityForm(form) || isSeminarForm(form)) return;
+    if (form.querySelector("[name=lead_type]")) return;
+    var field = document.createElement("fieldset");
+    field.className = "lead-type";
+    var legend = document.createElement("legend");
+    legend.textContent = "¿Para qué es esta consulta? / What is this enquiry for?";
+    field.appendChild(legend);
+    var hint = document.createElement("p");
+    hint.className = "muted lead-type__hint";
+    hint.textContent = "Elige una opción para que Jesús sepa cómo atenderte. / Choose one so Jesús knows how to follow up.";
+    field.appendChild(hint);
+    var projectName = formProjectName(form);
+    var options;
+    if (isProjectPageForm(form)) {
+      options = [
+        ["project", "Proyecto específico: " + (projectName || "este proyecto / this project")],
+        ["appointment", LEAD_TYPE_APPOINTMENT],
+        ["video", LEAD_TYPE_VIDEO]
+      ];
+    } else {
+      options = [
+        ["community", LEAD_TYPE_COMMUNITY],
+        ["project", "Proyecto específico / A specific project"],
+        ["appointment", LEAD_TYPE_APPOINTMENT],
+        ["video", LEAD_TYPE_VIDEO]
+      ];
+    }
+    options.forEach(function (pair, idx) {
+      var lab = document.createElement("label");
+      lab.className = "choice";
+      var inp = document.createElement("input");
+      inp.type = "radio";
+      inp.name = "lead_type";
+      inp.value = pair[0];
+      if (idx === 0) inp.required = true;
+      lab.appendChild(inp);
+      lab.appendChild(document.createTextNode(" " + pair[1]));
+      field.appendChild(lab);
+    });
+    field.addEventListener("change", function () { syncProjectRequired(form); });
+    var hp = form.querySelector(".hp");
+    var before = hp && hp.nextElementSibling ? hp.nextElementSibling : form.firstElementChild;
+    if (before) form.insertBefore(field, before);
+    else form.insertBefore(field, form.firstChild);
+    syncProjectRequired(form);
+  }
+  // ===== /JM lead type =====
+
   function formPhoneValue(form) {
     var input = form.querySelector("input[type=tel], input[name=phone], input[name=user_phone]");
     if (!input) return "";
@@ -382,6 +501,11 @@
   }
 
   function leadSummaryLines(data, es) {
+    var lines = leadSummaryLinesBody(data, es);
+    return prependLeadType(lines, data);
+  }
+
+  function leadSummaryLinesBody(data, es) {
     if (isCommunityLead(data)) {
       return es ? [
         "Hola Jesús, acabo de solicitar acceso a la comunidad de inversores hispanos en jm-realtor.com.",
@@ -472,10 +596,19 @@
     payload.registrant_email = lead.from_email || lead.registrant_email || "";
     payload.registrant_phone = lead.phone || "";
     payload.registrant_income = lead.budget || lead.income || "";
-    payload.seminar_title = lead.seminar_title || lead.subject || ("Website enquiry: " + (lead.project || "JM Realtor"));
+    var typ = lead.lead_type || "";
+    var who = lead.from_name || lead.name || "";
+    var subject;
+    if (typ) subject = typ + (who ? (" — " + who) : "");
+    else subject = lead.seminar_title || lead.subject || ("Website enquiry: " + (lead.project || "JM Realtor"));
+    payload.lead_type = typ;
+    payload.subject = subject;
+    payload.seminar_title = typ ? subject : (lead.seminar_title || lead.subject || ("Website enquiry: " + (lead.project || "JM Realtor")));
     payload.seminar_date = lead.seminar_date || lead.page || "";
     payload.seminar_venue = lead.seminar_venue || lead.timeline || lead.area || "";
-    payload.message = summary;
+    payload.message = typ && summary.indexOf("Tipo / Type: " + typ) !== 0
+      ? ("Tipo / Type: " + typ + "\n\n" + summary)
+      : summary;
     payload.reply_to = lead.reply_to || lead.from_email || "jesus@jm-realtor.com";
     return payload;
   }
@@ -982,11 +1115,24 @@
       payload.reply_lang_label = rl === "es" ? "Español" : "English";
       payload.language = rl === "es" ? "Idioma de respuesta: Español" : "Reply language: English";
     }
+    payload.lead_type_key = leadTypeKeyFromForm(form);
+    if (payload.lead_type_key === "community" && !isCommunity) {
+      payload.source = "Comunidad inversores hispanos";
+    }
+    if (payload.lead_type_key === "project") {
+      var pname = formProjectName(form);
+      if (pname) payload.project = pname;
+    }
+    payload.lead_type = leadTypeLabelFor(
+      payload.lead_type_key,
+      payload.project && payload.project !== "Not specified" ? payload.project : formProjectName(form)
+    );
     return payload;
   }
 
   function enhanceLeadForm(form) {
     var isCommunity = form.classList.contains("community-form");
+    enhanceLeadTypeField(form);
     var submit = form.querySelector("[type=submit]");
     if (submit && !form.querySelector(".form-send-row")) {
       var row = document.createElement("div");
@@ -1056,6 +1202,7 @@
     if (error) error.hidden = true;
     if (fallback) fallback.hidden = true;
     if (success) success.hidden = true;
+    syncProjectRequired(form);
     if (!form.checkValidity()) {
       form.reportValidity();
       return false;
@@ -1083,6 +1230,7 @@
       success.hidden = false;
     }
     form.reset();
+    syncProjectRequired(form);
     if (form.classList.contains("community-form")) form.classList.add("is-sent");
     var defLang = form.querySelector("[name=reply_lang][value='" + (currentLang() === "es" ? "es" : "en") + "']");
     if (defLang) defLang.checked = true;
@@ -1195,6 +1343,8 @@
       var phone = formPhoneValue(form) || (form.user_phone && form.user_phone.value || "").trim();
       return {
         kind: "seminar",
+        lead_type_key: "seminar",
+        lead_type: LEAD_TYPE_SEMINAR,
         from_name: name,
         name: name,
         phone: phone,
