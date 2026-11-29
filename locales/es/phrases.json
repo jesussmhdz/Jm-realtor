@@ -1847,5 +1847,11 @@
   "Send by WhatsApp": "Enviar por WhatsApp",
   "Request access by email": "Solicitar acceso por correo",
   "Request access by WhatsApp": "Solicitar acceso por WhatsApp",
-  "The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.": "No se pudo enviar el correo. Puedes enviar los mismos datos por WhatsApp o llamar al +971 52 625 9218."
+  "The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.": "No se pudo enviar el correo. Puedes enviar los mismos datos por WhatsApp o llamar al +971 52 625 9218.",
+  "Property size: TBC (ask Jesús)": "Superficie: por confirmar (consulta a Jesús)",
+  "Type: TBC (ask Jesús)": "Tipo: por confirmar (consulta a Jesús)",
+  "Flat Size: TBC (ask Jesús)": "Superficie del apartamento: por confirmar (consulta a Jesús)",
+  "Date and time to be confirmed": "Fecha y hora por confirmar",
+  "TBC (ask Jesús)": "Por confirmar (consulta a Jesús)",
+  "To be confirmed": "Por confirmar"
 }
