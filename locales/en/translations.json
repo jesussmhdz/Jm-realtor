@@ -32,27 +32,30 @@
     "bookConsultation": "Book your consultation with JMREALTOR",
     "eyebrow": "Dubai · Abu Dhabi · Ras Al Khaimah",
     "titleLead": "Off-plan property in the UAE,",
-    "titleEm": "personally guided",
+    "titleEm": "advised as an investment",
     "titleBy": "by Jesús M. Hernandez",
-    "sub": "Independent advice on off-plan homes, from the first shortlist to the SPA signing. In English or Spanish, in person or by video call from your home country.",
+    "sub": "Jesús is a financial advisor in real estate, with 23 years as a project manager — including SeaWorld and Atlantis The Royal — never a salesman. Above all, he analyses risks, projects possible future returns such as annual capital appreciation and rental yield, and builds investment strategies, based on official DLD and ADREC data. He helps you compare off-plan homes and their numbers, from the first shortlist to the SPA, in English or Spanish, in person or by video call.",
     "whatsapp": "Chat on WhatsApp  +971 52 625 9218",
     "consult": "Book a meeting",
     "years": "23 years",
-    "yearsLabel": "in construction",
+    "yearsLabel": "as a project manager",
     "langsLabel": "bilingual service",
     "consultYears": "4.5 years",
-    "consultLabel": "in real estate"
+    "consultLabel": "in real estate advice"
   },
   "about": {
     "name": "Jesús M. Hernandez",
-    "description1": "Jesús is an independent real estate consultant in the UAE, with 4.5 years advising on off-plan homes after 23 years as a Project Manager in construction in Spain and the UAE. He worked on world-iconic projects such as SeaWorld in Abu Dhabi and Atlantis The Royal in Dubai.",
-    "description2": "He has a proven sales track record of over USD 10 million, and offers technical, financial and private consultancy.",
-    "description3": "As an independent advisor, Jesús works with in-depth consultations and market analysis to help clients compare off-plan options.",
+    "description1": "Jesús is a financial advisor in real estate in the UAE. He spent 23 years as a project manager in construction in Spain and the UAE, including work on SeaWorld in Abu Dhabi and Atlantis The Royal in Dubai, and has spent the last 4.5 years advising clients on off-plan homes.",
+    "description2": "He is not a salesman. He offers independent financial and technical advice on off-plan property, so you can weigh the payment plan, the price and the handover with a clear head.",
+    "description3": "Above all, he analyses risks, prepares projections of possible future returns — such as annual capital appreciation and rental yield — and builds investment strategies, based on official DLD and ADREC data. These are analyses and projections, not a promise of returns.",
     "additionalServices": {
       "title": "Additional Services",
-      "item1": "Business setup assistance in UAE",
-      "item2": "Connections to External Experts for Private Loans/Mortgages",
-      "item3": "Crypto Payment options available"
+      "item1": "UAE company formation",
+      "item2": "Connections to external experts for private loans and mortgages",
+      "item3": "Crypto payment options available",
+      "intro": "Provided through trusted third-party partners:",
+      "item4": "Golden Visa advisory",
+      "item5": "Bank account opening"
     },
     "meetJMREALTOR": {
       "title": "Meet JMREALTOR",
@@ -62,68 +65,65 @@
       "abuDhabiLocation": "Hilton, Yas Bay",
       "email": "Email:",
       "phone": "Phone:"
+    },
+    "focus": {
+      "title": "How he works",
+      "item1": "Risk analysis",
+      "item2": "Return projections, such as annual capital appreciation and rental yield, based on official DLD and ADREC data",
+      "item3": "Investment strategy"
     }
   },
   "investDubai": {
-    "title": "Why Invest in Dubai? 🏙️💼",
-    "easyConnectivity": {
-      "title": "Easy Connectivity:",
-      "description": "Dubai is a direct flight away from 97 countries, with world-leading airlines operating from its airports."
+    "title": "Why Invest in Dubai?",
+    "intro": "Calm, factual reasons the UAE attracts international property investors. Jesús analyses each one against your own goals and risk, using official DLD and ADREC data, and none of it is a promise of returns.",
+    "safety": {
+      "title": "Safety:",
+      "description": "Dubai and Abu Dhabi rank among the safest cities in the world. The UAE is a stable country with neutral diplomacy and strong national defence."
     },
-    "stableCurrency": {
-      "title": "Stable Currency:",
-      "description": "The UAE Dirham has been pegged to the US Dollar since 1973, making it one of the most stable currencies in the world."
+    "zeroTaxes": {
+      "title": "Zero taxes:",
+      "description": "No personal income tax, no capital gains tax, no tax on rental income and no annual property tax. A one-time DLD registration fee applies when you buy."
     },
-    "taxIncentives": {
-      "title": "Tax Incentives:",
-      "description": "Enjoy zero income tax, capital gains tax, and wealth tax, maximizing your investment returns."
+    "rentalReturns": {
+      "title": "Rental returns:",
+      "description": "Rental returns in Dubai are among the highest of the major world cities. They depend on the area, the property and the market, and they are never guaranteed."
     },
-    "communalHarmony": {
-      "title": "Communal Harmony:",
-      "description": "Home to over 200 nationalities, Dubai is a model of inclusion and diversity."
-    },
-    "safetyForAll": {
-      "title": "Safety for All:",
-      "description": "Dubai is one of the world's safest countries, boasting an advanced law enforcement system."
-    },
-    "covidResponse": {
-      "title": "Covid-19 Response:",
-      "description": "The city has become a global model for crisis preparedness and pandemic protection."
-    },
-    "openEconomicSystem": {
-      "title": "Open Economic System:",
-      "description": "Open economic policies and minimal government control facilitate Foreign Direct Investment, giving Dubai a competitive edge globally."
-    },
-    "capitalAppreciation": {
-      "title": "Capital Appreciation:",
-      "description": "Most off-plan projects offer between 10% to 15% appreciation, with some even higher."
-    },
-    "highRentalYields": {
-      "title": "High Rental Yields:",
-      "description": "Dubai offers relatively high rental yields, with some areas providing yields of up to 7-9%. Short-term rentals can even reach 12% to 18%."
+    "offPlan": {
+      "title": "Off-plan:",
+      "description": "Lower entry prices than ready property, flexible payment plans with small instalments and appreciation potential. Developers often offer extras such as a DLD fee waiver or free property management."
     },
     "goldenVisa": {
-      "title": "Golden Visa Opportunity:",
-      "description": "Invest in a property valued at more than 2 million AED (545,000 USD) and get a 10-year Golden Property Investor Visa."
+      "title": "Golden Visa:",
+      "description": "A 10-year residency for the investor and family, from AED 2 million in property."
     },
-    "affordablePropertyPrices": {
-      "title": "Affordable Property Prices:",
-      "description": "The average price of properties in Dubai is around 6,450 USD/m² or 2,200 AED/ft², often lower than other major cities."
+    "stableCurrency": {
+      "title": "Stable currency:",
+      "description": "The dirham has been pegged to the US dollar since 1997, at 3.6725 dirhams to the dollar."
     },
-    "diversePropertyOptions": {
-      "title": "Diverse Property Options:",
-      "description": "Choose from a wide range of options to generate passive income or live with your family, including hotel apartments and residential units."
+    "regulatedMarket": {
+      "title": "Regulated market:",
+      "description": "Escrow accounts hold buyers’ off-plan payments, and DLD and RERA regulate the market and protect buyers."
     },
-    "flexiblePaymentOptions": {
-      "title": "Flexible Payment Options:",
-      "description": "Dubai is unique in offering installment payments for properties, sometimes even after completion."
+    "growth": {
+      "title": "Growth:",
+      "description": "The population grows every year, and the Dubai 2040 Urban Master Plan guides the city’s long-term development."
+    },
+    "connectivity": {
+      "title": "Connectivity:",
+      "description": "A few hours from Europe, Asia and Africa, with one of the world’s busiest international airports."
+    },
+    "openEconomicSystem": {
+      "title": "Open economic system:",
+      "description": "Open economic policies and minimal government control make it straightforward for foreign investors to buy."
+    },
+    "communalHarmony": {
+      "title": "Communal harmony:",
+      "description": "Home to over 200 nationalities, Dubai is a model of inclusion and diversity."
     },
     "remoteInvestment": {
-      "title": "Remote Investment:",
+      "title": "Remote investment:",
       "description": "You can invest directly with us without moving from your home country."
-    },
-    "tailoredInvestment": "We can tailor your perfect real estate investment to your preferences, needs, and dreams.",
-    "scheduleMeeting": "Schedule a Meeting with Our Expert Consultant 🤝"
+    }
   },
   "projects": {
     "title": "Exclusive Properties",
@@ -179,18 +179,19 @@
     },
     "step5": {
       "title": "ENJOY YOUR INVESTMENT OR HOUSE/APARTMENT",
-      "description1": "Once the Project is completed will be the time to enjoy it or resell during construction and get Good Capital Appreciation and Profits. In Dubai Capital Appreciation varies between 10% to 15% in most of projects and some special or luxury projects exceeding +20% annual.",
+      "description1": "Once the project is completed, you can enjoy it, rent it out or, if the market allows, resell it. Appreciation and profit depend on the project and the market and are never guaranteed; Jesús analyses them with you using official DLD and ADREC data.",
       "description2": "It's your choice, Our consultants also can flip or resell your Investment."
     }
   },
   "offPlan": {
     "title": "Why Choose Off-Plan Property in Dubai?",
-    "description": "Buying off-plan property directly from a developer in Dubai offers numerous benefits. Many real estate developers provide special offers like DLD waiver or free property management.",
+    "description": "Buying off-plan directly from a developer in Dubai has clear advantages, and also risks that are worth analysing before you commit. Developers often offer extras such as DLD fee waivers or free property management.",
     "advantages": {
       "title": "Key Advantages:",
-      "item1": "Lower prices compared to ready properties",
-      "item2": "Flexible payment plans with small installments",
-      "item3": "High potential for investment returns (ROI)"
+      "item1": "Lower entry prices than ready property",
+      "item2": "Flexible payment plans with small instalments",
+      "item3": "Appreciation potential, analysed project by project and never guaranteed",
+      "item4": "Frequent developer offers, such as DLD fee waivers or free property management"
     },
     "popularity": "For the past decade, off-plan apartments in Dubai have become very popular among buyers and investors, both local and foreign. The increasing demand in Dubai's real estate sector is driven by these attractive benefits and the city's growing popularity."
   },
