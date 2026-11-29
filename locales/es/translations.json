@@ -314,5 +314,16 @@
   },
   "tools": {
     "lede": "Calcula la rentabilidad, una hipoteca en los EAU, la elegibilidad para la Golden Visa y un plan de pagos sobre plano. Todo funciona en tu navegador y sigue los selectores de AED / USD / EUR / GBP y pies² / m² en la parte superior de la página."
+  },
+  "search": {
+    "placeholder": "Buscar proyecto",
+    "open": "Abrir búsqueda",
+    "close": "Cerrar búsqueda",
+    "clear": "Borrar búsqueda",
+    "empty": "Sin resultados",
+    "projects": "Proyectos",
+    "developers": "Promotores",
+    "areas": "Zonas",
+    "pages": "Páginas"
   }
 }

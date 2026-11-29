@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Off-plan and ready homes in Dubai and Abu Dhabi with JM Realtor, plus new Abu Dhabi launches.">
 <meta name="twitter:image" content="https://jm-realtor.com/img/og-image.jpg">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css?v=20261129-nav1">
+<link rel="stylesheet" href="/css/site.css?v=20261129-pub30">
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2"></script>
 <script src="/js/area.js?v=20261129-fx2"></script>
@@ -53,6 +53,22 @@
       </div>
     </nav>
     <div class="header-tools">
+      <!-- ===== JM search header ===== -->
+      <div class="jm-search jm-search--header" data-jm-search data-jm-search-role="header">
+        <button type="button" class="jm-search__toggle" aria-expanded="false" aria-controls="jm-search-header-panel" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 15.5 21 21"/></svg></button>
+        <div class="jm-search__panel" id="jm-search-header-panel">
+          <div class="jm-search__box">
+            <span class="jm-search__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 15.5 21 21"/></svg></span>
+            <label class="visually-hidden" for="jm-search-header-input">Search projects</label>
+            <input id="jm-search-header-input" class="jm-search__input" type="search" placeholder="Search projects" autocomplete="off" spellcheck="false">
+            <button type="button" class="jm-search__clear" aria-label="Clear search">×</button>
+          </div>
+          <ul class="jm-search__list" id="jm-search-header-list" hidden></ul>
+        </div>
+      </div>
+      <!-- ===== /JM search header ===== -->
+      
+      
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" lang="es" aria-pressed="false">ES</button>
@@ -89,6 +105,19 @@
     <h1>Projects</h1>
     <p class="lede">Filter by city, area or status. New launches are the 2026 Abu Dhabi projects added from public sources, the January 2025 Sharjah launches, 2025–2026 Ras Al Khaimah releases, plus portfolio homes this site already presents as new off-plan.</p>
   <div class=\"jm-share-page-row\"><button type="button" class="btn btn-ghost jm-share-btn" data-jm-share data-share-kind="page" data-share-url="https://jm-realtor.com/projects.html" data-share-url-es="https://jm-realtor.com/projects.html" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this page"> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .2 1.09L8.7 8.3A3 3 0 0 0 6 8a3 3 0 1 0 2.83 4h.07a3 3 0 0 0-.2-1.09l6.5-3.2A3 3 0 0 0 15 8h.17A3 3 0 0 0 18 8zm-12 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm12-8a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm0 12a3 3 0 0 0-2.83 2h-.17a3 3 0 0 0 .2-1.09l-6.5-3.2A3 3 0 0 0 8.83 16H8.76A3 3 0 1 0 6 18a3 3 0 0 0 2.83-2h.17a3 3 0 0 0-.2 1.09l6.5 3.2A3 3 0 0 0 15.17 18H15.24A3 3 0 1 0 18 16z"/></svg><span data-share-label>Share this page</span> </button></div>
+    
+    
+    <!-- ===== JM search page ===== -->
+    <div class="jm-search jm-search--page" data-jm-search data-jm-search-role="projects" data-jm-search-filter="projects">
+      <div class="jm-search__box">
+        <span class="jm-search__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 15.5 21 21"/></svg></span>
+        <label class="visually-hidden" for="jm-search-projects-input">Search projects</label>
+        <input id="jm-search-projects-input" class="jm-search__input" type="search" placeholder="Search projects" autocomplete="off" spellcheck="false">
+        <button type="button" class="jm-search__clear" aria-label="Clear search">×</button>
+      </div>
+      <ul class="jm-search__list" id="jm-search-projects-list" hidden></ul>
+    </div>
+    <!-- ===== /JM search page ===== -->
     <div class="filters" role="group" aria-label="City">
       <button type="button" class="filter-btn" data-city-filter="all" aria-pressed="true">All cities</button>
       <button type="button" class="filter-btn" data-city-filter="Dubai" aria-pressed="false">Dubai</button>
@@ -100,7 +129,8 @@
       <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
       <button type="button" class="filter-btn" data-filter="launches" aria-pressed="false">New launches</button>
       <button type="button" class="filter-btn" data-filter="off-plan" aria-pressed="false">Off-plan</button>
-      <button type="button" class="filter-btn" data-filter="ready" aria-pressed="false">Ready</button>
+    </div>
+    <div class="filters filters--area" role="group" aria-label="Area">
       <div class="filter-field"><label for="location-select">Area</label><select id="location-select"><option value="all">All areas</option><option value="Dubai">Dubai</option><option value="JVC">JVC</option><option value="Dubai Production City">Production City</option><option value="Downtown Dubai">Downtown</option><option value="Dubai Creek Harbour">Creek Harbour</option><option value="Dubai Marina">Marina</option><option value="Palm Jumeirah">Palm</option><option value="Expo City Dubai">Expo City</option><option value="Dubailand">Dubailand</option><option value="Sharjah">Sharjah</option><option value="Ajmal Makan City">Ajmal Makan City</option><option value="Ras Al Khaimah">Ras Al Khaimah</option><option value="Al Marjan Island">Al Marjan Island</option><option value="Mina Al Arab">Mina Al Arab</option><option value="Al Hamra">Al Hamra</option><option value="Dubai Islands">Dubai Islands</option><option value="Abu Dhabi">Abu Dhabi</option><option value="Saadiyat Island">Saadiyat Island</option><option value="Yas Island">Yas Island</option><option value="Al Reem Island">Al Reem Island</option><option value="Al Maryah Island">Al Maryah Island</option><option value="Al Raha Beach">Al Raha Beach</option><option value="Fahid Island">Fahid Island</option><option value="Hudayriyat Island">Hudayriyat Island</option><option value="Zayed City">Zayed City</option><option value="Al Shamkha">Al Shamkha</option><option value="Al Ghadeer">Al Ghadeer</option></select></div>
     </div>
     <div class="area-row" style="margin-bottom:22px">
@@ -3444,8 +3474,9 @@
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span>WhatsApp</span>
 </a>
-<script src="/js/phone-prefix.js?v=20261129-phone1" defer></script>
-<script src="/js/site.js?v=20261129-phone1" defer></script>
-<script src="/js/share.js?v=20261129-phone1" defer></script>
+<script src="/js/phone-prefix.js?v=20261129-pub30" defer></script>
+<script src="/js/site.js?v=20261129-pub30" defer></script>
+<script src="/js/share.js?v=20261129-pub30" defer></script>
+<script src="/js/search.js?v=20261129-pub30" defer></script>
 </body>
 </html>

@@ -1,0 +1,4520 @@
+{
+  "generated": "20261129-search1",
+  "items": [
+    {
+      "id": "the-row-saadiyat",
+      "type": "project",
+      "url": "/projects/the-row-saadiyat.html",
+      "name": {
+        "en": "The Row Saadiyat",
+        "es": "The Row Saadiyat"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/the-row-saadiyat/card.webp",
+      "priceAed": 3700000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.7 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "manarat-living-3",
+      "type": "project",
+      "url": "/projects/manarat-living-3.html",
+      "name": {
+        "en": "Manarat Living III",
+        "es": "Manarat Living III"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/manarat-living-3/card.webp",
+      "priceAed": 1050000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.05 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "nouran-living",
+      "type": "project",
+      "url": "/projects/nouran-living.html",
+      "name": {
+        "en": "Nouran Living",
+        "es": "Nouran Living"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/nouran-living/card.webp",
+      "priceAed": 750000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 750,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Marina District"
+      ]
+    },
+    {
+      "id": "mandarin-oriental-saadiyat",
+      "type": "project",
+      "url": "/projects/mandarin-oriental-saadiyat.html",
+      "name": {
+        "en": "Mandarin Oriental Residences Saadiyat",
+        "es": "Mandarin Oriental Residences Saadiyat"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/mandarin-oriental-saadiyat/card.webp",
+      "priceAed": 6500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 6.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "mamsha-garden",
+      "type": "project",
+      "url": "/projects/mamsha-garden.html",
+      "name": {
+        "en": "Mamsha Gardens",
+        "es": "Mamsha Gardens"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/mamsha-garden/card.webp",
+      "priceAed": 3900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Mamsha Al Saadiyat"
+      ]
+    },
+    {
+      "id": "mamsha-palm",
+      "type": "project",
+      "url": "/projects/mamsha-palm.html",
+      "name": {
+        "en": "Mamsha Palm",
+        "es": "Mamsha Palm"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/mamsha-palm/card.webp",
+      "priceAed": 3700000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.7 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Mamsha Al Saadiyat"
+      ]
+    },
+    {
+      "id": "the-arthouse",
+      "type": "project",
+      "url": "/projects/the-arthouse.html",
+      "name": {
+        "en": "The Arthouse",
+        "es": "The Arthouse"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/the-arthouse/card.webp",
+      "priceAed": 3300000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.3 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "the-source-terraces",
+      "type": "project",
+      "url": "/projects/the-source-terraces.html",
+      "name": {
+        "en": "The Source Terraces",
+        "es": "The Source Terraces"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/the-source-terraces/card.webp",
+      "priceAed": 2220000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.22 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Grove"
+      ]
+    },
+    {
+      "id": "nobu-residences-saadiyat",
+      "type": "project",
+      "url": "/projects/nobu-residences-saadiyat.html",
+      "name": {
+        "en": "Nobu Residences Abu Dhabi",
+        "es": "Nobu Residences Abu Dhabi"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/nobu-residences-saadiyat/card.webp",
+      "priceAed": 3600000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.6 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "the-source-2",
+      "type": "project",
+      "url": "/projects/the-source-2.html",
+      "name": {
+        "en": "The Source II",
+        "es": "The Source II"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/the-source-2/card.webp",
+      "priceAed": 2220000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.22 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Grove"
+      ]
+    },
+    {
+      "id": "saadiyat-lagoons",
+      "type": "project",
+      "url": "/projects/saadiyat-lagoons.html",
+      "name": {
+        "en": "Saadiyat Lagoons",
+        "es": "Saadiyat Lagoons"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/saadiyat-lagoons/card.webp",
+      "priceAed": 6000000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 6 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Lagoons"
+      ]
+    },
+    {
+      "id": "talay-saadiyat",
+      "type": "project",
+      "url": "/projects/talay-saadiyat.html",
+      "name": {
+        "en": "Talay and Talay Beach",
+        "es": "Talay and Talay Beach"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/talay-saadiyat/card.webp",
+      "priceAed": 13500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 13.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Marsa Al Saadiyat"
+      ]
+    },
+    {
+      "id": "sei-saadiyat",
+      "type": "project",
+      "url": "/projects/sei-saadiyat.html",
+      "name": {
+        "en": "Sei Saadiyat",
+        "es": "Sei Saadiyat"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/sei-saadiyat/card.webp",
+      "priceAed": 2950000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.95 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "baccarat-saadiyat",
+      "type": "project",
+      "url": "/projects/baccarat-saadiyat.html",
+      "name": {
+        "en": "Baccarat Residences Saadiyat",
+        "es": "Baccarat Residences Saadiyat"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/baccarat-saadiyat/card.webp",
+      "priceAed": 16000000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 16 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Aldar · Saadiyat Cultural District"
+      ]
+    },
+    {
+      "id": "yas-riva-residences",
+      "type": "project",
+      "url": "/projects/yas-riva-residences.html",
+      "name": {
+        "en": "Yas Riva Residences",
+        "es": "Yas Riva Residences"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-riva-residences/card.webp",
+      "priceAed": 1350000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.35 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · North Yas, on the canal"
+      ]
+    },
+    {
+      "id": "stellar-by-elie-saab",
+      "type": "project",
+      "url": "/projects/stellar-by-elie-saab.html",
+      "name": {
+        "en": "STELLAR by ELIE SAAB",
+        "es": "STELLAR by ELIE SAAB"
+      },
+      "developer": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/stellar-by-elie-saab/card.webp",
+      "priceAed": 2200000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.2 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments",
+        "Yas Island",
+        "Abu Dhabi",
+        "Emirates Developments · Yas Island"
+      ]
+    },
+    {
+      "id": "yas-living",
+      "type": "project",
+      "url": "/projects/yas-living.html",
+      "name": {
+        "en": "Yas Living",
+        "es": "Yas Living"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-living/card.webp",
+      "priceAed": 980000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 980,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Northeast Yas, on the canal"
+      ]
+    },
+    {
+      "id": "waldorf-astoria-yas",
+      "type": "project",
+      "url": "/projects/waldorf-astoria-yas.html",
+      "name": {
+        "en": "Waldorf Astoria Residences Yas Island",
+        "es": "Waldorf Astoria Residences Yas Island"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/waldorf-astoria-yas/card.webp",
+      "priceAed": 3800000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.8 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Links"
+      ]
+    },
+    {
+      "id": "sama-yas",
+      "type": "project",
+      "url": "/projects/sama-yas.html",
+      "name": {
+        "en": "Sama Yas",
+        "es": "Sama Yas"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/sama-yas/card.webp",
+      "priceAed": 1900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Park"
+      ]
+    },
+    {
+      "id": "yas-riva",
+      "type": "project",
+      "url": "/projects/yas-riva.html",
+      "name": {
+        "en": "Yas Riva",
+        "es": "Yas Riva"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-riva/card.webp",
+      "priceAed": 8300000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 8.3 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Gateway"
+      ]
+    },
+    {
+      "id": "gardenia",
+      "type": "project",
+      "url": "/projects/gardenia.html",
+      "name": {
+        "en": "Gardenia Bay",
+        "es": "Gardenia Bay"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/gardenia/card.webp",
+      "priceAed": 707400.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 707,400",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Island"
+      ]
+    },
+    {
+      "id": "jw-marriott-residences-yas-island",
+      "type": "project",
+      "url": "/projects/jw-marriott-residences-yas-island.html",
+      "name": {
+        "en": "JW Marriott Residences Yas Island",
+        "es": "JW Marriott Residences Yas Island"
+      },
+      "developer": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/jw-marriott-residences-yas-island/jw-marriott-residences-yas-island-1.webp",
+      "priceAed": 3300000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.3 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf",
+        "Yas Island",
+        "Abu Dhabi",
+        "Taraf · Yas Island, beachfront by Yas Links"
+      ]
+    },
+    {
+      "id": "yas-riva-reserve",
+      "type": "project",
+      "url": "/projects/yas-riva-reserve.html",
+      "name": {
+        "en": "Yas Riva Reserve",
+        "es": "Yas Riva Reserve"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-riva-reserve/card.webp",
+      "priceAed": 7900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 7.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Northeast Yas Island"
+      ]
+    },
+    {
+      "id": "canopies-yas-point",
+      "type": "project",
+      "url": "/projects/canopies-yas-point.html",
+      "name": {
+        "en": "The Canopies at Yas Point",
+        "es": "The Canopies at Yas Point"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/canopies-yas-point/card.webp",
+      "priceAed": 1650000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.65 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Point"
+      ]
+    },
+    {
+      "id": "yas-acres-orchids",
+      "type": "project",
+      "url": "/projects/yas-acres-orchids.html",
+      "name": {
+        "en": "The Orchids at Yas Acres",
+        "es": "The Orchids at Yas Acres"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-acres-orchids/card.webp",
+      "priceAed": 3350000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.35 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Acres"
+      ]
+    },
+    {
+      "id": "yas-park-place",
+      "type": "project",
+      "url": "/projects/yas-park-place.html",
+      "name": {
+        "en": "Yas Park Place",
+        "es": "Yas Park Place"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/yas-park-place/card.webp",
+      "priceAed": 1390000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.39 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · North Yas, by Yas Central Park"
+      ]
+    },
+    {
+      "id": "canopies-sanctuary",
+      "type": "project",
+      "url": "/projects/canopies-sanctuary.html",
+      "name": {
+        "en": "The Canopies Sanctuary",
+        "es": "The Canopies Sanctuary"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/canopies-sanctuary/card.webp",
+      "priceAed": 1650000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.65 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Yas Island",
+        "Abu Dhabi",
+        "Aldar · Yas Point"
+      ]
+    },
+    {
+      "id": "icon",
+      "type": "project",
+      "url": "/projects/icon.html",
+      "name": {
+        "en": "ICON at Yas Island",
+        "es": "ICON at Yas Island"
+      },
+      "developer": {
+        "en": "Advanced Properties",
+        "es": "Advanced Properties"
+      },
+      "area": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/img/opt/projects_html/icon/1.webp",
+      "priceAed": 1640000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.64 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Advanced Properties",
+        "Yas Island",
+        "Abu Dhabi",
+        "Advanced Properties · Yas Island"
+      ]
+    },
+    {
+      "id": "waterfront-by-missoni",
+      "type": "project",
+      "url": "/projects/waterfront-by-missoni.html",
+      "name": {
+        "en": "Waterfront by Missoni",
+        "es": "Waterfront by Missoni"
+      },
+      "developer": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "area": {
+        "en": "Al Reem Island",
+        "es": "Isla Al Reem"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/waterfront-by-missoni/card.webp",
+      "priceAed": 1900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments",
+        "Al Reem Island",
+        "Abu Dhabi",
+        "Emirates Developments · Shams Abu Dhabi"
+      ]
+    },
+    {
+      "id": "the-artery",
+      "type": "project",
+      "url": "/projects/the-artery.html",
+      "name": {
+        "en": "The Artery Residences",
+        "es": "The Artery Residences"
+      },
+      "developer": {
+        "en": "IMKAN",
+        "es": "IMKAN"
+      },
+      "area": {
+        "en": "Al Reem Island",
+        "es": "Isla Al Reem"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/the-artery/card.webp",
+      "priceAed": 1900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "IMKAN",
+        "Al Reem Island",
+        "Abu Dhabi",
+        "IMKAN · Makers District"
+      ]
+    },
+    {
+      "id": "address-residences-al-maryah",
+      "type": "project",
+      "url": "/projects/address-residences-al-maryah.html",
+      "name": {
+        "en": "Address Residences Al Maryah Island",
+        "es": "Address Residences Al Maryah Island"
+      },
+      "developer": {
+        "en": "ALAIN (Al Ain Holding)",
+        "es": "ALAIN (Al Ain Holding)"
+      },
+      "area": {
+        "en": "Al Maryah Island",
+        "es": "Isla Al Maryah"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/address-residences-al-maryah/card.webp",
+      "priceAed": 3700000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.7 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "ALAIN (Al Ain Holding)",
+        "Al Maryah Island",
+        "Abu Dhabi",
+        "ALAIN · Al Maryah Promenade"
+      ]
+    },
+    {
+      "id": "jumeirah-residences-al-maryah",
+      "type": "project",
+      "url": "/projects/jumeirah-residences-al-maryah.html",
+      "name": {
+        "en": "Jumeirah Residences Al Maryah Island",
+        "es": "Jumeirah Residences Al Maryah Island"
+      },
+      "developer": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "area": {
+        "en": "Al Maryah Island",
+        "es": "Isla Al Maryah"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/jumeirah-residences-al-maryah/card.webp",
+      "priceAed": 5150000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 5.15 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments",
+        "Al Maryah Island",
+        "Abu Dhabi",
+        "Emirates Developments · Next to The Galleria"
+      ]
+    },
+    {
+      "id": "hilton-residences-al-raha",
+      "type": "project",
+      "url": "/projects/hilton-residences-al-raha.html",
+      "name": {
+        "en": "Hilton Residences Al Raha",
+        "es": "Hilton Residences Al Raha"
+      },
+      "developer": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "area": {
+        "en": "Al Raha Beach",
+        "es": "Al Raha Beach"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/hilton-residences-al-raha/card.webp",
+      "priceAed": 2600000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.6 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments",
+        "Al Raha Beach",
+        "Abu Dhabi",
+        "Emirates Developments · Al Raha shoreline"
+      ]
+    },
+    {
+      "id": "fahid-beach-terraces",
+      "type": "project",
+      "url": "/projects/fahid-beach-terraces.html",
+      "name": {
+        "en": "Fahid Beach Terraces",
+        "es": "Fahid Beach Terraces"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Fahid Island",
+        "es": "Isla Fahid"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/fahid-beach-terraces/card.webp",
+      "priceAed": 2460000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.46 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Fahid Island",
+        "Abu Dhabi",
+        "Aldar · Fahid Island beachfront"
+      ]
+    },
+    {
+      "id": "beach-house-fahid",
+      "type": "project",
+      "url": "/projects/beach-house-fahid.html",
+      "name": {
+        "en": "The Beach House Fahid",
+        "es": "The Beach House Fahid"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Fahid Island",
+        "es": "Isla Fahid"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/beach-house-fahid/card.webp",
+      "priceAed": 1800000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.8 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Fahid Island",
+        "Abu Dhabi",
+        "Aldar · Central Fahid Island"
+      ]
+    },
+    {
+      "id": "fahid-beach-residences",
+      "type": "project",
+      "url": "/projects/fahid-beach-residences.html",
+      "name": {
+        "en": "Fahid Beach Residences",
+        "es": "Fahid Beach Residences"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Fahid Island",
+        "es": "Isla Fahid"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/fahid-beach-residences/card.webp",
+      "priceAed": 4000000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Fahid Island",
+        "Abu Dhabi",
+        "Aldar · Fahid Island beachfront"
+      ]
+    },
+    {
+      "id": "hudayriyat-golf-estates",
+      "type": "project",
+      "url": "/projects/hudayriyat-golf-estates.html",
+      "name": {
+        "en": "Hudayriyat Golf Estates",
+        "es": "Hudayriyat Golf Estates"
+      },
+      "developer": {
+        "en": "Modon",
+        "es": "Modon"
+      },
+      "area": {
+        "en": "Hudayriyat Island",
+        "es": "Isla Hudayriyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/hudayriyat-golf-estates/card.webp",
+      "priceAed": 4200000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4.2 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Modon",
+        "Hudayriyat Island",
+        "Abu Dhabi",
+        "Modon · Hudayriyat Island"
+      ]
+    },
+    {
+      "id": "alhambra-bloom-living",
+      "type": "project",
+      "url": "/projects/alhambra-bloom-living.html",
+      "name": {
+        "en": "Alhambra at Bloom Living",
+        "es": "Alhambra at Bloom Living"
+      },
+      "developer": {
+        "en": "Bloom Holding",
+        "es": "Bloom Holding"
+      },
+      "area": {
+        "en": "Zayed City",
+        "es": "Zayed City"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/alhambra-bloom-living/card.webp",
+      "priceAed": 865000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 865,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Bloom Holding",
+        "Zayed City",
+        "Abu Dhabi",
+        "Bloom Holding · Bloom Living"
+      ]
+    },
+    {
+      "id": "fay-al-reeman-2",
+      "type": "project",
+      "url": "/projects/fay-al-reeman-2.html",
+      "name": {
+        "en": "Fay Alreeman II",
+        "es": "Fay Alreeman II"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Al Shamkha",
+        "es": "Al Shamkha"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/fay-al-reeman-2/card.webp",
+      "priceAed": 2880000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.88 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Al Shamkha",
+        "Abu Dhabi",
+        "Aldar · Alreeman II"
+      ]
+    },
+    {
+      "id": "al-ghadeer-parks",
+      "type": "project",
+      "url": "/projects/al-ghadeer-parks.html",
+      "name": {
+        "en": "Al Ghadeer Parks",
+        "es": "Al Ghadeer Parks"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Al Ghadeer",
+        "es": "Al Ghadeer"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/al-ghadeer-parks/card.webp",
+      "priceAed": 1900000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.9 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Al Ghadeer",
+        "Abu Dhabi",
+        "Aldar · Al Ghadeer (Seih Sdeirah)"
+      ]
+    },
+    {
+      "id": "al-ghadeer-gardens-2",
+      "type": "project",
+      "url": "/projects/al-ghadeer-gardens-2.html",
+      "name": {
+        "en": "Al Ghadeer Gardens, Phase 2",
+        "es": "Al Ghadeer Gardens, Phase 2"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Al Ghadeer",
+        "es": "Al Ghadeer"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/al-ghadeer-gardens-2/card.webp",
+      "priceAed": 1850000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.85 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Al Ghadeer",
+        "Abu Dhabi",
+        "Aldar · Al Ghadeer (Seih Sdeirah)"
+      ]
+    },
+    {
+      "id": "al-ghadeer-gardens",
+      "type": "project",
+      "url": "/projects/al-ghadeer-gardens.html",
+      "name": {
+        "en": "Al Ghadeer Gardens, Phase 1",
+        "es": "Al Ghadeer Gardens, Phase 1"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Al Ghadeer",
+        "es": "Al Ghadeer"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/al-ghadeer-gardens/card.webp",
+      "priceAed": 1700000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.7 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Al Ghadeer",
+        "Abu Dhabi",
+        "Aldar · Al Ghadeer (Seih Sdeirah)"
+      ]
+    },
+    {
+      "id": "al-thuraya-island",
+      "type": "project",
+      "url": "/projects/al-thuraya-island.html",
+      "name": {
+        "en": "Al Thuraya Island",
+        "es": "Al Thuraya Island"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/al-thuraya-island/card.webp",
+      "priceAed": 4050000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4.05 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "blue-bay-walk",
+      "type": "project",
+      "url": "/projects/blue-bay-walk.html",
+      "name": {
+        "en": "Blue Bay Walk",
+        "es": "Blue Bay Walk"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/blue-bay-walk/card.webp",
+      "priceAed": 464000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 464,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "sun-island",
+      "type": "project",
+      "url": "/projects/sun-island.html",
+      "name": {
+        "en": "Sun Island",
+        "es": "Sun Island"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/sun-island/card.webp",
+      "priceAed": 3075000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3,075,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "ajmal-makan-city",
+      "type": "project",
+      "url": "/projects/ajmal-makan-city.html",
+      "name": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/ajmal-makan-city/card.webp",
+      "priceAed": 464000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 464,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Sharjah Waterfront"
+      ]
+    },
+    {
+      "id": "blue-beach-residence",
+      "type": "project",
+      "url": "/projects/blue-beach-residence.html",
+      "name": {
+        "en": "Blue Beach Residence",
+        "es": "Blue Beach Residence"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/blue-beach-residence/card.webp",
+      "priceAed": 827000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 827,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "the-view-island",
+      "type": "project",
+      "url": "/projects/the-view-island.html",
+      "name": {
+        "en": "The View Island",
+        "es": "The View Island"
+      },
+      "developer": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "area": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "thumb": "/images/projects/the-view-island/card.webp",
+      "priceAed": 2494000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2,494,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan",
+        "Ajmal Makan City",
+        "Sharjah",
+        "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "sky-level-1",
+      "type": "project",
+      "url": "/projects/sky-level-1.html",
+      "name": {
+        "en": "Sky Level 1",
+        "es": "Sky Level 1"
+      },
+      "developer": {
+        "en": "Object 1",
+        "es": "Object 1"
+      },
+      "area": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/sky-level-1/sky-level-1-1.webp",
+      "priceAed": 945000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 945,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Object 1",
+        "JVC",
+        "Dubai",
+        "Object 1 · Jumeirah Village Circle"
+      ]
+    },
+    {
+      "id": "serenz",
+      "type": "project",
+      "url": "/projects/serenz.html",
+      "name": {
+        "en": "Serenz",
+        "es": "Serenz"
+      },
+      "developer": {
+        "en": "Danube Properties",
+        "es": "Danube Properties"
+      },
+      "area": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/serenz/serenz-1.webp",
+      "priceAed": 907000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 907,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Danube Properties",
+        "JVC",
+        "Dubai",
+        "Danube · Jumeirah Village Circle"
+      ]
+    },
+    {
+      "id": "binghatti-circle",
+      "type": "project",
+      "url": "/projects/binghatti-circle.html",
+      "name": {
+        "en": "Binghatti Circle",
+        "es": "Binghatti Circle"
+      },
+      "developer": {
+        "en": "Binghatti",
+        "es": "Binghatti"
+      },
+      "area": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/binghatti-circle/binghatti-circle-1.webp",
+      "priceAed": 674999.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 674,999",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Binghatti",
+        "JVC",
+        "Dubai",
+        "Binghatti · Jumeirah Village Circle"
+      ]
+    },
+    {
+      "id": "binghatti-etherea",
+      "type": "project",
+      "url": "/projects/binghatti-etherea.html",
+      "name": {
+        "en": "Binghatti Etherea",
+        "es": "Binghatti Etherea"
+      },
+      "developer": {
+        "en": "Binghatti",
+        "es": "Binghatti"
+      },
+      "area": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/binghatti-etherea/binghatti-etherea-1.webp",
+      "priceAed": 764999.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 764,999",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Binghatti",
+        "JVC",
+        "Dubai",
+        "Binghatti · Jumeirah Village Circle"
+      ]
+    },
+    {
+      "id": "lawncrest",
+      "type": "project",
+      "url": "/projects/lawncrest.html",
+      "name": {
+        "en": "Lawncrest",
+        "es": "Lawncrest"
+      },
+      "developer": {
+        "en": "Zimaya",
+        "es": "Zimaya"
+      },
+      "area": {
+        "en": "Dubai Production City",
+        "es": "Dubai Production City"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/lawncrest/lawncrest-1.webp",
+      "priceAed": 595000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 595,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Zimaya",
+        "Dubai Production City",
+        "Dubai",
+        "Zimaya · Dubai Production City"
+      ]
+    },
+    {
+      "id": "floarea-lakes",
+      "type": "project",
+      "url": "/projects/floarea-lakes.html",
+      "name": {
+        "en": "Floarea Lakes",
+        "es": "Floarea Lakes"
+      },
+      "developer": {
+        "en": "Mashriq Elite",
+        "es": "Mashriq Elite"
+      },
+      "area": {
+        "en": "Dubai Production City",
+        "es": "Dubai Production City"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "",
+      "priceAed": 709000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 709,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Mashriq Elite",
+        "Dubai Production City",
+        "Dubai",
+        "Mashriq Elite · Dubai Production City"
+      ]
+    },
+    {
+      "id": "golf-terrace-residences",
+      "type": "project",
+      "url": "/projects/golf-terrace-residences.html",
+      "name": {
+        "en": "Golf Terrace Residences",
+        "es": "Golf Terrace Residences"
+      },
+      "developer": {
+        "en": "ASAK",
+        "es": "ASAK"
+      },
+      "area": {
+        "en": "Dubai Production City",
+        "es": "Dubai Production City"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/golf-terrace-residences/golf-terrace-residences-1.webp",
+      "priceAed": 785000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 785,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "ASAK",
+        "Dubai Production City",
+        "Dubai",
+        "ASAK · Dubai Production City"
+      ]
+    },
+    {
+      "id": "avarra-by-palace",
+      "type": "project",
+      "url": "/projects/avarra-by-palace.html",
+      "name": {
+        "en": "Avarra by Palace",
+        "es": "Avarra by Palace"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Downtown Dubai",
+        "es": "Downtown Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/avarra-by-palace/avarra-by-palace-1.webp",
+      "priceAed": 2720888.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2,720,888",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Downtown Dubai",
+        "Dubai",
+        "Emaar · Business Bay, next to Downtown"
+      ]
+    },
+    {
+      "id": "one_residence",
+      "type": "project",
+      "url": "/projects/one_residence.html",
+      "name": {
+        "en": "One Residence",
+        "es": "One Residence"
+      },
+      "developer": {
+        "en": "Downtown Dubai",
+        "es": "Downtown Dubái"
+      },
+      "area": {
+        "en": "Downtown Dubai",
+        "es": "Downtown Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/one.jpg.webp",
+      "priceAed": 1340000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.34 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Downtown Dubai",
+        "Dubai",
+        "Downtown Dubai · Downtown Dubai"
+      ]
+    },
+    {
+      "id": "valia",
+      "type": "project",
+      "url": "/projects/valia.html",
+      "name": {
+        "en": "Valia",
+        "es": "Valia"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Dubai Creek Harbour",
+        "es": "Dubai Creek Harbour"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/valia/valia-1.webp",
+      "priceAed": 1960000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.96 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Dubai Creek Harbour",
+        "Dubai",
+        "Emaar · Dubai Creek Harbour"
+      ]
+    },
+    {
+      "id": "creek-bay",
+      "type": "project",
+      "url": "/projects/creek-bay.html",
+      "name": {
+        "en": "Creek Bay",
+        "es": "Creek Bay"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Dubai Creek Harbour",
+        "es": "Dubai Creek Harbour"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/creek-bay/creek-bay-1.webp",
+      "priceAed": 3252888.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3,252,888",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Dubai Creek Harbour",
+        "Dubai",
+        "Emaar · Dubai Creek Harbour"
+      ]
+    },
+    {
+      "id": "creek-haven",
+      "type": "project",
+      "url": "/projects/creek-haven.html",
+      "name": {
+        "en": "Creek Haven",
+        "es": "Creek Haven"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Dubai Creek Harbour",
+        "es": "Dubai Creek Harbour"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/creek-haven/creek-haven-1.webp",
+      "priceAed": 3169888.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3,169,888",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Dubai Creek Harbour",
+        "Dubai",
+        "Emaar · Dubai Creek Harbour"
+      ]
+    },
+    {
+      "id": "marina-cove",
+      "type": "project",
+      "url": "/projects/marina-cove.html",
+      "name": {
+        "en": "Marina Cove",
+        "es": "Marina Cove"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Dubai Marina",
+        "es": "Marina de Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/marina-cove/marina-cove-1.webp",
+      "priceAed": 4575888.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4,575,888",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Dubai Marina",
+        "Dubai",
+        "Emaar · Dubai Marina"
+      ]
+    },
+    {
+      "id": "sobha-seahaven",
+      "type": "project",
+      "url": "/projects/sobha-seahaven.html",
+      "name": {
+        "en": "Sobha SeaHaven",
+        "es": "Sobha SeaHaven"
+      },
+      "developer": {
+        "en": "Sobha Realty",
+        "es": "Sobha Realty"
+      },
+      "area": {
+        "en": "Dubai Marina",
+        "es": "Marina de Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/sobha-seahaven/sobha-seahaven-1.webp",
+      "priceAed": 4220000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4.22 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Sobha Realty",
+        "Dubai Marina",
+        "Dubai",
+        "Sobha Realty · Dubai Harbour, by Dubai Marina"
+      ]
+    },
+    {
+      "id": "hilton-residences-jlt",
+      "type": "project",
+      "url": "/projects/hilton-residences-jlt.html",
+      "name": {
+        "en": "Hilton Residences Dubai JLT",
+        "es": "Hilton Residences Dubai JLT"
+      },
+      "developer": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "area": {
+        "en": "Dubai Marina",
+        "es": "Marina de Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/hilton-residences-jlt/card.webp",
+      "priceAed": 2800000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.8 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments",
+        "Dubai Marina",
+        "Dubai",
+        "Emirates Developments · Jumeirah Lake Towers (JLT)"
+      ]
+    },
+    {
+      "id": "passo",
+      "type": "project",
+      "url": "/projects/passo.html",
+      "name": {
+        "en": "PASSO",
+        "es": "PASSO"
+      },
+      "developer": {
+        "en": "BEYOND",
+        "es": "BEYOND"
+      },
+      "area": {
+        "en": "Palm Jumeirah",
+        "es": "Palm Jumeirah"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/passo/passo-1.webp",
+      "priceAed": 5500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 5.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "BEYOND",
+        "Palm Jumeirah",
+        "Dubai",
+        "BEYOND · West Crescent, Palm Jumeirah"
+      ]
+    },
+    {
+      "id": "como-residences",
+      "type": "project",
+      "url": "/projects/como-residences.html",
+      "name": {
+        "en": "Como Residences",
+        "es": "Como Residences"
+      },
+      "developer": {
+        "en": "Nakheel",
+        "es": "Nakheel"
+      },
+      "area": {
+        "en": "Palm Jumeirah",
+        "es": "Palm Jumeirah"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/como-residences/como-residences-1.webp",
+      "priceAed": 21000000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 21 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Nakheel",
+        "Palm Jumeirah",
+        "Dubai",
+        "Nakheel · Palm Jumeirah"
+      ]
+    },
+    {
+      "id": "palm-beach-towers",
+      "type": "project",
+      "url": "/projects/palm-beach-towers.html",
+      "name": {
+        "en": "Palm Beach Towers",
+        "es": "Palm Beach Towers"
+      },
+      "developer": {
+        "en": "Nakheel",
+        "es": "Nakheel"
+      },
+      "area": {
+        "en": "Palm Jumeirah",
+        "es": "Palm Jumeirah"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/palm-beach-towers/palm-beach-towers-1.webp",
+      "priceAed": 4230000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4.23 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Nakheel",
+        "Palm Jumeirah",
+        "Dubai",
+        "Nakheel · Palm Jumeirah trunk"
+      ]
+    },
+    {
+      "id": "terra-woods",
+      "type": "project",
+      "url": "/projects/terra-woods.html",
+      "name": {
+        "en": "Terra Woods",
+        "es": "Terra Woods"
+      },
+      "developer": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "area": {
+        "en": "Expo City Dubai",
+        "es": "Expo City Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/terra-woods/terra-woods-1.webp",
+      "priceAed": 1596888.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1,596,888",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Emaar",
+        "Expo City Dubai",
+        "Dubai",
+        "Emaar · Expo Living, Expo City Dubai"
+      ]
+    },
+    {
+      "id": "expo_city",
+      "type": "project",
+      "url": "/projects/expo_city.html",
+      "name": {
+        "en": "Yasmina Villas",
+        "es": "Yasmina Villas"
+      },
+      "developer": {
+        "en": "Expo City",
+        "es": "Expo City"
+      },
+      "area": {
+        "en": "Expo City Dubai",
+        "es": "Expo City Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/expo_city/Yasmina-Gallery-1.webp",
+      "priceAed": 6100000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 6.1 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Expo City",
+        "Expo City Dubai",
+        "Dubai",
+        "Expo City · Expo City Dubai"
+      ]
+    },
+    {
+      "id": "mangrove",
+      "type": "project",
+      "url": "/projects/mangrove.html",
+      "name": {
+        "en": "Mangrove Residences",
+        "es": "Mangrove Residences"
+      },
+      "developer": {
+        "en": "Expo City",
+        "es": "Expo City"
+      },
+      "area": {
+        "en": "Expo City Dubai",
+        "es": "Expo City Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/mangrove/Mg-Expo-Gallery-2.webp",
+      "priceAed": 1200000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.2 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Expo City",
+        "Expo City Dubai",
+        "Dubai",
+        "Expo City · Expo City Dubai"
+      ]
+    },
+    {
+      "id": "verdes-by-haven",
+      "type": "project",
+      "url": "/projects/verdes-by-haven.html",
+      "name": {
+        "en": "Verdes by Haven",
+        "es": "Verdes by Haven"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/verdes-by-haven/card.webp",
+      "priceAed": 990000.0,
+      "priceStyle": "k",
+      "priceOriginal": "From AED 990K",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · Haven by Aldar, Dubailand"
+      ]
+    },
+    {
+      "id": "athlon",
+      "type": "project",
+      "url": "/projects/athlon.html",
+      "name": {
+        "en": "Athlon",
+        "es": "Athlon"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/athlon/card.webp",
+      "priceAed": 2800000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.8 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · Dubailand, off Emirates Road (E611)"
+      ]
+    },
+    {
+      "id": "haven",
+      "type": "project",
+      "url": "/projects/haven.html",
+      "name": {
+        "en": "Haven by Aldar",
+        "es": "Haven by Aldar"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/haven/card.webp",
+      "priceAed": null,
+      "priceStyle": null,
+      "priceOriginal": "Sold out",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · Dubailand, off Emirates Road (E611)"
+      ]
+    },
+    {
+      "id": "the-wilds-residences",
+      "type": "project",
+      "url": "/projects/the-wilds-residences.html",
+      "name": {
+        "en": "The Wilds Residences",
+        "es": "The Wilds Residences"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/the-wilds-residences/card.webp",
+      "priceAed": 1600000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.6 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · The Wilds, opposite Global Village"
+      ]
+    },
+    {
+      "id": "rise-by-athlon",
+      "type": "project",
+      "url": "/projects/rise-by-athlon.html",
+      "name": {
+        "en": "Rise by Athlon",
+        "es": "Rise by Athlon"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/rise-by-athlon/card.webp",
+      "priceAed": 1350000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.35 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · Athlon, Dubailand"
+      ]
+    },
+    {
+      "id": "athlon-premium-villas",
+      "type": "project",
+      "url": "/projects/athlon-premium-villas.html",
+      "name": {
+        "en": "Athlon Premium Villas",
+        "es": "Athlon Premium Villas"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/athlon-premium-villas/card.webp",
+      "priceAed": 10500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 10.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · Athlon, Dubailand"
+      ]
+    },
+    {
+      "id": "the-wilds",
+      "type": "project",
+      "url": "/projects/the-wilds.html",
+      "name": {
+        "en": "The Wilds",
+        "es": "The Wilds"
+      },
+      "developer": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "area": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/the-wilds/card.webp",
+      "priceAed": 5100000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 5.1 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Aldar",
+        "Dubailand",
+        "Dubai",
+        "Aldar · The Wilds, opposite Global Village"
+      ]
+    },
+    {
+      "id": "shione-by-beyond",
+      "type": "project",
+      "url": "/projects/shione-by-beyond.html",
+      "name": {
+        "en": "SHIONE by BEYOND",
+        "es": "SHIONE by BEYOND"
+      },
+      "developer": {
+        "en": "BEYOND",
+        "es": "BEYOND"
+      },
+      "area": {
+        "en": "Dubai Islands",
+        "es": "Dubai Islands"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/shione-by-beyond/card.webp",
+      "priceAed": 2750000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.75 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "BEYOND",
+        "Dubai Islands",
+        "Dubai",
+        "BEYOND Developments · SIORA, Island B"
+      ]
+    },
+    {
+      "id": "trillionaire",
+      "type": "project",
+      "url": "/projects/trillionaire.html",
+      "name": {
+        "en": "Trillionaire Residences",
+        "es": "Trillionaire Residences"
+      },
+      "developer": {
+        "en": "Binghatti",
+        "es": "Binghatti"
+      },
+      "area": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/trillionaires/Trillionaire-Residences-by-Binghatti-banner.webp",
+      "priceAed": null,
+      "priceStyle": null,
+      "priceOriginal": "Sold out",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Binghatti",
+        "Dubai",
+        "Binghatti · Business Bay"
+      ]
+    },
+    {
+      "id": "riverside",
+      "type": "project",
+      "url": "/projects/riverside.html",
+      "name": {
+        "en": "Riverside Crescent",
+        "es": "Riverside Crescent"
+      },
+      "developer": {
+        "en": "Sobha Realty",
+        "es": "Sobha Realty"
+      },
+      "area": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/riverside/Sobha-Gallery-2.webp",
+      "priceAed": null,
+      "priceStyle": null,
+      "priceOriginal": "AED 1.19M – 1.77M",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Sobha Realty",
+        "Dubai",
+        "Sobha · Sobha Hartland II"
+      ]
+    },
+    {
+      "id": "damac",
+      "type": "project",
+      "url": "/projects/damac.html",
+      "name": {
+        "en": "DAMAC Casa Tower",
+        "es": "DAMAC Casa Tower"
+      },
+      "developer": {
+        "en": "DAMAC",
+        "es": "DAMAC"
+      },
+      "area": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/damac/Damac-Casa-Gallery-1.webp",
+      "priceAed": 2996999.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2,996,999",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "DAMAC",
+        "Dubai",
+        "DAMAC · Al Sufouh"
+      ]
+    },
+    {
+      "id": "dar_al_global",
+      "type": "project",
+      "url": "/projects/dar_al_global.html",
+      "name": {
+        "en": "Dar Al Global Jone",
+        "es": "Dar Al Global Jone"
+      },
+      "developer": {
+        "en": "Dar Al Arkan",
+        "es": "Dar Al Arkan"
+      },
+      "area": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/dar.webp",
+      "priceAed": 3700000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.7 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Dar Al Arkan",
+        "Dubai",
+        "Dar Al Arkan · Business Bay"
+      ]
+    },
+    {
+      "id": "meydan",
+      "type": "project",
+      "url": "/projects/meydan.html",
+      "name": {
+        "en": "Meydan",
+        "es": "Meydan"
+      },
+      "developer": {
+        "en": "Meydan",
+        "es": "Meydan"
+      },
+      "area": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/img/opt/projects_html/mydan.webp",
+      "priceAed": 11500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 11.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Meydan",
+        "Dubai",
+        "Meydan · Meydan District 1"
+      ]
+    },
+    {
+      "id": "lunara-on-the-strand",
+      "type": "project",
+      "url": "/projects/lunara-on-the-strand.html",
+      "name": {
+        "en": "Lunara on The Strand",
+        "es": "Lunara on The Strand"
+      },
+      "developer": {
+        "en": "RAK Properties",
+        "es": "RAK Properties"
+      },
+      "area": {
+        "en": "Al Marjan Island",
+        "es": "Isla Al Marjan"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/lunara-on-the-strand/card.webp",
+      "priceAed": 1050000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.05 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "RAK Properties",
+        "Al Marjan Island",
+        "Ras Al Khaimah",
+        "RAK Properties · The Strand, Marjan Beach District"
+      ]
+    },
+    {
+      "id": "solera",
+      "type": "project",
+      "url": "/projects/solera.html",
+      "name": {
+        "en": "Solera",
+        "es": "Solera"
+      },
+      "developer": {
+        "en": "RAK Properties",
+        "es": "RAK Properties"
+      },
+      "area": {
+        "en": "Mina Al Arab",
+        "es": "Mina Al Arab"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/solera/card.webp",
+      "priceAed": 808000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 808,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "RAK Properties",
+        "Mina Al Arab",
+        "Ras Al Khaimah",
+        "RAK Properties · Downtown Mina, Raha Island"
+      ]
+    },
+    {
+      "id": "skai",
+      "type": "project",
+      "url": "/projects/skai.html",
+      "name": {
+        "en": "Skai",
+        "es": "Skai"
+      },
+      "developer": {
+        "en": "RAK Properties",
+        "es": "RAK Properties"
+      },
+      "area": {
+        "en": "Mina Al Arab",
+        "es": "Mina Al Arab"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/skai/card.webp",
+      "priceAed": 762000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 762,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "RAK Properties",
+        "Mina Al Arab",
+        "Ras Al Khaimah",
+        "RAK Properties · South Harbour, Raha Island"
+      ]
+    },
+    {
+      "id": "nura",
+      "type": "project",
+      "url": "/projects/nura.html",
+      "name": {
+        "en": "Nura",
+        "es": "Nura"
+      },
+      "developer": {
+        "en": "RAK Properties",
+        "es": "RAK Properties"
+      },
+      "area": {
+        "en": "Mina Al Arab",
+        "es": "Mina Al Arab"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/nura/card.webp",
+      "priceAed": 800000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 800,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "RAK Properties",
+        "Mina Al Arab",
+        "Ras Al Khaimah",
+        "RAK Properties · Downtown Mina, Raha Island"
+      ]
+    },
+    {
+      "id": "al-hamra-greens",
+      "type": "project",
+      "url": "/projects/al-hamra-greens.html",
+      "name": {
+        "en": "Al Hamra Greens",
+        "es": "Al Hamra Greens"
+      },
+      "developer": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "area": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/al-hamra-greens/card.webp",
+      "priceAed": 1200000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.2 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Al Hamra",
+        "Ras Al Khaimah",
+        "Al Hamra · Al Hamra Village"
+      ]
+    },
+    {
+      "id": "aila-homes",
+      "type": "project",
+      "url": "/projects/aila-homes.html",
+      "name": {
+        "en": "Aila Homes",
+        "es": "Aila Homes"
+      },
+      "developer": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "area": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "thumb": "/images/projects/aila-homes/card.webp",
+      "priceAed": null,
+      "priceStyle": null,
+      "priceOriginal": "TBC",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Al Hamra",
+        "Ras Al Khaimah",
+        "Al Hamra · Al Hamra Village"
+      ]
+    },
+    {
+      "id": "dev-aldar",
+      "type": "developer",
+      "name": {
+        "en": "Aldar",
+        "es": "Aldar"
+      },
+      "url": "/projects.html?developer=Aldar",
+      "thumb": "/img/developers/aldar.svg",
+      "thumbKind": "logo",
+      "count": 39,
+      "aliases": [
+        "aldar"
+      ],
+      "keywords": [
+        "Aldar"
+      ],
+      "blurb": {
+        "en": "39 projects",
+        "es": "39 proyectos"
+      }
+    },
+    {
+      "id": "dev-ajmal-makan",
+      "type": "developer",
+      "name": {
+        "en": "Ajmal Makan",
+        "es": "Ajmal Makan"
+      },
+      "url": "/projects.html?developer=Ajmal%20Makan",
+      "thumb": "/img/developers/ajmal_makan_color.svg",
+      "thumbKind": "logo",
+      "count": 6,
+      "aliases": [
+        "ajmal makan"
+      ],
+      "keywords": [
+        "Ajmal Makan"
+      ],
+      "blurb": {
+        "en": "6 projects",
+        "es": "6 proyectos"
+      }
+    },
+    {
+      "id": "dev-emaar",
+      "type": "developer",
+      "name": {
+        "en": "Emaar",
+        "es": "Emaar"
+      },
+      "url": "/projects.html?developer=Emaar",
+      "thumb": "/img/developers/Emaar.svg",
+      "thumbKind": "logo",
+      "count": 6,
+      "aliases": [
+        "emaar"
+      ],
+      "keywords": [
+        "Emaar"
+      ],
+      "blurb": {
+        "en": "6 projects",
+        "es": "6 proyectos"
+      }
+    },
+    {
+      "id": "dev-emirates-developments",
+      "type": "developer",
+      "name": {
+        "en": "Emirates Developments",
+        "es": "Emirates Developments"
+      },
+      "url": "/projects.html?developer=Emirates%20Developments",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 5,
+      "aliases": [],
+      "keywords": [
+        "Emirates Developments"
+      ],
+      "blurb": {
+        "en": "5 projects",
+        "es": "5 proyectos"
+      }
+    },
+    {
+      "id": "dev-rak-properties",
+      "type": "developer",
+      "name": {
+        "en": "RAK Properties",
+        "es": "RAK Properties"
+      },
+      "url": "/projects.html?developer=RAK%20Properties",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 4,
+      "aliases": [],
+      "keywords": [
+        "RAK Properties"
+      ],
+      "blurb": {
+        "en": "4 projects",
+        "es": "4 proyectos"
+      }
+    },
+    {
+      "id": "dev-binghatti",
+      "type": "developer",
+      "name": {
+        "en": "Binghatti",
+        "es": "Binghatti"
+      },
+      "url": "/projects.html?developer=Binghatti",
+      "thumb": "/img/developers/binghatti.svg",
+      "thumbKind": "logo",
+      "count": 3,
+      "aliases": [
+        "binghatti"
+      ],
+      "keywords": [
+        "Binghatti"
+      ],
+      "blurb": {
+        "en": "3 projects",
+        "es": "3 proyectos"
+      }
+    },
+    {
+      "id": "dev-al-hamra",
+      "type": "developer",
+      "name": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "url": "/projects.html?developer=Al%20Hamra",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 2,
+      "aliases": [],
+      "keywords": [
+        "Al Hamra"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-beyond",
+      "type": "developer",
+      "name": {
+        "en": "BEYOND",
+        "es": "BEYOND"
+      },
+      "url": "/projects.html?developer=BEYOND",
+      "thumb": "/img/developers/beyond.webp",
+      "thumbKind": "logo",
+      "count": 2,
+      "aliases": [
+        "beyond developments",
+        "beyond"
+      ],
+      "keywords": [
+        "BEYOND"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-expo-city",
+      "type": "developer",
+      "name": {
+        "en": "Expo City",
+        "es": "Expo City"
+      },
+      "url": "/projects.html?developer=Expo%20City",
+      "thumb": "/img/developers/expo-city.png",
+      "thumbKind": "logo",
+      "count": 2,
+      "aliases": [],
+      "keywords": [
+        "Expo City"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-nakheel",
+      "type": "developer",
+      "name": {
+        "en": "Nakheel",
+        "es": "Nakheel"
+      },
+      "url": "/projects.html?developer=Nakheel",
+      "thumb": "/img/developers/nakheel.svg",
+      "thumbKind": "logo",
+      "count": 2,
+      "aliases": [
+        "nakheel"
+      ],
+      "keywords": [
+        "Nakheel"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-sobha-realty",
+      "type": "developer",
+      "name": {
+        "en": "Sobha Realty",
+        "es": "Sobha Realty"
+      },
+      "url": "/projects.html?developer=Sobha%20Realty",
+      "thumb": "/img/developers/Sobha.svg",
+      "thumbKind": "logo",
+      "count": 2,
+      "aliases": [
+        "sobha",
+        "sobha realty"
+      ],
+      "keywords": [
+        "Sobha Realty"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-advanced-properties",
+      "type": "developer",
+      "name": {
+        "en": "Advanced Properties",
+        "es": "Advanced Properties"
+      },
+      "url": "/projects.html?developer=Advanced%20Properties",
+      "thumb": "/img/developers/advanced.png",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Advanced Properties"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-alain-al-ain-holding",
+      "type": "developer",
+      "name": {
+        "en": "ALAIN (Al Ain Holding)",
+        "es": "ALAIN (Al Ain Holding)"
+      },
+      "url": "/projects.html?developer=ALAIN%20%28Al%20Ain%20Holding%29",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [
+        "alain",
+        "alain (al ain holding)",
+        "al ain holding"
+      ],
+      "keywords": [
+        "ALAIN (Al Ain Holding)"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-asak",
+      "type": "developer",
+      "name": {
+        "en": "ASAK",
+        "es": "ASAK"
+      },
+      "url": "/projects.html?developer=ASAK",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "ASAK"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-bloom-holding",
+      "type": "developer",
+      "name": {
+        "en": "Bloom Holding",
+        "es": "Bloom Holding"
+      },
+      "url": "/projects.html?developer=Bloom%20Holding",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Bloom Holding"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-damac",
+      "type": "developer",
+      "name": {
+        "en": "DAMAC",
+        "es": "DAMAC"
+      },
+      "url": "/projects.html?developer=DAMAC",
+      "thumb": "/img/developers/DAMAC.svg",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [
+        "damac"
+      ],
+      "keywords": [
+        "DAMAC"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-danube-properties",
+      "type": "developer",
+      "name": {
+        "en": "Danube Properties",
+        "es": "Danube Properties"
+      },
+      "url": "/projects.html?developer=Danube%20Properties",
+      "thumb": "/img/developers/danube_properties_in_dubai.svg",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [
+        "danube",
+        "danube properties"
+      ],
+      "keywords": [
+        "Danube Properties"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-dar-al-arkan",
+      "type": "developer",
+      "name": {
+        "en": "Dar Al Arkan",
+        "es": "Dar Al Arkan"
+      },
+      "url": "/projects.html?developer=Dar%20Al%20Arkan",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Dar Al Arkan"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-downtown-dubai",
+      "type": "developer",
+      "name": {
+        "en": "Downtown Dubai",
+        "es": "Downtown Dubái"
+      },
+      "url": "/projects.html?developer=Downtown%20Dubai",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Downtown Dubai"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-imkan",
+      "type": "developer",
+      "name": {
+        "en": "IMKAN",
+        "es": "IMKAN"
+      },
+      "url": "/projects.html?developer=IMKAN",
+      "thumb": "/img/developers/imkan.svg",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "IMKAN"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-mashriq-elite",
+      "type": "developer",
+      "name": {
+        "en": "Mashriq Elite",
+        "es": "Mashriq Elite"
+      },
+      "url": "/projects.html?developer=Mashriq%20Elite",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Mashriq Elite"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-meydan",
+      "type": "developer",
+      "name": {
+        "en": "Meydan",
+        "es": "Meydan"
+      },
+      "url": "/projects.html?developer=Meydan",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Meydan"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-modon",
+      "type": "developer",
+      "name": {
+        "en": "Modon",
+        "es": "Modon"
+      },
+      "url": "/projects.html?developer=Modon",
+      "thumb": "/img/developers/modon.png",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Modon"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-object-1",
+      "type": "developer",
+      "name": {
+        "en": "Object 1",
+        "es": "Object 1"
+      },
+      "url": "/projects.html?developer=Object%201",
+      "thumb": "/img/developers/object1.svg",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Object 1"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-taraf",
+      "type": "developer",
+      "name": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "url": "/projects.html?developer=Taraf",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [
+        "taraf"
+      ],
+      "keywords": [
+        "Taraf"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-zimaya",
+      "type": "developer",
+      "name": {
+        "en": "Zimaya",
+        "es": "Zimaya"
+      },
+      "url": "/projects.html?developer=Zimaya",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Zimaya"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "area-saadiyat-island",
+      "type": "area",
+      "name": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-saadiyat-island",
+      "thumb": "/images/projects/sei-saadiyat/card.webp",
+      "count": 14,
+      "aliases": [
+        "Saadiyat",
+        "Isla Saadiyat",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Saadiyat"
+      ],
+      "blurb": {
+        "en": "Museums, beaches and the city’s newest waterfront",
+        "es": "Museums, beaches and the city’s newest waterfront"
+      }
+    },
+    {
+      "id": "area-yas-island",
+      "type": "area",
+      "name": {
+        "en": "Yas Island",
+        "es": "Isla Yas"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-yas-island",
+      "thumb": "/images/projects/yas-riva-reserve/card.webp",
+      "count": 13,
+      "aliases": [
+        "Yas",
+        "Isla Yas",
+        "Isla de Yas",
+        "Yas Bay",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Yas Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Yas"
+      ],
+      "blurb": {
+        "en": "The capital’s leisure island, now with canal-side homes",
+        "es": "The capital’s leisure island, now with canal-side homes"
+      }
+    },
+    {
+      "id": "area-al-reem-island",
+      "type": "area",
+      "name": {
+        "en": "Al Reem Island",
+        "es": "Isla Al Reem"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-al-reem-island",
+      "thumb": "/images/projects/the-artery/card.webp",
+      "count": 2,
+      "aliases": [
+        "Al Reem",
+        "Reem",
+        "Isla Al Reem",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Al Reem Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Al Reem"
+      ],
+      "blurb": {
+        "en": "Waterfront towers next to the business district",
+        "es": "Waterfront towers next to the business district"
+      }
+    },
+    {
+      "id": "area-al-maryah-island",
+      "type": "area",
+      "name": {
+        "en": "Al Maryah Island",
+        "es": "Isla Al Maryah"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-al-maryah-island",
+      "thumb": "/images/projects/jumeirah-residences-al-maryah/card.webp",
+      "count": 2,
+      "aliases": [
+        "Al Maryah",
+        "Maryah",
+        "Isla Al Maryah",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Al Maryah Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Al Maryah"
+      ],
+      "blurb": {
+        "en": "The financial district, with branded towers by the water",
+        "es": "The financial district, with branded towers by the water"
+      }
+    },
+    {
+      "id": "area-al-raha-beach",
+      "type": "area",
+      "name": {
+        "en": "Al Raha Beach",
+        "es": "Al Raha Beach"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-al-raha-beach",
+      "thumb": "/images/projects/hilton-residences-al-raha/card.webp",
+      "count": 1,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Al Raha Beach",
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "Waterfront homes between the airport and Yas",
+        "es": "Waterfront homes between the airport and Yas"
+      }
+    },
+    {
+      "id": "area-fahid-island",
+      "type": "area",
+      "name": {
+        "en": "Fahid Island",
+        "es": "Isla Fahid"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-fahid-island",
+      "thumb": "/images/projects/fahid-beach-terraces/card.webp",
+      "count": 3,
+      "aliases": [
+        "Fahid",
+        "Isla Fahid",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Fahid Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Fahid"
+      ],
+      "blurb": {
+        "en": "A new beach island planned around wellness",
+        "es": "A new beach island planned around wellness"
+      }
+    },
+    {
+      "id": "area-hudayriyat-island",
+      "type": "area",
+      "name": {
+        "en": "Hudayriyat Island",
+        "es": "Isla Hudayriyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-hudayriyat-island",
+      "thumb": "/images/projects/hudayriyat-golf-estates/card.webp",
+      "count": 1,
+      "aliases": [
+        "Hudayriyat",
+        "Hudayriat",
+        "Isla Hudayriyat",
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Hudayriyat Island",
+        "Abu Dhabi",
+        "Abu Dabi",
+        "Isla Hudayriyat"
+      ],
+      "blurb": {
+        "en": "Golf, sport and nature, close to the city",
+        "es": "Golf, sport and nature, close to the city"
+      }
+    },
+    {
+      "id": "area-zayed-city",
+      "type": "area",
+      "name": {
+        "en": "Zayed City",
+        "es": "Zayed City"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-zayed-city",
+      "thumb": "/images/projects/alhambra-bloom-living/card.webp",
+      "count": 1,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Zayed City",
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "Lake-side community homes near the airport",
+        "es": "Lake-side community homes near the airport"
+      }
+    },
+    {
+      "id": "area-al-shamkha",
+      "type": "area",
+      "name": {
+        "en": "Al Shamkha",
+        "es": "Al Shamkha"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-al-shamkha",
+      "thumb": "/images/projects/fay-al-reeman-2/card.webp",
+      "count": 1,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Al Shamkha",
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "Spacious mainland villas south of the airport",
+        "es": "Spacious mainland villas south of the airport"
+      }
+    },
+    {
+      "id": "area-al-ghadeer",
+      "type": "area",
+      "name": {
+        "en": "Al Ghadeer",
+        "es": "Al Ghadeer"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-al-ghadeer",
+      "thumb": "/images/projects/al-ghadeer-parks/card.webp",
+      "count": 3,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Al Ghadeer",
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "Garden communities on the Abu Dhabi–Dubai border",
+        "es": "Garden communities on the Abu Dhabi–Dubai border"
+      }
+    },
+    {
+      "id": "area-ajmal-makan-city",
+      "type": "area",
+      "name": {
+        "en": "Ajmal Makan City",
+        "es": "Ajmal Makan City"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "url": "/projects.html?city=Sharjah#area-ajmal-makan-city",
+      "thumb": "/images/projects/ajmal-makan-city/card.webp",
+      "count": 6,
+      "aliases": [],
+      "keywords": [
+        "Ajmal Makan City",
+        "Sharjah"
+      ],
+      "blurb": {
+        "en": "A waterfront city of islands, from studios to private-beach mansions",
+        "es": "A waterfront city of islands, from studios to private-beach mansions"
+      }
+    },
+    {
+      "id": "area-dubai-jvc",
+      "type": "area",
+      "name": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-jvc",
+      "thumb": "/images/projects/sky-level-1/sky-level-1-1.webp",
+      "count": 4,
+      "aliases": [
+        "Jumeirah Village Circle",
+        "Jumeirah Village",
+        "JVC Dubai",
+        "Dubái"
+      ],
+      "keywords": [
+        "JVC",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "A ring of low-rise streets and parks between the two main highways",
+        "es": "A ring of low-rise streets and parks between the two main highways"
+      }
+    },
+    {
+      "id": "area-dubai-production-city",
+      "type": "area",
+      "name": {
+        "en": "Dubai Production City",
+        "es": "Dubai Production City"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-production-city",
+      "thumb": "/images/projects/lawncrest/lawncrest-1.webp",
+      "count": 3,
+      "aliases": [
+        "Production City",
+        "IMPZ",
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubai Production City",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "A quieter media and residential district off Sheikh Mohammed Bin Zayed Road",
+        "es": "A quieter media and residential district off Sheikh Mohammed Bin Zayed Road"
+      }
+    },
+    {
+      "id": "area-dubai-downtown",
+      "type": "area",
+      "name": {
+        "en": "Downtown Dubai",
+        "es": "Downtown Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-downtown",
+      "thumb": "/img/opt/projects_html/one.jpg.webp",
+      "count": 2,
+      "aliases": [
+        "Downtown",
+        "Burj Khalifa",
+        "Downtown Dubái",
+        "Dubái"
+      ],
+      "keywords": [
+        "Downtown Dubai",
+        "Dubai",
+        "Dubái",
+        "Downtown Dubái"
+      ],
+      "blurb": {
+        "en": "Burj Khalifa, Dubai Mall and the fountain lake on your doorstep",
+        "es": "Burj Khalifa, Dubai Mall and the fountain lake on your doorstep"
+      }
+    },
+    {
+      "id": "area-dubai-creek-harbour",
+      "type": "area",
+      "name": {
+        "en": "Dubai Creek Harbour",
+        "es": "Dubai Creek Harbour"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-creek-harbour",
+      "thumb": "/images/projects/valia/valia-1.webp",
+      "count": 3,
+      "aliases": [
+        "Creek Harbour",
+        "Creek",
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubai Creek Harbour",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "Emaar’s waterfront district facing the Downtown skyline across the creek",
+        "es": "Emaar’s waterfront district facing the Downtown skyline across the creek"
+      }
+    },
+    {
+      "id": "area-dubai-marina",
+      "type": "area",
+      "name": {
+        "en": "Dubai Marina",
+        "es": "Marina de Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-marina",
+      "thumb": "/images/projects/marina-cove/marina-cove-1.webp",
+      "count": 3,
+      "aliases": [
+        "Marina",
+        "Marina de Dubái",
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubai Marina",
+        "Dubai",
+        "Dubái",
+        "Marina de Dubái"
+      ],
+      "blurb": {
+        "en": "Towers around a canal marina, next to JBR beach",
+        "es": "Towers around a canal marina, next to JBR beach"
+      }
+    },
+    {
+      "id": "area-dubai-palm",
+      "type": "area",
+      "name": {
+        "en": "Palm Jumeirah",
+        "es": "Palm Jumeirah"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-palm",
+      "thumb": "/images/projects/passo/passo-1.webp",
+      "count": 3,
+      "aliases": [
+        "Palm",
+        "The Palm",
+        "Palmera",
+        "Dubái"
+      ],
+      "keywords": [
+        "Palm Jumeirah",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "The palm-shaped island of beach homes, resorts and branded towers",
+        "es": "The palm-shaped island of beach homes, resorts and branded towers"
+      }
+    },
+    {
+      "id": "area-dubai-expo-city",
+      "type": "area",
+      "name": {
+        "en": "Expo City Dubai",
+        "es": "Expo City Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-expo-city",
+      "thumb": "/images/projects/terra-woods/terra-woods-1.webp",
+      "count": 3,
+      "aliases": [
+        "Expo City",
+        "Expo",
+        "Dubái"
+      ],
+      "keywords": [
+        "Expo City Dubai",
+        "Dubai",
+        "Dubái",
+        "Expo City Dubái"
+      ],
+      "blurb": {
+        "en": "The former Expo 2020 site, now a green city district near Al Maktoum Airport",
+        "es": "The former Expo 2020 site, now a green city district near Al Maktoum Airport"
+      }
+    },
+    {
+      "id": "area-dubai-dubailand",
+      "type": "area",
+      "name": {
+        "en": "Dubailand",
+        "es": "Dubailand"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-dubailand",
+      "thumb": "/images/projects/athlon/card.webp",
+      "count": 7,
+      "aliases": [
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubailand",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "Aldar’s new master communities off Emirates Road",
+        "es": "Aldar’s new master communities off Emirates Road"
+      }
+    },
+    {
+      "id": "area-dubai-islands",
+      "type": "area",
+      "name": {
+        "en": "Dubai Islands",
+        "es": "Dubai Islands"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai#area-dubai-islands",
+      "thumb": "/images/projects/shione-by-beyond/card.webp",
+      "count": 6,
+      "aliases": [
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubai Islands",
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "New beachfront islands off the Deira coast",
+        "es": "New beachfront islands off the Deira coast"
+      }
+    },
+    {
+      "id": "area-al-marjan-island",
+      "type": "area",
+      "name": {
+        "en": "Al Marjan Island",
+        "es": "Isla Al Marjan"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "url": "/projects.html?city=Ras%20Al%20Khaimah#area-al-marjan-island",
+      "thumb": "/images/projects/lunara-on-the-strand/card.webp",
+      "count": 1,
+      "aliases": [
+        "Al Marjan",
+        "Marjan",
+        "Isla Al Marjan",
+        "RAK",
+        "Ras al-Khaimah"
+      ],
+      "keywords": [
+        "Al Marjan Island",
+        "Ras Al Khaimah",
+        "Isla Al Marjan"
+      ],
+      "blurb": {
+        "en": "The Strand and Marjan Beach, with the first 583 homes now on sale",
+        "es": "The Strand and Marjan Beach, with the first 583 homes now on sale"
+      }
+    },
+    {
+      "id": "area-mina-al-arab",
+      "type": "area",
+      "name": {
+        "en": "Mina Al Arab",
+        "es": "Mina Al Arab"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "url": "/projects.html?city=Ras%20Al%20Khaimah#area-mina-al-arab",
+      "thumb": "/images/projects/nura/card.webp",
+      "count": 3,
+      "aliases": [
+        "RAK",
+        "Ras al-Khaimah"
+      ],
+      "keywords": [
+        "Mina Al Arab",
+        "Ras Al Khaimah"
+      ],
+      "blurb": {
+        "en": "Downtown Mina and the harbour on Raha Island",
+        "es": "Downtown Mina and the harbour on Raha Island"
+      }
+    },
+    {
+      "id": "area-al-hamra",
+      "type": "area",
+      "name": {
+        "en": "Al Hamra",
+        "es": "Al Hamra"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "url": "/projects.html?city=Ras%20Al%20Khaimah#area-al-hamra",
+      "thumb": "/images/projects/al-hamra-greens/card.webp",
+      "count": 2,
+      "aliases": [
+        "RAK",
+        "Ras al-Khaimah"
+      ],
+      "keywords": [
+        "Al Hamra",
+        "Ras Al Khaimah"
+      ],
+      "blurb": {
+        "en": "Golf, marina and RAK Central, inside Al Hamra Village",
+        "es": "Golf, marina and RAK Central, inside Al Hamra Village"
+      }
+    },
+    {
+      "id": "city-abu-dhabi",
+      "type": "area",
+      "name": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi",
+      "thumb": "",
+      "count": 42,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "All projects in Abu Dhabi",
+        "es": "Todos los proyectos en Abu Dabi"
+      }
+    },
+    {
+      "id": "city-sharjah",
+      "type": "area",
+      "name": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "city": {
+        "en": "Sharjah",
+        "es": "Sharjah"
+      },
+      "url": "/projects.html?city=Sharjah",
+      "thumb": "",
+      "count": 6,
+      "aliases": [],
+      "keywords": [
+        "Sharjah"
+      ],
+      "blurb": {
+        "en": "All projects in Sharjah",
+        "es": "Todos los proyectos en Sharjah"
+      }
+    },
+    {
+      "id": "city-dubai",
+      "type": "area",
+      "name": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "url": "/projects.html?city=Dubai",
+      "thumb": "",
+      "count": 34,
+      "aliases": [
+        "Dubái"
+      ],
+      "keywords": [
+        "Dubai",
+        "Dubái"
+      ],
+      "blurb": {
+        "en": "All projects in Dubai",
+        "es": "Todos los proyectos en Dubái"
+      }
+    },
+    {
+      "id": "city-ras-al-khaimah",
+      "type": "area",
+      "name": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "city": {
+        "en": "Ras Al Khaimah",
+        "es": "Ras Al Khaimah"
+      },
+      "url": "/projects.html?city=Ras%20Al%20Khaimah",
+      "thumb": "",
+      "count": 6,
+      "aliases": [
+        "RAK",
+        "Ras al-Khaimah"
+      ],
+      "keywords": [
+        "Ras Al Khaimah"
+      ],
+      "blurb": {
+        "en": "All projects in Ras Al Khaimah",
+        "es": "Todos los proyectos en Ras Al Khaimah"
+      }
+    },
+    {
+      "id": "home",
+      "type": "page",
+      "name": {
+        "en": "Home",
+        "es": "Inicio"
+      },
+      "url": "/",
+      "aliases": [
+        "JM Realtor",
+        "inicio",
+        "portada"
+      ],
+      "blurb": {
+        "en": "Off-plan property in the UAE",
+        "es": "Propiedades sobre plano en los EAU"
+      },
+      "keywords": []
+    },
+    {
+      "id": "projects",
+      "type": "page",
+      "name": {
+        "en": "Projects",
+        "es": "Proyectos"
+      },
+      "url": "/projects.html",
+      "aliases": [
+        "Off-plan",
+        "Sobre plano",
+        "portfolio",
+        "cartera"
+      ],
+      "blurb": {
+        "en": "All off-plan projects",
+        "es": "Todos los proyectos sobre plano"
+      },
+      "keywords": []
+    },
+    {
+      "id": "communities",
+      "type": "page",
+      "name": {
+        "en": "Communities",
+        "es": "Comunidades"
+      },
+      "url": "/communities.html",
+      "aliases": [
+        "areas",
+        "zonas",
+        "comunidad"
+      ],
+      "blurb": {
+        "en": "Areas and communities",
+        "es": "Zonas y comunidades"
+      },
+      "keywords": []
+    },
+    {
+      "id": "market-insights",
+      "type": "page",
+      "name": {
+        "en": "Market insights",
+        "es": "Mercado"
+      },
+      "url": "/market-insights.html",
+      "aliases": [
+        "DLD",
+        "ADREC",
+        "market",
+        "datos de mercado",
+        "estadísticas",
+        "Market data"
+      ],
+      "blurb": {
+        "en": "DLD and ADREC market data",
+        "es": "Datos de mercado de DLD y ADREC"
+      },
+      "keywords": []
+    },
+    {
+      "id": "tools",
+      "type": "page",
+      "name": {
+        "en": "Tools",
+        "es": "Herramientas"
+      },
+      "url": "/tools.html",
+      "aliases": [
+        "calculators",
+        "calculadoras",
+        "ROI",
+        "mortgage",
+        "hipoteca",
+        "payment plan",
+        "plan de pagos"
+      ],
+      "blurb": {
+        "en": "ROI, mortgage and payment-plan calculators",
+        "es": "Calculadoras de rentabilidad, hipoteca y plan de pagos"
+      },
+      "keywords": []
+    },
+    {
+      "id": "roi",
+      "type": "page",
+      "name": {
+        "en": "Investment and ROI calculator",
+        "es": "Calculadora de rentabilidad"
+      },
+      "url": "/tools.html#roi",
+      "aliases": [
+        "ROI",
+        "yield",
+        "rentabilidad"
+      ],
+      "blurb": {
+        "en": "Tools",
+        "es": "Herramientas"
+      },
+      "keywords": []
+    },
+    {
+      "id": "mortgage",
+      "type": "page",
+      "name": {
+        "en": "Mortgage calculator",
+        "es": "Calculadora de hipoteca"
+      },
+      "url": "/tools.html#mortgage",
+      "aliases": [
+        "mortgage",
+        "hipoteca",
+        "loan"
+      ],
+      "blurb": {
+        "en": "Tools",
+        "es": "Herramientas"
+      },
+      "keywords": []
+    },
+    {
+      "id": "golden-visa",
+      "type": "page",
+      "name": {
+        "en": "Golden Visa",
+        "es": "Golden Visa"
+      },
+      "url": "/tools.html#golden-visa",
+      "aliases": [
+        "visa dorada",
+        "visado golden",
+        "Golden Visa eligibility"
+      ],
+      "blurb": {
+        "en": "Eligibility checker",
+        "es": "Comprobador de elegibilidad"
+      },
+      "keywords": []
+    },
+    {
+      "id": "payment-plan",
+      "type": "page",
+      "name": {
+        "en": "Off-plan payment plan calculator",
+        "es": "Calculadora de plan de pagos"
+      },
+      "url": "/tools.html#payment-plan",
+      "aliases": [
+        "payment plan",
+        "plan de pagos"
+      ],
+      "blurb": {
+        "en": "Tools",
+        "es": "Herramientas"
+      },
+      "keywords": []
+    },
+    {
+      "id": "off-plan-guide",
+      "type": "page",
+      "name": {
+        "en": "Off-plan guide",
+        "es": "Guía sobre plano"
+      },
+      "url": "/#off-plan",
+      "aliases": [
+        "guía",
+        "how to buy",
+        "sobre plano"
+      ],
+      "blurb": {
+        "en": "How off-plan buying works",
+        "es": "Cómo funciona la compra sobre plano"
+      },
+      "keywords": []
+    },
+    {
+      "id": "about",
+      "type": "page",
+      "name": {
+        "en": "About",
+        "es": "Acerca de"
+      },
+      "url": "/#about",
+      "aliases": [
+        "Jesús",
+        "Jesus",
+        "JM Realtor",
+        "bio"
+      ],
+      "blurb": {
+        "en": "Jesús M. Hernandez",
+        "es": "Jesús M. Hernandez"
+      },
+      "keywords": []
+    },
+    {
+      "id": "why-invest",
+      "type": "page",
+      "name": {
+        "en": "Why invest in the UAE",
+        "es": "Por qué invertir en los EAU"
+      },
+      "url": "/#why",
+      "aliases": [
+        "why invest",
+        "por qué invertir",
+        "freehold",
+        "impuestos"
+      ],
+      "blurb": {
+        "en": "Reasons to invest",
+        "es": "Razones para invertir"
+      },
+      "keywords": []
+    },
+    {
+      "id": "seminar",
+      "type": "page",
+      "name": {
+        "en": "Seminar",
+        "es": "Seminario"
+      },
+      "url": "/seminar.html",
+      "aliases": [
+        "webinar",
+        "seminario",
+        "how to make wealth"
+      ],
+      "blurb": {
+        "en": "How to make wealth through UAE real estate",
+        "es": "Cómo generar patrimonio con el inmobiliario de los EAU"
+      },
+      "keywords": []
+    },
+    {
+      "id": "contact",
+      "type": "page",
+      "name": {
+        "en": "Contact",
+        "es": "Contacto"
+      },
+      "url": "/#enquiry",
+      "aliases": [
+        "book a meeting",
+        "reservar cita",
+        "WhatsApp",
+        "formulario"
+      ],
+      "blurb": {
+        "en": "Book a meeting or send an enquiry",
+        "es": "Reserva una cita o envía una consulta"
+      },
+      "keywords": []
+    },
+    {
+      "id": "community",
+      "type": "page",
+      "name": {
+        "en": "Community",
+        "es": "Comunidad"
+      },
+      "url": "/#comunidad",
+      "aliases": [
+        "comunidad",
+        "join",
+        "unirse"
+      ],
+      "blurb": {
+        "en": "Join the Spanish-speaking community",
+        "es": "Únete a la comunidad de habla hispana"
+      },
+      "keywords": []
+    }
+  ]
+}
