@@ -2212,39 +2212,6 @@
       ]
     },
     {
-      "id": "expo_city",
-      "type": "project",
-      "url": "/projects/expo_city.html",
-      "name": {
-        "en": "Yasmina Villas",
-        "es": "Yasmina Villas"
-      },
-      "developer": {
-        "en": "Expo City",
-        "es": "Expo City"
-      },
-      "area": {
-        "en": "Expo City Dubai",
-        "es": "Expo City Dubái"
-      },
-      "city": {
-        "en": "Dubai",
-        "es": "Dubái"
-      },
-      "thumb": "/img/opt/projects_html/expo_city/Yasmina-Gallery-1.webp",
-      "priceAed": 6100000.0,
-      "priceStyle": "million",
-      "priceOriginal": "From AED 6.1 million",
-      "priceUnit": "",
-      "aliases": [],
-      "keywords": [
-        "Expo City",
-        "Expo City Dubai",
-        "Dubai",
-        "Expo City · Expo City Dubai"
-      ]
-    },
-    {
       "id": "mangrove",
       "type": "project",
       "url": "/projects/mangrove.html",
@@ -2539,70 +2506,6 @@
         "Dubai Islands",
         "Dubai",
         "BEYOND Developments · SIORA, Island B"
-      ]
-    },
-    {
-      "id": "trillionaire",
-      "type": "project",
-      "url": "/projects/trillionaire.html",
-      "name": {
-        "en": "Trillionaire Residences",
-        "es": "Trillionaire Residences"
-      },
-      "developer": {
-        "en": "Binghatti",
-        "es": "Binghatti"
-      },
-      "area": {
-        "en": "Dubai",
-        "es": "Dubái"
-      },
-      "city": {
-        "en": "Dubai",
-        "es": "Dubái"
-      },
-      "thumb": "/img/opt/projects_html/trillionaires/Trillionaire-Residences-by-Binghatti-banner.webp",
-      "priceAed": null,
-      "priceStyle": null,
-      "priceOriginal": "Sold out",
-      "priceUnit": "",
-      "aliases": [],
-      "keywords": [
-        "Binghatti",
-        "Dubai",
-        "Binghatti · Business Bay"
-      ]
-    },
-    {
-      "id": "riverside",
-      "type": "project",
-      "url": "/projects/riverside.html",
-      "name": {
-        "en": "Riverside Crescent",
-        "es": "Riverside Crescent"
-      },
-      "developer": {
-        "en": "Sobha Realty",
-        "es": "Sobha Realty"
-      },
-      "area": {
-        "en": "Dubai",
-        "es": "Dubái"
-      },
-      "city": {
-        "en": "Dubai",
-        "es": "Dubái"
-      },
-      "thumb": "/img/opt/projects_html/riverside/Sobha-Gallery-2.webp",
-      "priceAed": null,
-      "priceStyle": null,
-      "priceOriginal": "AED 1.19M – 1.77M",
-      "priceUnit": "",
-      "aliases": [],
-      "keywords": [
-        "Sobha Realty",
-        "Dubai",
-        "Sobha · Sobha Hartland II"
       ]
     },
     {
@@ -3004,28 +2907,6 @@
       }
     },
     {
-      "id": "dev-binghatti",
-      "type": "developer",
-      "name": {
-        "en": "Binghatti",
-        "es": "Binghatti"
-      },
-      "url": "/projects.html?developer=Binghatti",
-      "thumb": "/img/developers/binghatti.svg",
-      "thumbKind": "logo",
-      "count": 3,
-      "aliases": [
-        "binghatti"
-      ],
-      "keywords": [
-        "Binghatti"
-      ],
-      "blurb": {
-        "en": "3 projects",
-        "es": "3 proyectos"
-      }
-    },
-    {
       "id": "dev-al-hamra",
       "type": "developer",
       "name": {
@@ -3069,19 +2950,21 @@
       }
     },
     {
-      "id": "dev-expo-city",
+      "id": "dev-binghatti",
       "type": "developer",
       "name": {
-        "en": "Expo City",
-        "es": "Expo City"
+        "en": "Binghatti",
+        "es": "Binghatti"
       },
-      "url": "/projects.html?developer=Expo%20City",
-      "thumb": "/img/developers/expo-city.png",
+      "url": "/projects.html?developer=Binghatti",
+      "thumb": "/img/developers/binghatti.svg",
       "thumbKind": "logo",
       "count": 2,
-      "aliases": [],
+      "aliases": [
+        "binghatti"
+      ],
       "keywords": [
-        "Expo City"
+        "Binghatti"
       ],
       "blurb": {
         "en": "2 projects",
@@ -3104,29 +2987,6 @@
       ],
       "keywords": [
         "Nakheel"
-      ],
-      "blurb": {
-        "en": "2 projects",
-        "es": "2 proyectos"
-      }
-    },
-    {
-      "id": "dev-sobha-realty",
-      "type": "developer",
-      "name": {
-        "en": "Sobha Realty",
-        "es": "Sobha Realty"
-      },
-      "url": "/projects.html?developer=Sobha%20Realty",
-      "thumb": "/img/developers/Sobha.svg",
-      "thumbKind": "logo",
-      "count": 2,
-      "aliases": [
-        "sobha",
-        "sobha realty"
-      ],
-      "keywords": [
-        "Sobha Realty"
       ],
       "blurb": {
         "en": "2 projects",
@@ -3303,6 +3163,26 @@
       }
     },
     {
+      "id": "dev-expo-city",
+      "type": "developer",
+      "name": {
+        "en": "Expo City",
+        "es": "Expo City"
+      },
+      "url": "/projects.html?developer=Expo%20City",
+      "thumb": "/img/developers/expo-city.png",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [],
+      "keywords": [
+        "Expo City"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
       "id": "dev-imkan",
       "type": "developer",
       "name": {
@@ -3396,6 +3276,29 @@
       "aliases": [],
       "keywords": [
         "Object 1"
+      ],
+      "blurb": {
+        "en": "1 project",
+        "es": "1 proyecto"
+      }
+    },
+    {
+      "id": "dev-sobha-realty",
+      "type": "developer",
+      "name": {
+        "en": "Sobha Realty",
+        "es": "Sobha Realty"
+      },
+      "url": "/projects.html?developer=Sobha%20Realty",
+      "thumb": "/img/developers/Sobha.svg",
+      "thumbKind": "logo",
+      "count": 1,
+      "aliases": [
+        "sobha",
+        "sobha realty"
+      ],
+      "keywords": [
+        "Sobha Realty"
       ],
       "blurb": {
         "en": "1 project",
@@ -3963,7 +3866,7 @@
       },
       "url": "/projects.html?city=Dubai#area-dubai-expo-city",
       "thumb": "/images/projects/terra-woods/terra-woods-1.webp",
-      "count": 3,
+      "count": 2,
       "aliases": [
         "Expo City",
         "Expo",
@@ -4182,7 +4085,7 @@
       },
       "url": "/projects.html?city=Dubai",
       "thumb": "",
-      "count": 34,
+      "count": 31,
       "aliases": [
         "Dubái"
       ],
