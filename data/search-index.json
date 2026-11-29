@@ -2,6 +2,39 @@
   "generated": "20261129-pub31",
   "items": [
     {
+      "id": "solea-residences",
+      "type": "project",
+      "url": "/projects/solea-residences.html",
+      "name": {
+        "en": "Solea Residences",
+        "es": "Solea Residences"
+      },
+      "developer": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "area": {
+        "en": "Saadiyat Island",
+        "es": "Isla Saadiyat"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/solea-residences/solea-residences-1.webp",
+      "priceAed": 1750000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 1.75 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf",
+        "Saadiyat Island",
+        "Abu Dhabi",
+        "Taraf · Saadiyat Lagoons"
+      ]
+    },
+    {
       "id": "the-row-saadiyat",
       "type": "project",
       "url": "/projects/the-row-saadiyat.html",
@@ -992,6 +1025,39 @@
       ]
     },
     {
+      "id": "w-residences-abu-dhabi",
+      "type": "project",
+      "url": "/projects/w-residences-abu-dhabi.html",
+      "name": {
+        "en": "W Residences Abu Dhabi",
+        "es": "W Residences Abu Dhabi"
+      },
+      "developer": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "area": {
+        "en": "Al Maryah Island",
+        "es": "Isla Al Maryah"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/w-residences-abu-dhabi/w-residences-abu-dhabi-1.webp",
+      "priceAed": 2200000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 2.2 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf",
+        "Al Maryah Island",
+        "Abu Dhabi",
+        "Taraf · Al Maryah Island · limited availability, ask JM"
+      ]
+    },
+    {
       "id": "address-residences-al-maryah",
       "type": "project",
       "url": "/projects/address-residences-al-maryah.html",
@@ -1055,6 +1121,72 @@
         "Al Maryah Island",
         "Abu Dhabi",
         "Emirates Developments · Next to The Galleria"
+      ]
+    },
+    {
+      "id": "fay-gardens",
+      "type": "project",
+      "url": "/projects/fay-gardens.html",
+      "name": {
+        "en": "Fay Gardens",
+        "es": "Fay Gardens"
+      },
+      "developer": {
+        "en": "Taraf with Masdar City",
+        "es": "Taraf with Masdar City"
+      },
+      "area": {
+        "en": "Masdar City",
+        "es": "Masdar City"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/fay-gardens/fay-gardens-1.webp",
+      "priceAed": 4500000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 4.5 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf with Masdar City",
+        "Masdar City",
+        "Abu Dhabi",
+        "Taraf with Masdar City · Fay Hills, Phase 1"
+      ]
+    },
+    {
+      "id": "fay-valley",
+      "type": "project",
+      "url": "/projects/fay-valley.html",
+      "name": {
+        "en": "Fay Valley",
+        "es": "Fay Valley"
+      },
+      "developer": {
+        "en": "Taraf with Masdar City",
+        "es": "Taraf with Masdar City"
+      },
+      "area": {
+        "en": "Masdar City",
+        "es": "Masdar City"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "thumb": "/images/projects/fay-valley/fay-valley-1.webp",
+      "priceAed": 3270000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 3.27 million",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf with Masdar City",
+        "Masdar City",
+        "Abu Dhabi",
+        "Taraf with Masdar City · Fay Hills"
       ]
     },
     {
@@ -1583,6 +1715,39 @@
         "Ajmal Makan City",
         "Sharjah",
         "Ajmal Makan · Ajmal Makan City"
+      ]
+    },
+    {
+      "id": "cello",
+      "type": "project",
+      "url": "/projects/cello.html",
+      "name": {
+        "en": "Cello",
+        "es": "Cello"
+      },
+      "developer": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "area": {
+        "en": "JVC",
+        "es": "JVC"
+      },
+      "city": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "thumb": "/images/projects/cello/cello-1.webp",
+      "priceAed": 588000.0,
+      "priceStyle": "million",
+      "priceOriginal": "From AED 588,000",
+      "priceUnit": "",
+      "aliases": [],
+      "keywords": [
+        "Taraf",
+        "JVC",
+        "Dubai",
+        "Taraf · Jumeirah Village Circle"
       ]
     },
     {
@@ -2907,6 +3072,28 @@
       }
     },
     {
+      "id": "dev-taraf",
+      "type": "developer",
+      "name": {
+        "en": "Taraf",
+        "es": "Taraf"
+      },
+      "url": "/projects.html?developer=Taraf",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 4,
+      "aliases": [
+        "taraf"
+      ],
+      "keywords": [
+        "Taraf"
+      ],
+      "blurb": {
+        "en": "4 projects",
+        "es": "4 proyectos"
+      }
+    },
+    {
       "id": "dev-al-hamra",
       "type": "developer",
       "name": {
@@ -2987,6 +3174,26 @@
       ],
       "keywords": [
         "Nakheel"
+      ],
+      "blurb": {
+        "en": "2 projects",
+        "es": "2 proyectos"
+      }
+    },
+    {
+      "id": "dev-taraf-with-masdar-city",
+      "type": "developer",
+      "name": {
+        "en": "Taraf with Masdar City",
+        "es": "Taraf with Masdar City"
+      },
+      "url": "/projects.html?developer=Taraf%20with%20Masdar%20City",
+      "thumb": "",
+      "thumbKind": "",
+      "count": 2,
+      "aliases": [],
+      "keywords": [
+        "Taraf with Masdar City"
       ],
       "blurb": {
         "en": "2 projects",
@@ -3306,28 +3513,6 @@
       }
     },
     {
-      "id": "dev-taraf",
-      "type": "developer",
-      "name": {
-        "en": "Taraf",
-        "es": "Taraf"
-      },
-      "url": "/projects.html?developer=Taraf",
-      "thumb": "",
-      "thumbKind": "",
-      "count": 1,
-      "aliases": [
-        "taraf"
-      ],
-      "keywords": [
-        "Taraf"
-      ],
-      "blurb": {
-        "en": "1 project",
-        "es": "1 proyecto"
-      }
-    },
-    {
       "id": "dev-zimaya",
       "type": "developer",
       "name": {
@@ -3360,7 +3545,7 @@
       },
       "url": "/projects.html?city=Abu%20Dhabi#area-saadiyat-island",
       "thumb": "/images/projects/sei-saadiyat/card.webp",
-      "count": 14,
+      "count": 15,
       "aliases": [
         "Saadiyat",
         "Isla Saadiyat",
@@ -3456,7 +3641,7 @@
       },
       "url": "/projects.html?city=Abu%20Dhabi#area-al-maryah-island",
       "thumb": "/images/projects/jumeirah-residences-al-maryah/card.webp",
-      "count": 2,
+      "count": 3,
       "aliases": [
         "Al Maryah",
         "Maryah",
@@ -3473,6 +3658,34 @@
       "blurb": {
         "en": "The financial district, with branded towers by the water",
         "es": "The financial district, with branded towers by the water"
+      }
+    },
+    {
+      "id": "area-masdar-city",
+      "type": "area",
+      "name": {
+        "en": "Masdar City",
+        "es": "Masdar City"
+      },
+      "city": {
+        "en": "Abu Dhabi",
+        "es": "Abu Dabi"
+      },
+      "url": "/projects.html?city=Abu%20Dhabi#area-masdar-city",
+      "thumb": "/images/projects/fay-gardens/card.webp",
+      "count": 2,
+      "aliases": [
+        "Abu Dabi",
+        "AD"
+      ],
+      "keywords": [
+        "Masdar City",
+        "Abu Dhabi",
+        "Abu Dabi"
+      ],
+      "blurb": {
+        "en": "A planned green district near the airport, with villas and townhouses",
+        "es": "A planned green district near the airport, with villas and townhouses"
       }
     },
     {
@@ -3687,7 +3900,7 @@
       },
       "url": "/projects.html?city=Dubai#area-dubai-jvc",
       "thumb": "/images/projects/sky-level-1/sky-level-1-1.webp",
-      "count": 4,
+      "count": 5,
       "aliases": [
         "Jumeirah Village Circle",
         "Jumeirah Village",
@@ -4035,7 +4248,7 @@
       },
       "url": "/projects.html?city=Abu%20Dhabi",
       "thumb": "",
-      "count": 42,
+      "count": 46,
       "aliases": [
         "Abu Dabi",
         "AD"
@@ -4085,7 +4298,7 @@
       },
       "url": "/projects.html?city=Dubai",
       "thumb": "",
-      "count": 31,
+      "count": 32,
       "aliases": [
         "Dubái"
       ],

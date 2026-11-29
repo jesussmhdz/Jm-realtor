@@ -1040,3 +1040,53 @@ Project: JW Marriott Residences Yas Island (Taraf)
 - `jw-marriott-residences-yas-island-5.webp` (1280x768) — Images: official renders from Taraf, Nov 2026. Source file: taraf_batach_04
 - `jw-marriott-residences-yas-island-6.webp` (1280x800) — Images: official renders from Taraf, Nov 2026. Source file: TM1678_VP06_Interior_Living_rev08
 
+## cello
+Project: Cello (Taraf)
+
+- `cello-1.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `cello-2.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `cello-3.webp` (1600x1027) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `cello-4.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `cello-5.webp` (1600x900) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `cello-6.webp` (1600x889) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+
+## w-residences-abu-dhabi
+Project: W Residences Abu Dhabi (Taraf)
+
+- `w-residences-abu-dhabi-1.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `w-residences-abu-dhabi-2.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `w-residences-abu-dhabi-3.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `w-residences-abu-dhabi-4.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `w-residences-abu-dhabi-5.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `w-residences-abu-dhabi-6.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+
+## solea-residences
+Project: Solea Residences (Taraf)
+
+- `solea-residences-1.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `solea-residences-2.webp` (1600x889) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `solea-residences-3.webp` (1600x900) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `solea-residences-4.webp` (1600x1132) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `solea-residences-5.webp` (1600x1131) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `solea-residences-6.webp` (1600x1034) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+
+## fay-gardens
+Project: Fay Gardens (Taraf)
+
+- `fay-gardens-1.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-gardens-2.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-gardens-3.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-gardens-4.webp` (1600x1066) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-gardens-5.webp` (1600x1066) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-gardens-6.webp` (1600x900) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+
+## fay-valley
+Project: Fay Valley (Taraf)
+
+- `fay-valley-1.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-valley-2.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-valley-3.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-valley-4.webp` (1600x1067) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-valley-5.webp` (1600x1000) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+- `fay-valley-6.webp` (1600x900) — official renders from Taraf’s developer pack (Google Drive, Nov 2026), optimised to web size
+
