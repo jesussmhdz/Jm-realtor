@@ -74,7 +74,56 @@
     }
   },
   "investDubai": {
-    "title": "¿Por qué invertir en Dubai?",
+    "title": "¿Por qué invertir en los EAU?",
+    "data": {
+      "dubaiTitle": "Datos de mercado de Dubai",
+      "dubaiIntro": "Cifras oficiales del Dubai Land Department (DLD). Describen transacciones registradas en el pasado. No son una previsión ni una promesa de rentabilidad.",
+      "d25Head": "Dubai, año completo 2025",
+      "d25Src": "Fuente: DLD, Dubai Real Estate Market Annual Data Review 2025 (publicado el 12 de octubre de 2026). DLD publica los precios por m² (AED 20.666/m²); los valores por sq ft son nuestra conversión.",
+      "dNovHead": "Dubai, 1–28 de noviembre de 2026",
+      "dNovSrc": "Fuente: DLD, datos abiertos de ventas registradas del 1 al 28 de noviembre de 2026, datos a 29 nov 2026. El precio mediano usa ventas de apartamentos y villas con superficie registrada.",
+      "dubaiMore": "Ver todos los datos de Dubai en Market insights",
+      "adTitle": "Datos de mercado de Abu Dabi",
+      "adIntro": "Cifras oficiales del Abu Dhabi Real Estate Centre (ADREC). Los compradores extranjeros pueden ser propietarios en las zonas de inversión designadas de Abu Dabi. Las cifras describen transacciones registradas en el pasado. No son una previsión ni una promesa de rentabilidad.",
+      "adHead": "Abu Dabi, enero–septiembre de 2026",
+      "adDistHead": "Distritos con mayor valor de transacciones, ene–sep 2026",
+      "adDistCol": "Distrito",
+      "adDistVal": "Valor de transacciones",
+      "adSrc": "Fuente: ADREC, enero–septiembre de 2026 (informe de transacciones de nueve meses del 7 de noviembre de 2026, datos a 30 de septiembre de 2026). El informe no da la proporción de sobre plano ni el precio por sq ft, por lo que no se muestran.",
+      "adMore": "Ver todos los datos de Abu Dabi en Market insights",
+      "d25txL": "Transacciones registradas",
+      "d25txV": "270.328",
+      "d25txN": "Un 20% más que en 2024",
+      "d25valL": "Valor de las transacciones",
+      "d25valN": "Un 20% más que en 2024",
+      "d25offL": "Proporción de sobre plano en la actividad inversora",
+      "d25offV": "63,3%",
+      "d25offN": "61,0% en 2024",
+      "d25invL": "Inversores únicos",
+      "d25invV": "193.100",
+      "d25invN": "156.149 en 2024",
+      "d25pxL": "Precio medio de vivienda residencial",
+      "d25pxN": "DLD: los indicadores de precios siguieron subiendo en las principales categorías",
+      "dNsalesL": "Ventas registradas",
+      "dNsalesV": "10.031",
+      "dNvalL": "Valor de las ventas",
+      "dNpxL": "Precio mediano, apartamentos y villas",
+      "dNoffL": "Proporción de sobre plano en las ventas",
+      "dNoffV": "57%",
+      "adAllL": "Todas las transacciones",
+      "adAllN": "38.483 transacciones. Valor un 76,1% más y volumen un 32,8% más que en ene–sep 2025",
+      "adSalesL": "Ventas",
+      "adSalesN": "23.749 ventas. Valor un 105% más y volumen un 49,2% más",
+      "adMortL": "Hipotecas",
+      "adMortN": "14.390 transacciones. Valor un 30,2% más",
+      "adForL": "Inversión extranjera en zonas de inversión",
+      "adForN": "Un 131% más que en ene–sep 2025. El 81% del valor de inversión en esas zonas",
+      "adNrL": "Inversión de personas no residentes",
+      "adNrN": "De 121 nacionalidades. Más del doble que la cifra de todo 2025",
+      "adProjL": "Nuevos proyectos de desarrollo registrados",
+      "adProjV": "54",
+      "adProjN": "3.677 licencias emitidas a profesionales inmobiliarios"
+    },
     "intro": "Razones tranquilas y objetivas por las que los EAU atraen a inversores inmobiliarios internacionales. Jesús las analiza según tus objetivos y tu riesgo, con datos oficiales de DLD y ADREC, y nada de esto es una promesa de rentabilidad.",
     "safety": {
       "title": "Seguridad:",
@@ -82,7 +131,7 @@
     },
     "zeroTaxes": {
       "title": "Cero impuestos:",
-      "description": "Sin impuesto sobre la renta personal, sin impuesto sobre las plusvalías, sin impuestos sobre los ingresos por alquiler y sin impuesto anual sobre la propiedad. Al comprar se paga una única tasa de registro de DLD."
+      "description": "Sin impuesto sobre la renta personal, sin impuesto sobre las plusvalías, sin impuestos sobre los ingresos por alquiler y sin impuesto anual sobre la propiedad. Al comprar se paga una única tasa de registro (DLD en Dubai, ADREC en Abu Dabi)."
     },
     "freeholdOwnership": {
       "title": "Propiedad en pleno dominio:",
@@ -114,15 +163,15 @@
     },
     "regulatedMarket": {
       "title": "Mercado regulado:",
-      "description": "Las cuentas de garantía (escrow) custodian los pagos de los compradores sobre plano, y DLD y RERA regulan el mercado y protegen a los compradores."
+      "description": "Las cuentas de garantía (escrow) custodian los pagos de los compradores sobre plano. DLD y RERA en Dubai y ADREC en Abu Dabi regulan el mercado y protegen a los compradores."
     },
     "marketDepth": {
       "title": "Mercado activo:",
-      "description": "El mercado inmobiliario de Dubai es amplio y activo, y DLD publica abiertamente sus datos de transacciones. La comunidad y la propiedad que elijas siguen siendo decisivas."
+      "description": "Los mercados inmobiliarios de Dubai y Abu Dabi son amplios y activos, y DLD y ADREC publican abiertamente sus datos de transacciones. La comunidad y la propiedad que elijas siguen siendo decisivas."
     },
     "growth": {
       "title": "Crecimiento:",
-      "description": "La población crece cada año, y el Plan Maestro Urbano Dubai 2040 orienta el desarrollo de la ciudad a largo plazo."
+      "description": "La población crece cada año, y planes a largo plazo como el Plan Maestro Urbano Dubai 2040 orientan el desarrollo de las ciudades."
     },
     "diversifiedEconomy": {
       "title": "Economía diversificada:",
@@ -138,7 +187,7 @@
     },
     "connectivity": {
       "title": "Conectividad:",
-      "description": "A pocas horas de Europa, Asia y África, con uno de los aeropuertos internacionales más concurridos del mundo."
+      "description": "A pocas horas de Europa, Asia y África, con Dubai International entre los aeropuertos internacionales más concurridos del mundo."
     },
     "openEconomicSystem": {
       "title": "Sistema económico abierto:",
@@ -146,7 +195,7 @@
     },
     "communalHarmony": {
       "title": "Armonía social:",
-      "description": "Con más de 200 nacionalidades, Dubai es un modelo de inclusión y diversidad."
+      "description": "Con más de 200 nacionalidades, los EAU son un modelo de inclusión y diversidad."
     },
     "remoteInvestment": {
       "title": "Inversión remota:",

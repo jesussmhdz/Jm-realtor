@@ -74,7 +74,56 @@
     }
   },
   "investDubai": {
-    "title": "Why Invest in Dubai?",
+    "title": "Why Invest in the UAE?",
+    "data": {
+      "dubaiTitle": "Dubai market data",
+      "dubaiIntro": "Official figures from the Dubai Land Department (DLD). They describe registered transactions in the past. They are not a forecast or a promise of returns.",
+      "d25Head": "Dubai, full year 2025",
+      "d25Src": "Source: DLD, Dubai Real Estate Market Annual Data Review 2025 (published 12 October 2026). DLD reports prices per sq m (AED 20,666/m²); sq ft values are our conversion.",
+      "dNovHead": "Dubai, 1–28 November 2026",
+      "dNovSrc": "Source: DLD, open data on sales registered 1–28 November 2026, data as of 29 Nov 2026. Median price uses apartment and villa sales with a recorded size.",
+      "dubaiMore": "See the full Dubai data in Market insights",
+      "adTitle": "Abu Dhabi market data",
+      "adIntro": "Official figures from the Abu Dhabi Real Estate Centre (ADREC). Foreign buyers can own property in Abu Dhabi’s designated investment zones. The figures describe registered transactions in the past. They are not a forecast or a promise of returns.",
+      "adHead": "Abu Dhabi, January–September 2026",
+      "adDistHead": "Districts with the highest transaction value, Jan–Sep 2026",
+      "adDistCol": "District",
+      "adDistVal": "Transaction value",
+      "adSrc": "Source: ADREC, January–September 2026 (nine-month transaction release of 7 November 2026, data as of 30 September 2026). The release gives no off-plan share and no price per sq ft, so none is shown.",
+      "adMore": "See the full Abu Dhabi data in Market insights",
+      "d25txL": "Registered transactions",
+      "d25txV": "270,328",
+      "d25txN": "Up 20% on 2024",
+      "d25valL": "Transaction value",
+      "d25valN": "Up 20% on 2024",
+      "d25offL": "Off-plan share of investment activity",
+      "d25offV": "63.3%",
+      "d25offN": "61.0% in 2024",
+      "d25invL": "Unique investors",
+      "d25invV": "193,100",
+      "d25invN": "156,149 in 2024",
+      "d25pxL": "Average residential unit price",
+      "d25pxN": "DLD: price indicators continued to rise across major categories",
+      "dNsalesL": "Registered sales",
+      "dNsalesV": "10,031",
+      "dNvalL": "Sales value",
+      "dNpxL": "Median price, apartments and villas",
+      "dNoffL": "Off-plan share of sales",
+      "dNoffV": "57%",
+      "adAllL": "All transactions",
+      "adAllN": "38,483 transactions. Value up 76.1% and volume up 32.8% on Jan–Sep 2025",
+      "adSalesL": "Sales",
+      "adSalesN": "23,749 sales. Value up 105% and volume up 49.2%",
+      "adMortL": "Mortgages",
+      "adMortN": "14,390 transactions. Value up 30.2%",
+      "adForL": "Foreign investment in investment zones",
+      "adForN": "Up 131% on Jan–Sep 2025. 81% of investment value in those zones",
+      "adNrL": "Investment by non-resident individuals",
+      "adNrN": "From 121 nationalities. More than double the full-year 2025 figure",
+      "adProjL": "New development projects registered",
+      "adProjV": "54",
+      "adProjN": "3,677 licences issued to real estate professionals"
+    },
     "intro": "Calm, factual reasons the UAE attracts international property investors. Jesús analyses each one against your own goals and risk, using official DLD and ADREC data, and none of it is a promise of returns.",
     "safety": {
       "title": "Safety:",
@@ -82,7 +131,7 @@
     },
     "zeroTaxes": {
       "title": "Zero taxes:",
-      "description": "No personal income tax, no capital gains tax, no tax on rental income and no annual property tax. A one-time DLD registration fee applies when you buy."
+      "description": "No personal income tax, no capital gains tax, no tax on rental income and no annual property tax. A one-time registration fee applies when you buy (DLD in Dubai, ADREC in Abu Dhabi)."
     },
     "freeholdOwnership": {
       "title": "Freehold ownership:",
@@ -114,15 +163,15 @@
     },
     "regulatedMarket": {
       "title": "Regulated market:",
-      "description": "Escrow accounts hold buyers’ off-plan payments, and DLD and RERA regulate the market and protect buyers."
+      "description": "Escrow accounts hold buyers’ off-plan payments. DLD and RERA in Dubai and ADREC in Abu Dhabi regulate the market and protect buyers."
     },
     "marketDepth": {
       "title": "Active market:",
-      "description": "Dubai’s property market is deep and active, and DLD publishes its transaction data openly. The community and the property you choose still matter."
+      "description": "The property markets of Dubai and Abu Dhabi are deep and active, and DLD and ADREC publish their transaction data openly. The community and the property you choose still matter."
     },
     "growth": {
       "title": "Growth:",
-      "description": "The population grows every year, and the Dubai 2040 Urban Master Plan guides the city’s long-term development."
+      "description": "The population grows every year, and long-term plans such as the Dubai 2040 Urban Master Plan guide the development of the cities."
     },
     "diversifiedEconomy": {
       "title": "Diversified economy:",
@@ -138,7 +187,7 @@
     },
     "connectivity": {
       "title": "Connectivity:",
-      "description": "A few hours from Europe, Asia and Africa, with one of the world’s busiest international airports."
+      "description": "A few hours from Europe, Asia and Africa, with Dubai International among the world’s busiest international airports."
     },
     "openEconomicSystem": {
       "title": "Open economic system:",
@@ -146,7 +195,7 @@
     },
     "communalHarmony": {
       "title": "Communal harmony:",
-      "description": "Home to over 200 nationalities, Dubai is a model of inclusion and diversity."
+      "description": "Home to over 200 nationalities, the UAE is a model of inclusion and diversity."
     },
     "remoteInvestment": {
       "title": "Remote investment:",
