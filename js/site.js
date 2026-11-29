@@ -104,10 +104,11 @@
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
     var node;
     while ((node = walker.nextNode())) {
-      if (!node.parentElement || node.parentElement.closest("script, style")) continue;
+      if (!node.parentElement || node.parentElement.closest("script, style, .community-form, [data-lang-lock='es']")) continue;
       textOriginals.push([node, node.nodeValue]);
     }
     document.querySelectorAll("[aria-label], [alt], [title], [placeholder]").forEach(function (el) {
+      if (el.closest(".community-form, [data-lang-lock='es']")) return;
       ["aria-label", "alt", "title", "placeholder"].forEach(function (name) {
         if (el.hasAttribute(name)) attrOriginals.push([el, name, el.getAttribute(name)]);
       });
@@ -168,7 +169,7 @@
     textOriginals.forEach(function (pair) {
       var node = pair[0];
       var original = pair[1];
-      if (node.parentElement && node.parentElement.closest("[data-i18n]")) return;
+      if (node.parentElement && node.parentElement.closest("[data-i18n], .community-form, [data-lang-lock='es']")) return;
       var next = phrases ? translateString(original) : null;
       node.nodeValue = next == null ? original : original.replace(original.trim(), next);
     });
@@ -437,8 +438,15 @@
   }
 
   function whatsappLeadUrl(data) {
-    var es = currentLang() === "es";
-    return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(leadSummaryLines(data, es).join("\n"));
+    var es;
+    if (isCommunityLead(data)) es = true;
+    else if (data && (data.reply_lang === "es" || data.reply_lang === "Español")) es = true;
+    else if (data && (data.reply_lang === "en" || data.reply_lang === "English")) es = false;
+    else es = currentLang() === "es";
+    var lines = leadSummaryLines(data, es);
+    if (isCommunityLead(data)) lines.push("Idioma: Español");
+    else if (data && data.language) lines.push(data.language);
+    return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
   }
 
   function emailJsPayload(lead) {
@@ -778,7 +786,8 @@
       var min = opt.getAttribute("data-aed-min");
       var max = opt.getAttribute("data-aed-max");
       var aed = opt.getAttribute("data-aed");
-      opt.textContent = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aed ? parseFloat(aed) : null, currency, lang);
+      var optLang = opt.closest(".community-form, [data-lang-lock='es']") ? "es" : lang;
+      opt.textContent = fx.formatBudget(kind, min ? parseFloat(min) : null, max ? parseFloat(max) : null, aed ? parseFloat(aed) : null, currency, optLang);
     });
 
     document.querySelectorAll("input[name=income][data-income]").forEach(function (input) {
@@ -950,6 +959,16 @@
       payload.source = "Comunidad inversores hispanos";
       payload.timeline = data.get("timeline") || "";
       payload.subject = "Solicitud comunidad inversores hispanos — " + payload.from_name;
+      payload.reply_lang = "es";
+      payload.reply_lang_label = "Español";
+      payload.language = "Idioma: Español";
+      payload.idioma = "Español";
+    } else {
+      var rl = (data.get("reply_lang") || "").toLowerCase();
+      if (rl !== "es") rl = "en";
+      payload.reply_lang = rl;
+      payload.reply_lang_label = rl === "es" ? "Español" : "English";
+      payload.language = rl === "es" ? "Idioma de respuesta: Español" : "Reply language: English";
     }
     return payload;
   }
@@ -965,7 +984,7 @@
       if (isCommunity) {
         submit.classList.remove("btn-wa");
         submit.classList.add("btn-gold");
-        submit.textContent = formLabel("Request access by email");
+        submit.textContent = "Solicitar acceso por correo";
       } else {
         submit.textContent = formLabel("Send by email");
       }
@@ -973,8 +992,38 @@
       waBtn.type = "button";
       waBtn.className = "btn btn-wa";
       waBtn.setAttribute("data-wa-send", "true");
-      waBtn.textContent = isCommunity ? formLabel("Request access by WhatsApp") : formLabel("Send by WhatsApp");
+      waBtn.textContent = isCommunity ? "Solicitar acceso por WhatsApp" : formLabel("Send by WhatsApp");
       row.appendChild(waBtn);
+    }
+    if (isCommunity) {
+      form.setAttribute("data-lang-lock", "es");
+      var suc = form.querySelector(".form-success p");
+      if (suc) suc.textContent = "Gracias, revisaremos tu solicitud y te enviaremos el acceso por email/WhatsApp pronto.";
+      var note = form.querySelector(".form-note");
+      if (note) note.textContent = "Tu solicitud se envía por correo a Jesús. El acceso no es automático.";
+    } else if (!form.querySelector("[name=reply_lang]")) {
+      var field = document.createElement("fieldset");
+      field.className = "reply-lang";
+      var legend = document.createElement("legend");
+      legend.textContent = formLabel("Which language should we reply in?");
+      field.appendChild(legend);
+      var def = currentLang() === "es" ? "es" : "en";
+      [["en", "English"], ["es", "Español"]].forEach(function (pair) {
+        var lab = document.createElement("label");
+        lab.className = "choice";
+        var inp = document.createElement("input");
+        inp.type = "radio";
+        inp.name = "reply_lang";
+        inp.value = pair[0];
+        if (pair[0] === def) inp.checked = true;
+        inp.required = true;
+        lab.appendChild(inp);
+        lab.appendChild(document.createTextNode(" " + pair[1]));
+        field.appendChild(lab);
+      });
+      var sendRow = form.querySelector(".form-send-row");
+      if (sendRow) form.insertBefore(field, sendRow);
+      else form.appendChild(field);
     }
     var success = form.querySelector(".form-success");
     if (success && !success.querySelector("[data-wa-continue]")) {
@@ -982,7 +1031,7 @@
       cont.className = "btn btn-wa";
       cont.setAttribute("data-wa-continue", "");
       cont.href = "https://wa.me/" + WHATSAPP_NUMBER;
-      cont.textContent = formLabel("Continue on WhatsApp");
+      cont.textContent = isCommunity ? "Seguir por WhatsApp" : formLabel("Continue on WhatsApp");
       success.appendChild(cont);
     }
     var error = form.querySelector(".form-error");
@@ -992,7 +1041,7 @@
       fallback.setAttribute("data-wa-fallback", "");
       fallback.hidden = true;
       fallback.href = "https://wa.me/" + WHATSAPP_NUMBER;
-      fallback.textContent = formLabel("Send by WhatsApp");
+      fallback.textContent = isCommunity ? "Enviar por WhatsApp" : formLabel("Send by WhatsApp");
       error.insertAdjacentElement("afterend", fallback);
     }
   }
@@ -1032,15 +1081,19 @@
     }
     form.reset();
     if (form.classList.contains("community-form")) form.classList.add("is-sent");
+    var defLang = form.querySelector("[name=reply_lang][value='" + (currentLang() === "es" ? "es" : "en") + "']");
+    if (defLang) defLang.checked = true;
   }
 
   function showLeadError(form, payload) {
     var error = form.querySelector(".form-error");
     var fallback = form.querySelector("[data-wa-fallback]");
-    var fail = "The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.";
+    var fail = form.classList.contains("community-form")
+      ? "No se pudo enviar el correo. Puedes enviar los mismos datos por WhatsApp o llamar al +971 52 625 9218."
+      : "The email could not be sent. You can send the same details by WhatsApp, or call +971 52 625 9218.";
     if (error) {
       error.hidden = false;
-      error.textContent = formLabel(fail);
+      error.textContent = form.classList.contains("community-form") ? fail : formLabel(fail);
     }
     if (fallback) {
       fallback.href = whatsappLeadUrl(payload);
@@ -1377,21 +1430,5 @@
     window.addEventListener("resize", placeFloat);
   }
 
-  document.querySelectorAll("[data-share]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var url = button.getAttribute("data-share") || location.href;
-      var title = document.title;
-      if (navigator.share) {
-        navigator.share({ title: title, url: url }).catch(function () {});
-        return;
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () {
-          var previous = button.textContent;
-          button.textContent = translateString("Link copied") || "Link copied";
-          setTimeout(function () { button.textContent = previous; }, 1600);
-        });
-      }
-    });
-  });
+  // Share buttons are handled by /js/share.js (language first, then platforms).
 })();
