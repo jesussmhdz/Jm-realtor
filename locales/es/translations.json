@@ -84,9 +84,17 @@
       "title": "Cero impuestos:",
       "description": "Sin impuesto sobre la renta personal, sin impuesto sobre las plusvalías, sin impuestos sobre los ingresos por alquiler y sin impuesto anual sobre la propiedad. Al comprar se paga una única tasa de registro de DLD."
     },
+    "freeholdOwnership": {
+      "title": "Propiedad en pleno dominio:",
+      "description": "Los compradores extranjeros pueden ser propietarios de pleno derecho (freehold) en zonas designadas."
+    },
     "rentalReturns": {
       "title": "Rentabilidad por alquiler:",
       "description": "La rentabilidad por alquiler en Dubai está entre las más altas de las grandes ciudades del mundo. Depende de la zona, de la propiedad y del mercado, y nunca está garantizada."
+    },
+    "tenantDemand": {
+      "title": "Demanda de alquiler:",
+      "description": "Una amplia población expatriada y un flujo constante de visitantes mantienen activa la demanda de viviendas en alquiler."
     },
     "offPlan": {
       "title": "Sobre plano:",
@@ -100,13 +108,33 @@
       "title": "Moneda estable:",
       "description": "El dírham está vinculado al dólar estadounidense desde 1997, a 3,6725 dírhams por dólar."
     },
+    "capitalFlow": {
+      "title": "Libre movimiento de capital:",
+      "description": "No hay restricciones para mover capital y beneficios dentro y fuera de los EAU."
+    },
     "regulatedMarket": {
       "title": "Mercado regulado:",
       "description": "Las cuentas de garantía (escrow) custodian los pagos de los compradores sobre plano, y DLD y RERA regulan el mercado y protegen a los compradores."
     },
+    "marketDepth": {
+      "title": "Mercado activo:",
+      "description": "El mercado inmobiliario de Dubai es amplio y activo, y DLD publica abiertamente sus datos de transacciones. La comunidad y la propiedad que elijas siguen siendo decisivas."
+    },
     "growth": {
       "title": "Crecimiento:",
       "description": "La población crece cada año, y el Plan Maestro Urbano Dubai 2040 orienta el desarrollo de la ciudad a largo plazo."
+    },
+    "diversifiedEconomy": {
+      "title": "Economía diversificada:",
+      "description": "El turismo, las finanzas, la tecnología, el comercio y la logística sostienen la economía más allá del petróleo."
+    },
+    "qualityOfLife": {
+      "title": "Calidad de vida:",
+      "description": "Una infraestructura moderna, sanidad, colegios internacionales, playas y ocio hacen que las ciudades sean atractivas para vivir."
+    },
+    "wideChoice": {
+      "title": "Gran variedad:",
+      "description": "Apartamentos, villas y viviendas sobre plano en muchas comunidades y rangos de precio se adaptan a distintos presupuestos y plazos de inversión."
     },
     "connectivity": {
       "title": "Conectividad:",
