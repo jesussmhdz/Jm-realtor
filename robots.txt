@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://jm-realtor.com/sitemap.xml
+Sitemap: https://www.jm-realtor.com/sitemap.xml
