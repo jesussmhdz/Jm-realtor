@@ -1427,5 +1427,28 @@
     window.addEventListener("resize", placeFloat);
   }
 
+  // Move currency and area-unit pills into the hamburger menu on narrow screens
+  // so the header (logo + search + EN/ES + theme + menu) stays within the viewport.
+  function placeHeaderFx() {
+    var fx = document.querySelector(".header-fx");
+    var slot = document.querySelector("[data-nav-fx]");
+    var tools = document.querySelector(".header-tools");
+    if (!fx || !slot || !tools) return;
+    var compact = window.matchMedia("(max-width: 640px)").matches;
+    if (compact) {
+      if (fx.parentNode !== slot) slot.appendChild(fx);
+    } else if (fx.parentNode !== tools) {
+      var theme = tools.querySelector(".theme-toggle");
+      if (theme) tools.insertBefore(fx, theme);
+      else tools.appendChild(fx);
+    }
+  }
+  placeHeaderFx();
+  if (window.matchMedia) {
+    var fxMq = window.matchMedia("(max-width: 640px)");
+    if (fxMq.addEventListener) fxMq.addEventListener("change", placeHeaderFx);
+    else if (fxMq.addListener) fxMq.addListener(placeHeaderFx);
+  }
+
   // Share buttons are handled by /js/share.js (language first, then platforms).
 })();
