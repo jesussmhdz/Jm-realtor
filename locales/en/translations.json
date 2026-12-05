@@ -12,13 +12,14 @@
     "seminar": "Seminar",
     "whatsapp": "WhatsApp",
     "book": "Book a meeting",
-    "community": "Community",
+    "community": "Investor Community",
     "dubai": "Dubai",
     "rak": "RAK",
     "offplanMain": "Off-plan",
     "communities": "Communities",
     "insights": "Market insights",
-    "tools": "Tools"
+    "tools": "Tools",
+    "communityLang": "(Spanish-speaking)"
   },
   "hero": {
     "title": "Find Your Dream Property in Dubai",
@@ -71,6 +72,12 @@
       "item1": "Risk analysis",
       "item2": "Return projections, such as annual capital appreciation and rental yield, based on official DLD and ADREC data",
       "item3": "Investment strategy"
+    },
+    "video": {
+      "play": "Play video: UAE Investments Presentation",
+      "fullscreen": "Watch full screen",
+      "close": "Close",
+      "caption": "UAE Investments Presentation"
     }
   },
   "investDubai": {

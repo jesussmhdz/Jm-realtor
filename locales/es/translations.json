@@ -12,13 +12,14 @@
     "seminar": "Seminario",
     "whatsapp": "WhatsApp",
     "book": "Reservar cita",
-    "community": "Comunidad",
+    "community": "Comunidad Inversores",
     "dubai": "Dubai",
     "rak": "RAK",
     "offplanMain": "Sobre plano",
     "communities": "Comunidades",
     "insights": "Mercado",
-    "tools": "Herramientas"
+    "tools": "Herramientas",
+    "communityLang": "(hispano-hablantes)"
   },
   "hero": {
     "title": "Encuentra tu propiedad soñada en Dubai",
@@ -71,6 +72,12 @@
       "item1": "Análisis de riesgos",
       "item2": "Proyecciones de retorno, como la revalorización anual y la rentabilidad por alquiler, a partir de datos oficiales de DLD y ADREC",
       "item3": "Estrategias de inversión"
+    },
+    "video": {
+      "play": "Reproducir vídeo: Presentación Inversiones en Emiratos",
+      "fullscreen": "Ver en pantalla grande",
+      "close": "Cerrar",
+      "caption": "Presentación Inversiones en Emiratos"
     }
   },
   "investDubai": {
