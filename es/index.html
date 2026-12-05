@@ -36,7 +36,7 @@
 <link rel="apple-touch-icon" href="/favicon/apple-icon-180x180.png">
 <link rel="manifest" href="/favicon/manifest.json">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css?v=20261205-aboutvid2">
+<link rel="stylesheet" href="/css/site.css?v=20261205-aboutvid3">
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2" defer></script>
 <script src="/js/area.js?v=20261129-fx2" defer></script>
@@ -510,11 +510,11 @@
           <h2 data-i18n="about.name">Jesús M. Hernandez</h2>
         </div>
         <div class="about-video-slot">
-          <figure class="about-video" data-about-video data-ig-id="DgjO-THtm87">
+          <figure class="about-video" data-about-video data-ig-id="DgjO-THtm87" data-ig-id-en="DgjP-omtbVu" data-ig-id-es="DgjO-THtm87">
             <button type="button" class="about-video__btn" aria-label="Reproducir vídeo: Presentación Inversiones en Emiratos" title="Reproducir vídeo: Presentación Inversiones en Emiratos">
               <span class="about-video__poster">
                 <img class="about-video__logo" src="/img/header-logo.png" alt="" width="216" height="87" decoding="async">
-                <span class="about-video__caption">Presentación Inversiones en Emiratos</span>
+                <span class="about-video__caption" data-i18n="about.video.caption">Presentación Inversiones en Emiratos</span>
                 <span class="about-video__play" aria-hidden="true">
                   <svg viewBox="0 0 72 72" focusable="false">
                     <circle cx="36" cy="36" r="34" fill="currentColor"></circle>
@@ -545,19 +545,47 @@
   var slot = root.closest(".about-video-slot") || root.parentElement;
   var overlay = document.querySelector("[data-about-video-overlay]");
   var stage = overlay && overlay.querySelector("[data-about-video-stage]");
-  var closeBtns = overlay ? overlay.querySelectorAll("[data-about-video-close]") : [];
-  var id = root.getAttribute("data-ig-id") || "";
-  var embed = "https://www.instagram.com/reel/" + id + "/embed/";
-  var title = "";
   var playBtn = root.querySelector(".about-video__btn");
-  if (playBtn) title = playBtn.getAttribute("aria-label") || playBtn.getAttribute("title") || "";
   var iframe = null;
   var lastFocus = null;
 
+  function currentLang() {
+    return document.documentElement.lang === "es" ? "es" : "en";
+  }
+
+  function currentId() {
+    var lang = currentLang();
+    var keyed = root.getAttribute(lang === "es" ? "data-ig-id-es" : "data-ig-id-en");
+    return keyed || root.getAttribute("data-ig-id") || "";
+  }
+
+  function currentTitle() {
+    if (playBtn) return playBtn.getAttribute("aria-label") || playBtn.getAttribute("title") || "";
+    return "";
+  }
+
+  function applyReel() {
+    var id = currentId();
+    var prev = root.getAttribute("data-ig-id") || "";
+    if (id && id !== prev) root.setAttribute("data-ig-id", id);
+    if (!id || (id === prev && iframe && iframe.src.indexOf(id) !== -1)) return;
+    if (id === prev && !iframe) return;
+    if (iframe) {
+      iframe.remove();
+      iframe = null;
+    }
+    root.classList.remove("is-loaded");
+    if (playBtn) playBtn.removeAttribute("hidden");
+    if (overlay && !overlay.hasAttribute("hidden") && stage && id) {
+      ensureIframe(stage);
+    }
+  }
+
   function makeIframe() {
+    var id = currentId();
     var f = document.createElement("iframe");
-    f.src = embed;
-    f.title = title;
+    f.src = "https://www.instagram.com/reel/" + id + "/embed/";
+    f.title = currentTitle();
     f.setAttribute("allow", "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen");
     f.setAttribute("allowfullscreen", "");
     f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
@@ -566,6 +594,12 @@
   }
 
   function ensureIframe(target) {
+    var id = currentId();
+    if (!id) return;
+    if (iframe && iframe.src.indexOf(id) === -1) {
+      iframe.remove();
+      iframe = null;
+    }
     if (!iframe) iframe = makeIframe();
     if (iframe.parentNode !== target) target.appendChild(iframe);
     root.classList.add("is-loaded");
@@ -590,15 +624,13 @@
   }
 
   function openOverlay() {
-    if (!overlay || !stage || !id) return;
+    if (!overlay || !stage || !currentId()) return;
     lastFocus = document.activeElement;
     ensureIframe(stage);
     overlay.removeAttribute("hidden");
     document.documentElement.classList.add("about-video-lock");
     var closer = overlay.querySelector(".about-video-overlay__close");
     if (closer && closer.focus) closer.focus();
-    // Request Fullscreen on the whole overlay (backdrop included) so
-    // backdrop clicks still work; iOS will ignore this and keep the lightbox.
     var req = overlay.requestFullscreen || overlay.webkitRequestFullscreen;
     if (req) {
       try {
@@ -620,6 +652,14 @@
     if (lastFocus && lastFocus.focus) {
       try { lastFocus.focus(); } catch (err) {}
     }
+  }
+
+  applyReel();
+  if (window.MutationObserver) {
+    new MutationObserver(function () { applyReel(); }).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["lang"]
+    });
   }
 
   root.addEventListener("click", function (e) {
