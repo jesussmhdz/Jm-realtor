@@ -36,7 +36,7 @@
 <link rel="apple-touch-icon" href="/favicon/apple-icon-180x180.png">
 <link rel="manifest" href="/favicon/manifest.json">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
-<link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
+<link rel="stylesheet" href="/css/site.css?v=20261205-aboutvid">
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2" defer></script>
 <script src="/js/area.js?v=20261129-fx2" defer></script>
@@ -497,7 +497,8 @@
 
   <section id="about">
     <div class="wrap">
-      <div>
+      <div class="about-layout">
+        <div class="about-copy">
         <div class="about-id">
           <img class="about-avatar" src="/img/jesus.webp" alt="Retrato sonriente de Jesús M. Hernandez" width="462" height="640" loading="lazy">
           <h2 data-i18n="about.name">Jesús M. Hernandez</h2>
@@ -526,6 +527,36 @@
         <p><strong>Correo:</strong> <a href="mailto:jesus@jm-realtor.com">jesus@jm-realtor.com</a></p>
         <p><strong>Teléfono:</strong> <a href="tel:+971526259218">+971 52 625 9218</a></p>
         <img class="signature" src="/img/signature.png" alt="Firma de Jesús M. Hernandez" width="187" height="56">
+        </div>
+        <figure class="about-video" data-about-video>
+          <button type="button" class="about-video__btn" aria-label="Reproducir vídeo: Presentación Inversiones en Emiratos" title="Reproducir vídeo: Presentación Inversiones en Emiratos">
+            <img class="about-video__thumb" src="https://i.ytimg.com/vi/19AHMQQl4Bc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="about-video__play" aria-hidden="true">
+              <svg viewBox="0 0 72 72" focusable="false">
+                <circle cx="36" cy="36" r="34" fill="currentColor"></circle>
+                <path d="M30 23.5v25L50 36z" fill="var(--gold-ink, #1a1208)"></path>
+              </svg>
+            </span>
+          </button>
+        </figure>
+        <script>
+(function () {
+  var root = document.querySelector("[data-about-video]");
+  if (!root) return;
+  root.addEventListener("click", function (e) {
+    var btn = e.target.closest(".about-video__btn");
+    if (!btn) return;
+    var title = btn.getAttribute("aria-label") || btn.getAttribute("title") || "";
+    var iframe = document.createElement("iframe");
+    iframe.src = 'https://www.youtube-nocookie.com/embed/19AHMQQl4Bc' + "?autoplay=1&playsinline=1";
+    iframe.title = title;
+    iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+    iframe.setAttribute("allowfullscreen", "");
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+    root.replaceChildren(iframe);
+  }, { once: true });
+})();
+</script>
       </div>
     </div>
   </section>

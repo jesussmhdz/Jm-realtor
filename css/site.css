@@ -1986,3 +1986,95 @@ html[data-theme="dark"] .jm-search__thumb--logo {
 /* Live card filter on projects.html */
 [data-search-miss="true"] { display: none !important; }
 /* ===== /JM search ===== */
+
+/* ===== JM about video ===== */
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 320px);
+  gap: 36px;
+  align-items: start;
+}
+.about-copy { min-width: 0; }
+.about-video {
+  margin: 0;
+  width: 100%;
+  max-width: 320px;
+  justify-self: end;
+  position: relative;
+  aspect-ratio: 9 / 16;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-raise);
+  box-shadow: var(--shadow, 0 14px 36px rgba(0, 0, 0, 0.28));
+}
+.about-video:hover,
+.about-video:focus-within {
+  border-color: var(--gold);
+}
+.about-video__btn {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  background: #0e1116;
+  color: var(--gold);
+}
+.about-video__btn:focus-visible {
+  outline: 3px solid var(--gold-2);
+  outline-offset: -3px;
+}
+.about-video__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.about-video__play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, rgba(14, 17, 22, 0.05), rgba(14, 17, 22, 0.35));
+  pointer-events: none;
+}
+.about-video__play svg {
+  width: 72px;
+  height: 72px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
+  transition: transform 0.16s ease;
+}
+.about-video__btn:hover .about-video__play svg,
+.about-video__btn:focus-visible .about-video__play svg {
+  transform: scale(1.06);
+}
+.about-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: #0e1116;
+}
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .about-video {
+    width: min(320px, 100%);
+    max-width: 320px;
+    justify-self: center;
+    margin-inline: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-video__play svg { transition: none; }
+}
+/* ===== /JM about video ===== */
