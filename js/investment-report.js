@@ -5,19 +5,21 @@
   var EJ = { key: "vzVUbtkPjvHWfrKma", service: "service_23h1tzg", template: "template_l0hdbkn", api: "https://api.emailjs.com/api/v1.0/email/send" };
   var T = {
     en: {
-      need: "Please add your name, a WhatsApp number or email, the project, and tick the consent box.",
+      need: "Please add your name, a WhatsApp number or email, the project, whether you are a broker or an investor, and tick the consent box.",
       ok: "Thank you. Jesús will review your request personally and send you your report. You can also continue on WhatsApp.",
       err: "The email could not be sent right now. Please send your request on WhatsApp instead.",
       intro: "Hello Jesús, I would like a free investment report from jm-realtor.com.", lt: "Lead type", leadType: "Investment report",
       proj: "Project", area: "City / area", budget: "Budget", goal: "Goal", rlang: "Report language", cur: "Currency",
+      role: "Are you a broker or an investor?", roleName: { investor: "Investor", broker: "Broker" },
       name: "Name", phone: "WhatsApp", email: "Email", pageL: "Page", langName: { en: "English", es: "Español" }
     },
     es: {
-      need: "Indique su nombre, un WhatsApp o email, el proyecto y marque la casilla de consentimiento.",
+      need: "Indique su nombre, un WhatsApp o email, el proyecto, si es broker o inversor, y marque la casilla de consentimiento.",
       ok: "Gracias. Jesús revisará su solicitud personalmente y le enviará su informe. También puede continuar por WhatsApp.",
       err: "Ahora mismo no se pudo enviar el email. Envíe su solicitud por WhatsApp.",
       intro: "Hola Jesús, quiero un informe de inversión gratuito desde jm-realtor.com.", lt: "Tipo de lead", leadType: "Informe de inversión",
       proj: "Proyecto", area: "Ciudad / zona", budget: "Presupuesto", goal: "Objetivo", rlang: "Idioma del informe", cur: "Moneda",
+      role: "¿Eres broker o inversor?", roleName: { investor: "Inversor", broker: "Broker" },
       name: "Nombre", phone: "WhatsApp", email: "Email", pageL: "Página", langName: { en: "Inglés", es: "Español" }
     }
   };
@@ -117,7 +119,7 @@
       if (!el) return "";
       if (el.tagName === "SELECT") {
         var o = el.options[el.selectedIndex];
-        if (n === "report_lang" || n === "currency") return (o && o.value) || "";
+        if (n === "report_lang" || n === "currency" || n === "role") return (o && o.value) || "";
         return o && o.value ? o.text.trim() : "";
       }
       return (el.value || "").trim();
@@ -137,12 +139,15 @@
       if (["AED", "USD", "EUR", "GBP"].indexOf(c) < 0) c = "AED";
       var slug = "";
       if (pick && pick.value && pick.value !== "other") slug = pick.value;
-      return { project: projectName(), slug: slug, area: val("area"), budget: val("budget"), goal: val("goal"), report_lang: rl, currency: c, from_name: val("name"), phone: val("phone"), from_email: val("email"), page: location.href, reply_lang: lang() };
+      var role = val("role");
+      if (role !== "investor" && role !== "broker") role = "";
+      return { project: projectName(), slug: slug, area: val("area"), budget: val("budget"), goal: val("goal"), report_lang: rl, currency: c, role: role, from_name: val("name"), phone: val("phone"), from_email: val("email"), page: location.href, reply_lang: lang() };
     }
     function lines(p, L) {
       var X = T[L];
       return [X.intro, X.lt + ": " + X.leadType, X.proj + ": " + p.project, X.area + ": " + p.area, X.budget + ": " + p.budget,
         X.goal + ": " + p.goal, X.rlang + ": " + X.langName[p.report_lang || "en"], X.cur + ": " + p.currency,
+        X.role + ": " + (X.roleName[p.role] || p.role || ""),
         X.name + ": " + p.from_name, X.phone + ": " + p.phone, X.email + ": " + p.from_email, X.pageL + ": " + p.page];
     }
     function waUrl(p) { return "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines(p, lang()).join("\n")); }
@@ -159,7 +164,7 @@
     function valid() {
       var p = payload(), consent = form.elements.consent && form.elements.consent.checked;
       if (form.elements.company_website && form.elements.company_website.value) return false;
-      var good = p.from_name && p.project && (p.phone || p.from_email) && consent;
+      var good = p.from_name && p.project && (p.phone || p.from_email) && (p.role === "investor" || p.role === "broker") && consent;
       if (msg) { msg.hidden = !!good; msg.textContent = good ? "" : t("need"); }
       return good;
     }
@@ -173,6 +178,7 @@
       var params = {
         lead_type: T[L].leadType, kind: "investment_report", project: p.project, project_slug: p.slug, area: p.area, budget: p.budget, goal: p.goal,
         report_lang: p.report_lang, report_language: T[L].langName[p.report_lang || "en"], currency: p.currency,
+        role: p.role, role_label: T[L].roleName[p.role] || p.role,
         from_name: p.from_name, from_email: p.from_email, phone: p.phone, page: p.page, reply_lang: p.reply_lang,
         to_name: "Jesus", to_email: "jesus@jm-realtor.com", email: "jesus@jm-realtor.com",
         registrant_name: p.from_name, registrant_email: p.from_email, registrant_phone: p.phone, registrant_income: p.budget,
