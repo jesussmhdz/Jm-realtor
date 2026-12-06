@@ -11,6 +11,7 @@
       intro: "Hello Jesús, I would like a free investment report from jm-realtor.com.", lt: "Lead type", leadType: "Investment report",
       proj: "Project", area: "City / area", budget: "Budget", goal: "Goal", rlang: "Report language", cur: "Currency",
       role: "Are you a broker or an investor?", roleName: { investor: "Investor", broker: "Broker" },
+      unit: "Area unit", unitName: { sqft: "sq ft", sqm: "m²" },
       name: "Name", phone: "WhatsApp", email: "Email", pageL: "Page", langName: { en: "English", es: "Español" }
     },
     es: {
@@ -20,6 +21,7 @@
       intro: "Hola Jesús, quiero un informe de inversión gratuito desde jm-realtor.com.", lt: "Tipo de lead", leadType: "Informe de inversión",
       proj: "Proyecto", area: "Ciudad / zona", budget: "Presupuesto", goal: "Objetivo", rlang: "Idioma del informe", cur: "Moneda",
       role: "¿Eres broker o inversor?", roleName: { investor: "Inversor", broker: "Broker" },
+      unit: "Unidad de superficie", unitName: { sqft: "pies cuadrados", sqm: "m²" },
       name: "Nombre", phone: "WhatsApp", email: "Email", pageL: "Página", langName: { en: "Inglés", es: "Español" }
     }
   };
@@ -113,13 +115,23 @@
       if (["AED", "USD", "EUR", "GBP"].indexOf(cur) < 0) cur = "AED";
       curSel.value = cur;
     }
+    var unitSel = form.elements.area_unit || form.querySelector("[name=area_unit]");
+    if (unitSel) {
+      var u = "sqft";
+      try {
+        if (window.jmArea && typeof window.jmArea.storedUnit === "function") u = window.jmArea.storedUnit();
+        else u = localStorage.getItem("jm-area-unit") || "sqft";
+      } catch (e) {}
+      if (u !== "sqm") u = "sqft";
+      unitSel.value = u;
+    }
 
     function val(n) {
       var el = form.elements[n];
       if (!el) return "";
       if (el.tagName === "SELECT") {
         var o = el.options[el.selectedIndex];
-        if (n === "report_lang" || n === "currency" || n === "role") return (o && o.value) || "";
+        if (n === "report_lang" || n === "currency" || n === "role" || n === "area_unit") return (o && o.value) || "";
         return o && o.value ? o.text.trim() : "";
       }
       return (el.value || "").trim();
@@ -141,13 +153,15 @@
       if (pick && pick.value && pick.value !== "other") slug = pick.value;
       var role = val("role");
       if (role !== "investor" && role !== "broker") role = "";
-      return { project: projectName(), slug: slug, area: val("area"), budget: val("budget"), goal: val("goal"), report_lang: rl, currency: c, role: role, from_name: val("name"), phone: val("phone"), from_email: val("email"), page: location.href, reply_lang: lang() };
+      var unit = val("area_unit");
+      if (unit !== "sqm") unit = "sqft";
+      return { project: projectName(), slug: slug, area: val("area"), budget: val("budget"), goal: val("goal"), report_lang: rl, currency: c, role: role, area_unit: unit, from_name: val("name"), phone: val("phone"), from_email: val("email"), page: location.href, reply_lang: lang() };
     }
     function lines(p, L) {
       var X = T[L];
       return [X.intro, X.lt + ": " + X.leadType, X.proj + ": " + p.project, X.area + ": " + p.area, X.budget + ": " + p.budget,
         X.goal + ": " + p.goal, X.rlang + ": " + X.langName[p.report_lang || "en"], X.cur + ": " + p.currency,
-        X.role + ": " + (X.roleName[p.role] || p.role || ""),
+        X.role + ": " + (X.roleName[p.role] || p.role || ""), X.unit + ": " + (X.unitName[p.area_unit] || p.area_unit || ""),
         X.name + ": " + p.from_name, X.phone + ": " + p.phone, X.email + ": " + p.from_email, X.pageL + ": " + p.page];
     }
     function waUrl(p) { return "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines(p, lang()).join("\n")); }
@@ -164,7 +178,7 @@
     function valid() {
       var p = payload(), consent = form.elements.consent && form.elements.consent.checked;
       if (form.elements.company_website && form.elements.company_website.value) return false;
-      var good = p.from_name && p.project && (p.phone || p.from_email) && (p.role === "investor" || p.role === "broker") && consent;
+      var good = p.from_name && p.project && (p.phone || p.from_email) && (p.role === "investor" || p.role === "broker") && (p.area_unit === "sqft" || p.area_unit === "sqm") && consent;
       if (msg) { msg.hidden = !!good; msg.textContent = good ? "" : t("need"); }
       return good;
     }
@@ -179,6 +193,7 @@
         lead_type: T[L].leadType, kind: "investment_report", project: p.project, project_slug: p.slug, area: p.area, budget: p.budget, goal: p.goal,
         report_lang: p.report_lang, report_language: T[L].langName[p.report_lang || "en"], currency: p.currency,
         role: p.role, role_label: T[L].roleName[p.role] || p.role,
+        area_unit: p.area_unit, area_unit_label: T[L].unitName[p.area_unit] || p.area_unit,
         from_name: p.from_name, from_email: p.from_email, phone: p.phone, page: p.page, reply_lang: p.reply_lang,
         to_name: "Jesus", to_email: "jesus@jm-realtor.com", email: "jesus@jm-realtor.com",
         registrant_name: p.from_name, registrant_email: p.from_email, registrant_phone: p.phone, registrant_income: p.budget,
