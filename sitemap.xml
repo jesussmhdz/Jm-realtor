@@ -394,4 +394,18 @@
     <loc>https://www.jm-realtor.com/projects/yas-riva.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
+  <url>
+    <loc>https://www.jm-realtor.com/investment-report.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jm-realtor.com/investment-report.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.jm-realtor.com/es/informe-inversion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jm-realtor.com/investment-report.html"/>
+  </url>
+  <url>
+    <loc>https://www.jm-realtor.com/es/informe-inversion.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jm-realtor.com/investment-report.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.jm-realtor.com/es/informe-inversion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jm-realtor.com/investment-report.html"/>
+  </url>
 </urlset>
