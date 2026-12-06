@@ -1450,5 +1450,82 @@
     else if (fxMq.addListener) fxMq.addListener(placeHeaderFx);
   }
 
+  /* ===== JM Calendly booking ===== */
+  var CALENDLY_URL = "https://calendly.com/jmrealtor_/meeting";
+  var calendlyLoading = null;
+
+  function isEmbeddedBrowser() {
+    var ua = navigator.userAgent || "";
+    return /Instagram|FBAN|FBAV|FBIOS|FB_IAB|FB4A|FB_FW|Messenger|Line\/|Twitter|TikTok|BytedanceWebview|musical_ly|Snapchat|Pinterest|LinkedInApp|MicroMessenger|WhatsApp/i.test(ua);
+  }
+
+  function openCalendlyLink() {
+    try {
+      var w = window.open(CALENDLY_URL, "_blank", "noopener,noreferrer");
+      if (w) {
+        try { w.opener = null; } catch (err) {}
+        return true;
+      }
+    } catch (err) {}
+    window.location.href = CALENDLY_URL;
+    return false;
+  }
+
+  function loadCalendly() {
+    if (window.Calendly && typeof window.Calendly.initPopupWidget === "function") {
+      return Promise.resolve();
+    }
+    if (calendlyLoading) return calendlyLoading;
+    calendlyLoading = new Promise(function (resolve, reject) {
+      if (!document.querySelector('link[href*="assets.calendly.com/assets/external/widget.css"]')) {
+        var css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "https://assets.calendly.com/assets/external/widget.css";
+        document.head.appendChild(css);
+      }
+      var script = document.createElement("script");
+      script.src = "https://assets.calendly.com/assets/external/widget.js";
+      script.async = true;
+      script.onload = function () { resolve(); };
+      script.onerror = function () {
+        calendlyLoading = null;
+        reject(new Error("calendly"));
+      };
+      document.body.appendChild(script);
+    });
+    return calendlyLoading;
+  }
+
+  function bindCalendly(link) {
+    if (!link || link.getAttribute("data-calendly-bound") === "1") return;
+    link.classList.add("js-calendly");
+    link.href = CALENDLY_URL;
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener noreferrer");
+    link.setAttribute("data-calendly-bound", "1");
+    link.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+      track("calendly_click");
+      if (isEmbeddedBrowser()) {
+        event.preventDefault();
+        window.location.href = CALENDLY_URL;
+        return;
+      }
+      event.preventDefault();
+      loadCalendly().then(function () {
+        if (window.Calendly && typeof window.Calendly.initPopupWidget === "function") {
+          window.Calendly.initPopupWidget({ url: CALENDLY_URL });
+          return;
+        }
+        openCalendlyLink();
+      }).catch(function () {
+        openCalendlyLink();
+      });
+    });
+  }
+
+  document.querySelectorAll('a.js-calendly, a[data-i18n="nav.book"]').forEach(bindCalendly);
+  /* ===== /JM Calendly booking ===== */
+
   // Share buttons are handled by /js/share.js (language first, then platforms).
 })();
