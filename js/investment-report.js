@@ -12,6 +12,7 @@
       proj: "Project", area: "City / area", budget: "Budget", goal: "Goal", rlang: "Report language", cur: "Currency",
       role: "Are you a broker or an investor?", roleName: { investor: "Investor", broker: "Broker" },
       unit: "Area unit", unitName: { sqft: "sq ft", sqm: "m²" },
+      useOther: "Use “{q}” (not listed)", suggestAria: "Project suggestions",
       name: "Name", phone: "WhatsApp", email: "Email", pageL: "Page", langName: { en: "English", es: "Español" }
     },
     es: {
@@ -22,6 +23,7 @@
       proj: "Proyecto", area: "Ciudad / zona", budget: "Presupuesto", goal: "Objetivo", rlang: "Idioma del informe", cur: "Moneda",
       role: "¿Eres broker o inversor?", roleName: { investor: "Inversor", broker: "Broker" },
       unit: "Unidad de superficie", unitName: { sqft: "pies cuadrados", sqm: "m²" },
+      useOther: "Usar “{q}” (no está en la lista)", suggestAria: "Sugerencias de proyectos",
       name: "Nombre", phone: "WhatsApp", email: "Email", pageL: "Página", langName: { en: "Inglés", es: "Español" }
     }
   };
@@ -77,9 +79,276 @@
     }
   }
 
+
+  var INDEX_URL = "/data/ir-projects.json?v=20261207-ir6";
+  var indexPromise = null;
+  function loadIndex() {
+    if (!indexPromise) {
+      indexPromise = fetch(INDEX_URL, { credentials: "same-origin" })
+        .then(function (r) { if (!r.ok) throw new Error("index " + r.status); return r.json(); })
+        .then(function (d) { return (d && d.items) || []; })
+        .catch(function () { indexPromise = null; return []; });
+    }
+    return indexPromise;
+  }
+  function fold(s) {
+    return String(s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .replace(/^\s+|\s+$/g, "")
+      .replace(/\s+/g, " ");
+  }
+  function editDist(a, b) {
+    if (a === b) return 0;
+    if (!a) return b.length;
+    if (!b) return a.length;
+    if (Math.abs(a.length - b.length) > 2) return 99;
+    var i, j, prev, cur, tmp, ai;
+    prev = [];
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      ai = a.charAt(i - 1);
+      for (j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ai === b.charAt(j - 1) ? 0 : 1));
+      }
+      tmp = prev; prev = cur; cur = tmp;
+    }
+    return prev[b.length];
+  }
+  function scoreItem(it, q) {
+    if (!q) return it.src === "site" ? 5 : 0;
+    var name = fold(it.n), dev = fold(it.d), area = fold(it.a), city = fold(it.c);
+    var score = 0;
+    if (name === q) score = 200;
+    else if (name.indexOf(q) === 0) score = 160;
+    else if ((" " + name).indexOf(" " + q) >= 0) score = 155;
+    else if (name.indexOf(q) >= 0) score = 90;
+    if (dev) {
+      if (dev === q) score = Math.max(score, 150);
+      else if (dev.indexOf(q) === 0 || (" " + dev).indexOf(" " + q) >= 0) score = Math.max(score, 120);
+      else if (dev.indexOf(q) >= 0) score = Math.max(score, 70);
+    }
+    if (area && (area.indexOf(q) === 0 || (" " + area).indexOf(" " + q) >= 0)) score = Math.max(score, 60);
+    if (city && (city.indexOf(q) === 0 || city === q)) score = Math.max(score, 40);
+    if (score === 0 && q.length >= 4) {
+      var words = name.split(" "), w, d, best = 99;
+      for (w = 0; w < words.length; w++) {
+        if (Math.abs(words[w].length - q.length) > 2) continue;
+        d = editDist(words[w], q);
+        if (d < best) best = d;
+      }
+      if (best <= 1) score = 50;
+      else if (best === 2 && q.length >= 6) score = 30;
+    }
+    if (it.src === "site" && score) score += 25;
+    return score;
+  }
+  function metaFor(it) {
+    var es = lang() === "es";
+    var area = (es && it.ae) ? it.ae : (it.a || "");
+    var city = (es && it.ce) ? it.ce : (it.c || "");
+    if (area && city && fold(area) !== fold(city) && fold(city).indexOf(fold(area)) < 0 && fold(area).indexOf(fold(city)) < 0) {
+      return area + ", " + city;
+    }
+    return area || city || "";
+  }
+  function areaValue(it) { return metaFor(it); }
+  function searchIndex(items, q, limit) {
+    q = fold(q);
+    var scored = [], i, s, it;
+    for (i = 0; i < items.length; i++) {
+      it = items[i];
+      s = scoreItem(it, q);
+      if (s > 0) scored.push({ s: s, it: it });
+    }
+    scored.sort(function (a, b) { return b.s - a.s || a.it.n.localeCompare(b.it.n); });
+    var out = [], seen = {};
+    for (i = 0; i < scored.length && out.length < (limit || 8); i++) {
+      it = scored[i].it;
+      if (seen[fold(it.n) + "|" + fold(it.c || "")]) continue;
+      seen[fold(it.n) + "|" + fold(it.c || "")] = 1;
+      out.push(it);
+    }
+    return out;
+  }
+
+  function enhanceProject(form) {
+    var input = form.querySelector('input[name="project"]');
+    if (!input || input.getAttribute("data-ir-combo")) return;
+    input.setAttribute("data-ir-combo", "1");
+    var cid = input.getAttribute("aria-controls");
+    var list = (cid && form.querySelector("#" + cid)) || form.querySelector(".ir-suggest");
+    if (!list) {
+      list = document.createElement("ul");
+      list.className = "ir-suggest";
+      list.id = (input.id || "ir-project") + "-list";
+      list.setAttribute("role", "listbox");
+      list.hidden = true;
+      input.parentNode.appendChild(list);
+      input.setAttribute("aria-controls", list.id);
+    }
+    list.setAttribute("aria-label", t("suggestAria"));
+    var slugEl = form.querySelector('input[name="project_slug"]');
+    if (!slugEl) {
+      slugEl = document.createElement("input");
+      slugEl.type = "hidden";
+      slugEl.name = "project_slug";
+      input.parentNode.appendChild(slugEl);
+    }
+    var areaEl = form.elements.area || form.querySelector('input[name="area"]');
+    var areaTouched = false;
+    if (areaEl) areaEl.addEventListener("input", function () { areaTouched = true; });
+    var active = -1, current = [], lastQ = null;
+
+    function close() {
+      list.hidden = true;
+      list.innerHTML = "";
+      input.setAttribute("aria-expanded", "false");
+      input.removeAttribute("aria-activedescendant");
+      active = -1;
+      current = [];
+    }
+    function highlight(i) {
+      var opts = list.querySelectorAll('[role="option"]');
+      if (!opts.length) return;
+      if (i < 0) i = opts.length - 1;
+      if (i >= opts.length) i = 0;
+      active = i;
+      var j, o;
+      for (j = 0; j < opts.length; j++) {
+        o = opts[j];
+        o.setAttribute("aria-selected", j === i ? "true" : "false");
+        if (j === i) {
+          input.setAttribute("aria-activedescendant", o.id);
+          if (o.scrollIntoView) try { o.scrollIntoView({ block: "nearest" }); } catch (e) { o.scrollIntoView(false); }
+        }
+      }
+    }
+    function choose(it, asOther) {
+      if (asOther) {
+        slugEl.value = "";
+        // keep whatever the user typed
+        close();
+        return;
+      }
+      input.value = it.n;
+      slugEl.value = it.s || "";
+      if (areaEl && !areaTouched) areaEl.value = areaValue(it);
+      close();
+    }
+    function render(items, q) {
+      list.innerHTML = "";
+      current = items;
+      active = -1;
+      var i, li, nameEl, metaEl, it, meta, oid;
+      for (i = 0; i < items.length; i++) {
+        it = items[i];
+        oid = list.id + "-opt-" + i;
+        li = document.createElement("li");
+        li.id = oid;
+        li.setAttribute("role", "option");
+        li.setAttribute("aria-selected", "false");
+        nameEl = document.createElement("span");
+        nameEl.className = "ir-suggest__name";
+        nameEl.textContent = it.n;
+        li.appendChild(nameEl);
+        meta = metaFor(it);
+        if (meta) {
+          metaEl = document.createElement("span");
+          metaEl.className = "ir-suggest__meta";
+          metaEl.textContent = meta;
+          li.appendChild(metaEl);
+        }
+        (function (item) {
+          li.addEventListener("pointerdown", function (e) { e.preventDefault(); choose(item, false); });
+          li.addEventListener("mousedown", function (e) { e.preventDefault(); });
+        })(it);
+        list.appendChild(li);
+      }
+      if (q && q.replace(/^\s+|\s+$/g, "")) {
+        li = document.createElement("li");
+        li.id = list.id + "-opt-other";
+        li.setAttribute("role", "option");
+        li.setAttribute("aria-selected", "false");
+        li.className = "ir-suggest__other";
+        nameEl = document.createElement("span");
+        nameEl.className = "ir-suggest__name";
+        nameEl.textContent = String(t("useOther") || "Use “{q}” (not listed)").replace("{q}", q.replace(/^\s+|\s+$/g, ""));
+        li.appendChild(nameEl);
+        li.addEventListener("pointerdown", function (e) { e.preventDefault(); choose(null, true); });
+        li.addEventListener("mousedown", function (e) { e.preventDefault(); });
+        list.appendChild(li);
+      }
+      var has = list.children.length > 0;
+      list.hidden = !has;
+      input.setAttribute("aria-expanded", has ? "true" : "false");
+      if (!has) input.removeAttribute("aria-activedescendant");
+    }
+    function go(q) {
+      lastQ = q;
+      loadIndex().then(function (items) {
+        if (lastQ !== q) return;
+        render(searchIndex(items, q, 8), q);
+      });
+    }
+    input.addEventListener("focus", function () {
+      input.setAttribute("aria-expanded", "false");
+      go(input.value);
+    });
+    input.addEventListener("input", function () {
+      slugEl.value = "";
+      go(input.value);
+    });
+    input.addEventListener("keydown", function (e) {
+      if (list.hidden && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
+        go(input.value);
+        return;
+      }
+      if (list.hidden) {
+        if (e.key === "Escape") close();
+        return;
+      }
+      var opts = list.querySelectorAll('[role="option"]');
+      if (e.key === "ArrowDown") { e.preventDefault(); highlight(active + 1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); highlight(active - 1); }
+      else if (e.key === "Enter") {
+        if (active >= 0 && opts[active]) {
+          e.preventDefault();
+          if (opts[active].className.indexOf("ir-suggest__other") >= 0) choose(null, true);
+          else if (current[active]) choose(current[active], false);
+        }
+      } else if (e.key === "Escape") { e.preventDefault(); close(); }
+    });
+    input.addEventListener("blur", function () {
+      setTimeout(close, 120);
+    });
+
+    // Prefill from ?p=slug (hub deep links) once the index is available.
+    var qslug = null;
+    try { qslug = new URLSearchParams(location.search).get("p"); } catch (e) {}
+    if (qslug) {
+      loadIndex().then(function (items) {
+        var i, it, sl = String(qslug).toLowerCase();
+        for (i = 0; i < items.length; i++) {
+          it = items[i];
+          if (it.s && it.s.toLowerCase() === sl) {
+            input.value = it.n;
+            slugEl.value = it.s;
+            if (areaEl && !areaTouched) areaEl.value = areaValue(it);
+            break;
+          }
+        }
+      });
+    }
+  }
+
   function bindForm(form) {
     if (!form || form.getAttribute("data-ir-bound")) return;
     form.setAttribute("data-ir-bound", "1");
+    enhanceProject(form);
     var pick = form.elements.pick || form.querySelector("[name=pick]");
     var other = form.querySelector("#ir-f-other, [name=other]");
     var wrap = form.querySelector("#ir-other-wrap");
@@ -150,7 +419,9 @@
       var c = val("currency") || "AED";
       if (["AED", "USD", "EUR", "GBP"].indexOf(c) < 0) c = "AED";
       var slug = "";
-      if (pick && pick.value && pick.value !== "other") slug = pick.value;
+      var slugEl = form.querySelector('input[name="project_slug"]');
+      if (slugEl && slugEl.value) slug = slugEl.value;
+      else if (pick && pick.value && pick.value !== "other") slug = pick.value;
       var role = val("role");
       if (role !== "investor" && role !== "broker") role = "";
       var unit = val("area_unit");
