@@ -40,7 +40,7 @@
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2" defer></script>
 <script src="/js/area.js?v=20261129-fx2" defer></script>
-<link rel="preload" href="/img/hero.webp" as="image" fetchpriority="high"><link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="preload" as="image" type="image/webp" href="/img/hero.webp?v=20261207-hero" imagesrcset="/img/hero-600.webp?v=20261207-hero 600w, /img/hero.webp?v=20261207-hero 900w, /img/hero-1800.webp?v=20261207-hero 1800w" imagesizes="(max-width: 900px) 92vw, 42vw" fetchpriority="high"><link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0FSP4HSYG3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-0FSP4HSYG3");</script>
 <link rel="stylesheet" href="/css/investment-report.css?v=20261207-ir5">
@@ -140,7 +140,10 @@
     <!-- ir:home -->
 <div class="hero-aside" id="ir-home">
 <div class="hero-photo">
-      <img src="/img/hero.webp" alt="Portrait of Jesús M. Hernandez, Real Estate Investment Advisor in Dubai" width="900" height="1056" fetchpriority="high">
+      <picture>
+        <source type="image/webp" srcset="/img/hero-600.webp?v=20261207-hero 600w, /img/hero.webp?v=20261207-hero 900w, /img/hero-1800.webp?v=20261207-hero 1800w" sizes="(max-width: 900px) 92vw, 42vw">
+        <img src="/img/hero.jpg?v=20261207-hero" srcset="/img/hero-600.jpg?v=20261207-hero 600w, /img/hero.jpg?v=20261207-hero 900w, /img/hero-1800.jpg?v=20261207-hero 1800w" sizes="(max-width: 900px) 92vw, 42vw" alt="Portrait of Jesús M. Hernandez, Real Estate Investment Advisor in Dubai" width="900" height="1056" fetchpriority="high">
+      </picture>
       <div class="hero-card">
         <div class="serif" style="font-size:1.35rem">Jesús M. Hernandez</div>
         <p>Meet in person: Atlantis The Royal, Dubai · Hilton Yas Bay, Abu Dhabi</p>
@@ -540,7 +543,7 @@
       <div class="about-layout">
         <div class="about-copy">
         <div class="about-id">
-          <img class="about-avatar" src="/img/jesus.webp" alt="Smiling headshot of Jesús M. Hernandez" width="462" height="640" loading="lazy">
+          <img class="about-avatar" src="/img/jesus.webp?v=20261207-hero" alt="Smiling headshot of Jesús M. Hernandez" width="462" height="640" loading="lazy">
           <h2 data-i18n="about.name">Jesús M. Hernandez</h2>
         </div>
         <div class="about-video-slot">
