@@ -1,0 +1,66 @@
+/* JM Realtor: hero "Register your interest" button + deployable investor application (t401u). */
+.hero-interest { margin-top: 12px; max-width: 640px; }
+.hero .cta-row + .hero-interest { margin-top: -14px; }
+@media (max-width: 900px) { .hero .cta-row + .hero-interest { margin-top: 12px; } .hi-toggle { width: 100%; } }
+
+.hi-toggle {
+  gap: 10px;
+  background: linear-gradient(135deg, rgba(200, 146, 90, 0.16), rgba(200, 146, 90, 0.04));
+  border-color: var(--gold);
+  color: var(--text);
+  letter-spacing: 0.01em;
+}
+.hi-toggle:hover, .hi-toggle[aria-expanded="true"] { background: linear-gradient(135deg, rgba(200, 146, 90, 0.28), rgba(200, 146, 90, 0.08)); }
+.hi-chev { width: 18px; height: 18px; flex: none; color: var(--gold-2); transition: transform 0.4s ease; }
+.hi-toggle[aria-expanded="true"] .hi-chev { transform: rotate(180deg); }
+
+/* grid-template-rows 0fr -> 1fr: same downward deploy as the collapsible chapters */
+.hi-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  margin-top: 0;
+  transition: grid-template-rows 0.45s ease, margin-top 0.45s ease, visibility 0s linear 0.45s;
+  scroll-margin-top: 96px;
+}
+.hi-panel.is-open { grid-template-rows: 1fr; visibility: visible; margin-top: 14px; transition: grid-template-rows 0.45s ease, margin-top 0.45s ease, visibility 0s; }
+.hi-inner { min-height: 0; overflow: hidden; }
+.hi-card {
+  margin: 2px;
+  padding: 20px 20px 18px;
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--gold);
+  border-radius: 16px;
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.55);
+}
+.hi-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+.hi-title { margin: 0; font-size: 1.35rem; line-height: 1.2; }
+.hi-intro { margin: 6px 0 14px; color: var(--muted); font-size: 0.97rem; }
+.hi-close {
+  flex: none; width: 40px; height: 40px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; color: var(--text);
+  font-size: 1.5rem; line-height: 1; display: inline-flex; align-items: center; justify-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.hi-close:hover { border-color: var(--gold); background: rgba(200, 146, 90, 0.14); }
+.hi-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; max-width: none; }
+.hi-form > * { min-width: 0; }
+.hi-form .hi-wide, .hi-form .hp-wrap { grid-column: 1 / -1; }
+.hi-form label { font-size: 0.93rem; margin-bottom: 5px; }
+.hi-form textarea { min-height: 84px; }
+.hi-form .reply-lang { margin: 0; }
+.hi-form .reply-lang legend { font-size: 0.9rem; }
+.hi-form .reply-lang { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; padding-bottom: 8px; }
+.hi-form .reply-lang .choice { margin: 4px 0; }
+.hi-form .form-send-row .btn { flex: 1 1 200px; }
+.hi-form .form-note { margin: 0; font-size: 0.85rem; }
+.hi-form .form-error, .hi-form .form-success { margin: 0; }
+@media (max-width: 900px) {
+  .hi-form { grid-template-columns: minmax(0, 1fr); }
+  .hi-card { padding: 16px 14px 14px; }
+  .hi-form .form-send-row .btn { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hi-panel, .hi-panel.is-open, .hi-chev { transition: none; }
+}

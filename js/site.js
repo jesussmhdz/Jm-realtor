@@ -982,6 +982,18 @@
       payload.reply_lang_label = rl === "es" ? "Español" : "English";
       payload.language = rl === "es" ? "Idioma de respuesta: Español" : "Reply language: English";
     }
+    /* hero-interest payload */
+    if (!isCommunity && form.querySelector("[name=goal]")) {
+      var goal = (data.get("goal") || "").trim();
+      var notes = (data.get("project") || "").trim();
+      var es = payload.reply_lang === "es";
+      payload.goal = goal;
+      payload.source = "Hero: Register your interest";
+      payload.subject = "Investor application: " + payload.from_name;
+      payload.budget_aed = payload.budget;
+      payload.project = (es ? "Solicitud de inversor | Objetivo: " : "Investor application | Goal: ") + (goal || (es ? "sin indicar" : "not specified")) + (notes ? (es ? " | Notas: " : " | Notes: ") + notes : "");
+    }
+    /* /hero-interest payload */
     return payload;
   }
 
