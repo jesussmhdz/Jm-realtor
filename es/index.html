@@ -38,8 +38,11 @@
 <link rel="manifest" href="/favicon/manifest.json">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261205-aboutvid3">
+<!-- hi:head -->
+<link rel="stylesheet" href="/css/hero-interest.css?v=20261213-chap3">
+<!-- /hi:head -->
 <!-- hc:head -->
-<link rel="stylesheet" href="/css/home-chapters.css?v=20261213-chap2">
+<link rel="stylesheet" href="/css/home-chapters.css?v=20261213-chap3">
 <script>document.documentElement.classList.add("hc-js");</script>
 <!-- /hc:head -->
 <script src="/js/boot.js?v=20261129-fx2"></script>
@@ -149,6 +152,37 @@
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/971526259218" data-i18n="hero.whatsapp">WhatsApp +971 52 625 9218</a>
         <a class="btn btn-ghost js-calendly" href="https://calendly.com/jmrealtor_/meeting" data-i18n="nav.book" target="_blank" rel="noopener noreferrer">Reservar cita</a></div>
+      <!-- hero:interest -->
+      <div class="hero-interest" id="hero-interest">
+        <button type="button" class="btn btn-ghost hi-toggle" data-hi-toggle aria-expanded="false" aria-controls="hero-interest-panel"><span data-i18n="hero.interest.button">Registra tu interés</span><svg class="hi-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button>
+        <div class="hi-panel" id="hero-interest-panel" role="region" aria-label="Formulario de solicitud de inversor" inert>
+          <div class="hi-inner"><div class="hi-card">
+            <div class="hi-head">
+              <h3 class="hi-title" id="hero-interest-title" data-i18n="hero.interest.title">Solicitud de inversor</h3>
+              <button type="button" class="hi-close" data-hi-close aria-label="Cerrar el formulario de solicitud"><span aria-hidden="true">×</span></button>
+            </div>
+            <p class="hi-intro" data-i18n="hero.interest.intro">Cuéntale a Jesús qué buscas. Responde personalmente, en español o en inglés.</p>
+            <form class="lead-form form-grid hi-form" id="hero-interest-form" novalidate aria-labelledby="hero-interest-title">
+              <input type="hidden" name="currency" value="AED">
+              <div class="hp hp-wrap" aria-hidden="true"><label for="hero-interest-company">Company website</label><input id="hero-interest-company" name="company_website" type="text" tabindex="-1" autocomplete="off"></div>
+              <div><label for="hero-interest-name" data-i18n="hero.interest.name">Nombre completo</label><input id="hero-interest-name" name="name" autocomplete="name" placeholder="Tu nombre completo" required></div>
+              <div><label for="hero-interest-email" data-i18n="hero.interest.email">Correo electrónico</label><input id="hero-interest-email" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required></div>
+              <div class="hi-wide"><label for="hero-interest-phone" data-i18n="hero.interest.phone">WhatsApp / teléfono (con prefijo del país)</label><input id="hero-interest-phone" name="phone" type="tel" autocomplete="tel" placeholder="+971 50 123 4567" required></div>
+              <div><label for="hero-interest-emirate" data-i18n="hero.interest.emirate">Emirato preferido</label><select id="hero-interest-emirate" name="area"><option value="" data-i18n="hero.interest.emirateChoose">Elige un emirato</option><option value="Dubai" data-i18n="hero.interest.emDubai">Dubái</option><option value="Abu Dhabi" data-i18n="hero.interest.emAbuDhabi">Abu Dabi</option><option value="Ras Al Khaimah" data-i18n="hero.interest.emRak">Ras Al Khaimah</option><option value="Open to advice" data-i18n="hero.interest.emOpen">Abierto a consejo</option></select></div>
+              <div><label for="hero-interest-budget" data-i18n="hero.interest.budget">Presupuesto aproximado</label><select id="hero-interest-budget" name="budget"><option value="" data-i18n="hero.interest.budgetChoose">Elige un rango</option><option value="AED 1M–2M" data-i18n="hero.interest.b1">AED 1–2 M</option><option value="AED 2M–5M" data-i18n="hero.interest.b2">AED 2–5 M</option><option value="AED 5M–10M" data-i18n="hero.interest.b3">AED 5–10 M</option><option value="AED 10M+" data-i18n="hero.interest.b4">AED 10 M+</option><option value="Flexible" data-i18n="hero.interest.bFlex">Flexible</option></select></div>
+              <div class="hi-wide"><label for="hero-interest-goal" data-i18n="hero.interest.goal">Objetivo de inversión</label><select id="hero-interest-goal" name="goal"><option value="" data-i18n="hero.interest.goalChoose">Elige un objetivo</option><option value="Capital appreciation" data-i18n="hero.interest.gCap">Revalorización del capital</option><option value="Rental income" data-i18n="hero.interest.gRent">Ingresos por alquiler</option><option value="Both" data-i18n="hero.interest.gBoth">Ambos</option><option value="Golden Visa" data-i18n="hero.interest.gVisa">Golden Visa</option><option value="Personal residence" data-i18n="hero.interest.gHome">Vivienda propia</option></select></div>
+              <div class="hi-wide"><label for="hero-interest-notes" data-i18n="hero.interest.notes">Notas: proyecto preferido o plazo (opcional)</label><textarea id="hero-interest-notes" name="project" rows="3" placeholder="p. ej. un proyecto que te guste, año de entrega, necesidades de financiación"></textarea></div>
+              <fieldset class="reply-lang hi-wide"><legend data-i18n="hero.interest.replyLang">¿En qué idioma te respondemos?</legend><label class="choice" for="hero-interest-reply-en"><input id="hero-interest-reply-en" type="radio" name="reply_lang" value="en" required> English</label><label class="choice" for="hero-interest-reply-es"><input id="hero-interest-reply-es" type="radio" name="reply_lang" value="es" checked required> Español</label></fieldset>
+              <label class="choice hi-wide" for="hero-interest-consent"><input id="hero-interest-consent" name="consent" type="checkbox" value="yes" required><span data-i18n="hero.interest.consent">Acepto que JM Realtor me contacte por esta solicitud.</span></label>
+              <div class="form-send-row hi-wide"><button class="btn btn-gold" type="submit" data-i18n="hero.interest.sendEmail">Enviar por correo</button><button type="button" class="btn btn-wa" data-wa-send="true" data-i18n="hero.interest.sendWa">Enviar por WhatsApp</button></div>
+              <p class="form-error hi-wide" role="alert" hidden></p>
+              <div class="form-success hi-wide" role="status" hidden><p data-i18n="hero.interest.success">Gracias. Tu solicitud se envió por correo a Jesús. Te contactará personalmente.</p><a class="btn btn-wa" data-wa-continue href="https://wa.me/971526259218" data-i18n="hero.interest.cont">Seguir por WhatsApp</a></div>
+              <p class="form-note hi-wide" data-i18n="hero.interest.note">El nombre, el correo, el teléfono y el consentimiento son obligatorios. No se guarda nada en una base de datos pública.</p>
+            </form>
+          </div></div>
+        </div>
+      </div>
+      <!-- /hero:interest -->
       <ul class="trust">
         <li><strong data-i18n="hero.years">23 años</strong><span data-i18n="hero.yearsLabel">como jefe de obras</span></li>
         <li><strong data-i18n="hero.consultYears">4,5 años</strong><span data-i18n="hero.consultLabel">en asesoramiento inmobiliario</span></li>
@@ -1015,10 +1049,11 @@
   <span>WhatsApp</span>
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
-<script src="/js/site.js?v=20261206-calendly1" defer></script>
+<script src="/js/site.js?v=20261213-chap3" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
-<script src="/js/home-chapters.js?v=20261213-chap2" defer></script>
+<script src="/js/home-chapters.js?v=20261213-chap3" defer></script>
+<script src="/js/hero-interest.js?v=20261213-chap3" defer></script>
 <script src="/js/investment-report.js?v=20261213-hero2" defer></script>
 <script src="/js/live-viewers.js?v=20261213-hero2" defer></script>
 </body>
