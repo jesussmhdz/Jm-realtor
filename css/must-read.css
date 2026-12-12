@@ -1,0 +1,103 @@
+/* JM Realtor: MUST READ ARTICLE chapter (#must-read). Lives inside the collapsible chapter body (.hc-inner). Scoped to .mr-article. */
+.mr-article { max-width: 860px; margin: 8px auto 0; color: var(--text); font-size: 1.04rem; line-height: 1.7; min-width: 0; overflow-wrap: anywhere; }
+html[lang="es"] .mr-article.mr-en { display: none; }
+html:not([lang="es"]) .mr-article.mr-es { display: none; }
+.mr-article p, .mr-article li { color: var(--text); }
+.mr-article ul, .mr-article ol { margin: 0 0 1.1rem; padding-left: 1.25rem; }
+.mr-article li { margin: 0 0 0.5rem; padding-left: 0.2rem; }
+.mr-article li::marker { color: var(--gold-2); }
+.mr-article strong { font-weight: 650; }
+.mr-article h3, .mr-article h4 { font-family: var(--serif); font-weight: 600; letter-spacing: 0; margin: 0; }
+
+.mr-meta { margin: 0 0 22px; font-size: 0.86rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.mr-meta::before { content: ""; display: inline-block; width: 28px; height: 1px; background: var(--gold-2); vertical-align: middle; margin-right: 12px; }
+
+.mr-intro { padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-raise); margin-bottom: 34px; }
+.mr-intro h3 { font-size: 1.35rem; margin-bottom: 12px; color: var(--gold-2); }
+.mr-intro ul { list-style: none; padding: 0; margin: 0 0 14px; }
+.mr-intro li { position: relative; padding-left: 20px; }
+.mr-intro li::before { content: ""; position: absolute; left: 2px; top: 0.72em; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+
+.mr-quote { margin: 18px 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--gold); font-family: var(--serif); font-style: italic; font-size: 1.08rem; line-height: 1.6; }
+.mr-quote p { margin: 0; color: var(--text); }
+.mr-quote--lead { margin: 18px 0 0; padding: 16px 20px; border-left-width: 4px; background: rgba(200, 146, 90, 0.10); border-radius: 0 12px 12px 0; font-size: 1.14rem; }
+
+.mr-step { position: relative; margin: 0 0 34px; padding: 26px 0 0; border-top: 1px solid var(--line); }
+.mr-step__head { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+.mr-step__n { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold-2); font-family: var(--serif); font-size: 1.3rem; background: rgba(200, 146, 90, 0.10); }
+.mr-step__kicker { margin: 0 0 2px; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-2); }
+.mr-step h3 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.25; }
+.mr-step h4 { font-size: 1.1rem; margin: 22px 0 10px; color: var(--text); }
+.mr-step__body > p { margin: 0 0 1rem; }
+
+.mr-questions { list-style: none; padding: 0; counter-reset: mrq; }
+.mr-questions li { counter-increment: mrq; position: relative; padding: 0 0 0 38px; }
+.mr-questions li::before { content: counter(mrq); position: absolute; left: 0; top: 0.18em; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 0.8rem; font-weight: 650; border: 1px solid var(--gold); color: var(--gold-2); }
+
+.mr-callout, .mr-example { margin: 20px 0; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--gold); background: rgba(200, 146, 90, 0.10); }
+.mr-example { border-style: dashed; background: var(--bg-raise); }
+.mr-callout__label { display: block; margin-bottom: 4px; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-2); }
+.mr-callout p, .mr-example p { margin: 0; }
+
+.mr-factor { margin: 18px 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-raise); }
+.mr-factor h4 { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font-size: 1.12rem; }
+.mr-factor__n { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--gold); color: var(--gold-ink); font-family: var(--sans); font-size: 0.9rem; font-weight: 700; }
+.mr-factor ul { margin-bottom: 0.6rem; }
+.mr-factor .mr-quote { margin-bottom: 4px; }
+.mr-factor .mr-tablewrap { margin: 6px 0 0; }
+
+/* tables: scroll wrapper on every width, stacked cards on narrow screens */
+.mr-tablewrap { margin: 14px 0 20px; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-raise); }
+.mr-tablewrap:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.mr-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; line-height: 1.5; }
+.mr-table th, .mr-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-top: 1px solid var(--line); overflow-wrap: break-word; }
+.mr-table thead th { border-top: 0; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-2); background: rgba(200, 146, 90, 0.08); white-space: nowrap; }
+.mr-table tbody th { font-weight: 650; color: var(--text); }
+.mr-table tbody tr:hover { background: rgba(200, 146, 90, 0.06); }
+.mr-blank { color: var(--muted); letter-spacing: 0.1em; }
+.mr-score tbody tr:last-child th, .mr-score tbody tr:last-child td { background: rgba(200, 146, 90, 0.12); border-top: 1px solid var(--gold); }
+
+@media (max-width: 720px) {
+  .mr-tablewrap { overflow-x: hidden; }
+  .mr-table, .mr-table tbody { display: block; width: 100%; }
+  .mr-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .mr-table tr { display: block; padding: 12px 14px; border-top: 1px solid var(--line); }
+  .mr-table tbody tr:first-child { border-top: 0; }
+  .mr-table th, .mr-table td { display: block; padding: 3px 0; border: 0; }
+  .mr-table tbody th { font-family: var(--serif); font-size: 1.05rem; color: var(--gold-2); padding-bottom: 6px; }
+  .mr-table td::before { content: attr(data-label); display: block; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  .mr-table td:empty::before, .mr-table td .mr-blank:only-child { display: none; }
+  .mr-score tbody tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: baseline; }
+  .mr-score th { grid-column: 1; padding: 0; }
+  .mr-score td:nth-child(2) { grid-column: 2; text-align: right; white-space: nowrap; padding: 0; }
+  .mr-score td:nth-child(2)::before, .mr-score td:nth-child(3) { display: none; }
+}
+
+/* net yield formula as a real HTML fraction */
+.mr-formula-wrap { margin: 22px 0; }
+.mr-formula-wrap h4 { margin: 0 0 10px; }
+.mr-formula { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 16px; padding: 22px 18px; border: 1px solid var(--gold); border-radius: 14px; background: rgba(200, 146, 90, 0.10); font-family: var(--serif); font-size: 1.1rem; text-align: center; }
+.mr-f-lhs { font-weight: 650; color: var(--gold-2); }
+.mr-frac { display: inline-flex; flex-direction: column; align-items: stretch; text-align: center; max-width: 100%; }
+.mr-num { padding: 0 10px 8px; border-bottom: 2px solid var(--gold-2); }
+.mr-den { padding: 8px 10px 0; }
+.mr-f-rhs { font-weight: 650; color: var(--gold-2); }
+
+.mr-foot { margin-top: 12px; padding: 18px 20px; border-top: 1px solid var(--gold); text-align: center; color: var(--muted); font-size: 0.95rem; }
+.mr-foot p { margin: 0; color: var(--muted); }
+.mr-foot a { color: var(--gold-2); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .mr-article { font-size: 1rem; line-height: 1.65; }
+  .mr-intro { padding: 18px 16px; }
+  .mr-step__n { width: 40px; height: 40px; font-size: 1.15rem; }
+  .mr-step__head { gap: 12px; }
+  .mr-factor { padding: 16px 14px; }
+  .mr-quote { font-size: 1.02rem; padding-left: 14px; }
+  .mr-formula { flex-direction: column; padding: 18px 12px; font-size: 1rem; }
+  .mr-callout, .mr-example { padding: 14px 16px; }
+}
+
+/* keep the long title clear of the gold chevron */
+#must-read .hc-title { padding-right: 52px; }
+@media (max-width: 640px) { #must-read .hc-title { padding-right: 44px; } }
