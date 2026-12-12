@@ -241,3 +241,12 @@ html[data-theme="light"] .live-pill { background: rgba(236, 249, 242, 0.96); bor
 html[data-theme="light"] .live-pill__n { color: #047857; }
 html[data-theme="light"] .live-pill__dot { background: #16a34a; box-shadow: 0 0 10px rgba(22, 163, 74, 0.7); }
 @media (max-width: 480px) { .live-slot { min-height: 34px; } .live-pill { padding: 7px 11px; font-size: 0.66rem; letter-spacing: 0.06em; gap: 8px; } }
+
+/* —— Home hero points (bio sentence + compact bullet list) —— */
+.hero-points { list-style: none; margin: 10px 0 4px; padding: 0; max-width: 58ch; display: grid; gap: 6px; }
+.hero .hero-points { margin: 10px 0 4px; }
+.hero-points li { position: relative; padding-left: 20px; color: var(--muted); font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+.hero-points li::before { content: ""; position: absolute; left: 2px; top: 0.58em; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--gold-2, var(--gold)); box-shadow: 0 0 0 3px rgba(200, 146, 90, 0.16); }
+html[data-theme="light"] .hero-points li::before { background: var(--gold); box-shadow: 0 0 0 3px rgba(196, 142, 86, 0.18); }
+@media (max-width: 480px) { .hero-points { gap: 6px; margin-top: 8px; } .hero-points li { font-size: 0.97rem; } }
