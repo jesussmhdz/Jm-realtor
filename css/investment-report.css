@@ -176,3 +176,45 @@ html:not([lang="es"]) .ir-es { display: none !important; }
 @media (max-width: 420px) {
   .ir-suggest { max-height: 200px; }
 }
+
+/* —— SEO blocks: breadcrumbs, emirate landing pages, home strip, related projects, hub FAQ —— */
+.bc { padding-top: 14px; padding-bottom: 0; font-size: 0.86rem; color: var(--muted); }
+.bc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
+.bc li { display: inline-flex; align-items: center; min-width: 0; overflow-wrap: anywhere; }
+.bc li + li::before { content: "›"; margin: 0 8px; color: var(--gold-2); }
+.bc a { color: var(--muted); text-decoration: none; border-bottom: 1px solid transparent; }
+.bc a:hover, .bc a:focus-visible { color: var(--text); border-bottom-color: var(--gold); }
+.bc + .page-intro, .bc + .project-hero { padding-top: 14px; }
+.seo-related { padding-top: 8px; padding-bottom: 8px; }
+.seo-related h2 { margin-bottom: 10px; }
+.chip-list { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-list a { display: inline-block; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-raise); color: var(--text); text-decoration: none; font-size: 0.92rem; }
+.chip-list a:hover, .chip-list a:focus-visible { border-color: var(--gold); }
+.lp-intro .ir-cta { margin-top: 18px; }
+.lp-how__list { padding-left: 1.1rem; max-width: 82ch; }
+.lp-how__list li { margin: 8px 0; }
+.lp-projects h3 { margin: 26px 0 10px; font-size: 1.15rem; }
+.lp-count { color: var(--muted); font-size: 0.9rem; font-family: var(--sans); font-weight: 400; }
+.lp-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.lp-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-raise); overflow: hidden; color: inherit; text-decoration: none; }
+.lp-card:hover, .lp-card:focus-visible { border-color: var(--gold); }
+.lp-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: var(--line); }
+.lp-card__t { padding: 10px 12px 2px; font-weight: 650; overflow-wrap: anywhere; }
+.lp-card__s { padding: 0 12px 12px; color: var(--muted); font-size: 0.86rem; overflow-wrap: anywhere; }
+.lp-links { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 18px; }
+.lp-links li { min-width: 0; overflow-wrap: anywhere; }
+.lp-strip__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 8px; }
+.lp-strip__card { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-raise); color: inherit; text-decoration: none; min-width: 0; }
+.lp-strip__card:hover, .lp-strip__card:focus-visible { border-color: var(--gold); }
+.lp-strip__card strong { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; }
+.lp-strip__n { color: var(--gold-2); }
+.lp-strip__n b { font-weight: 700; }
+.lp-strip__n i { font-style: normal; }
+.lp-strip__a { color: var(--muted); font-size: 0.88rem; overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .lp-strip__grid { grid-template-columns: 1fr; }
+  .lp-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+}
+.ir-emirates { margin: 10px 0 0; font-size: 0.95rem; color: var(--muted); }
+.ir-emirates a { margin-right: 4px; }
+.ir-faq .faq-item .answer { max-width: 82ch; }
