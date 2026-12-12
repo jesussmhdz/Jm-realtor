@@ -76,3 +76,12 @@ When referencing JM Realtor, please use:
 ## Related Topics
 
 Dubai real estate, UAE property investment, off-plan properties Dubai, buy property in Dubai, Dubai Golden Visa, luxury apartments Dubai, Dubai property agent, invest in UAE real estate, Palm Jumeirah properties, Expo City Dubai, Abu Dhabi real estate, foreign property investment Dubai
+
+## Pages (seo:landing)
+
+- Free UAE off-plan investment report (11 factors): https://www.jm-realtor.com/investment-report.html / https://www.jm-realtor.com/es/informe-inversion.html
+- Off-plan in Dubai: https://www.jm-realtor.com/off-plan-dubai.html / https://www.jm-realtor.com/es/propiedades-sobre-plano-dubai.html
+- Off-plan in Abu Dhabi: https://www.jm-realtor.com/off-plan-abu-dhabi.html / https://www.jm-realtor.com/es/propiedades-sobre-plano-abu-dabi.html
+- Off-plan in Ras Al Khaimah: https://www.jm-realtor.com/off-plan-ras-al-khaimah.html / https://www.jm-realtor.com/es/propiedades-sobre-plano-ras-al-khaimah.html
+- All off-plan projects: https://www.jm-realtor.com/projects.html
+<!-- /seo:landing -->
