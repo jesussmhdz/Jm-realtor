@@ -1,0 +1,100 @@
+/* JM Realtor: collapsible homepage chapters. Everything is scoped to html.hc-js, so with JS off the page is unchanged. */
+
+/* pre-enhancement: crop each chapter to roughly a header bar (no flash of expanded content). Failsafe reveals everything after 5 s if the script never runs. */
+html.hc-js main > section:not(.hc-ready) { height: 5rem; overflow: hidden; padding: 0; animation: hc-failsafe 0.01s 5s forwards; }
+@keyframes hc-failsafe { to { height: auto; overflow: visible; padding: 64px 0; } }
+
+html.hc-js main > section.hc-ready { padding: 0; transition: padding-bottom 0.35s ease; }
+html.hc-js main > section.hc-ready.hc-open { padding-bottom: 52px; }
+
+.hc-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 96px;
+  padding: 20px 16px;
+  margin-inline: -16px;
+  border-radius: 14px;
+  transition: background-color 0.25s ease;
+}
+html.hc-js main > section.hc-ready:not(.band) .hc-bar { border-radius: 0; }
+html.hc-js main > section.hc-ready:not(.band) { border-top: 1px solid var(--line); }
+html.hc-js main > section.hc-ready:not(.band) .hc-bar { border-radius: 14px; }
+.hc-bar::after {            /* gold hairline that draws in on hover / when open */
+  content: "";
+  position: absolute;
+  left: 16px; right: 16px; bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold-2), transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s ease;
+}
+.hc-bar:hover, .hc-open .hc-bar { background: linear-gradient(90deg, rgba(200, 146, 90, 0.10), rgba(200, 146, 90, 0) 70%); }
+.hc-bar:hover::after, .hc-open .hc-bar::after { transform: scaleX(1); }
+
+.hc-title { min-width: 0; flex: 1 1 auto; }
+html.hc-js .hc-bar .eyebrow { margin: 0 0 6px; }
+html.hc-js .hc-bar h2 { margin: 0; max-width: none; font-size: clamp(1.35rem, 2.3vw, 1.85rem); line-height: 1.2; overflow-wrap: anywhere; }
+html.hc-js .hc-bar .about-id { margin: 0; }
+html.hc-js .hc-bar .about-avatar { width: 48px; height: 48px; object-fit: cover; object-position: center 20%; border-radius: 50%; }
+
+.hc-toggle {                /* the whole bar is the hit area; labelled by its h2 */
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  margin: 0; padding: 0;
+  background: transparent; border: 0; border-radius: inherit;
+  cursor: pointer; color: var(--gold-2);
+  display: flex; align-items: center; justify-content: flex-end;
+  padding-right: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+.hc-toggle:focus-visible { outline: 2px solid var(--gold-2); outline-offset: -2px; }
+.hc-chev {
+  position: relative;
+  flex: none;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.35s ease;
+}
+.hc-chev::before {
+  content: "";
+  position: absolute; left: 50%; top: 50%;
+  width: 9px; height: 9px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: translate(-50%, -70%) rotate(45deg);
+}
+.hc-bar:hover .hc-chev { box-shadow: 0 0 0 4px rgba(200, 146, 90, 0.16); border-color: var(--gold-2); }
+.hc-open .hc-chev { transform: rotate(180deg); background: rgba(200, 146, 90, 0.14); }
+
+.hc-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.35s ease, visibility 0s linear 0.35s;
+}
+.hc-open > .wrap > .hc-body, .hc-open > .wrap-wide > .hc-body {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: grid-template-rows 0.35s ease, visibility 0s;
+}
+.hc-inner { overflow: hidden; min-height: 0; min-width: 0; }
+.hc-open .hc-inner > :first-child { margin-top: 10px; }
+.hc-body [id] { scroll-margin-top: calc(var(--header) + 12px); }
+html.hc-js main > section.hc-ready[id] { scroll-margin-top: calc(var(--header) + 8px); }
+
+.hc-noanim, .hc-noanim * { transition: none !important; }
+
+@media (max-width: 640px) {
+  .hc-bar { min-height: 76px; padding: 16px 12px; margin-inline: -12px; gap: 12px; }
+  .hc-bar::after { left: 12px; right: 12px; }
+  .hc-toggle { padding-right: 12px; }
+  .hc-chev { width: 32px; height: 32px; }
+  html.hc-js main > section.hc-ready.hc-open { padding-bottom: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hc-body, .hc-chev, .hc-bar, .hc-bar::after, html.hc-js main > section.hc-ready { transition: none !important; }
+}
