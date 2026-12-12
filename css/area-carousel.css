@@ -1,0 +1,54 @@
+/* JM Realtor: area cards open their projects in a left-to-right carousel (js/area-carousel.js). Only active under html.ac-js / html.ac-on. */
+html.ac-js .area-section:not(.ac-open),
+html.ac-on .area-section:not(.ac-open) { display: none; }
+html.ac-on .city-block { grid-template-columns: minmax(0, 1fr); }
+html.ac-on .area-section.ac-open { grid-template-columns: minmax(0, 1fr); min-width: 0; border-top: 0; padding-top: 4px; }
+html.ac-on .area-section.ac-open > .ac-head { order: 0; }
+html.ac-on .area-section.ac-open > .ac-car { order: 1; }
+html.ac-on .area-section.ac-open > .area-intro { order: 2; margin-top: 8px; }
+html.ac-on .area-section > .area-sub { display: none; }   /* empty shells: the cards now live in the carousel */
+
+.area-card.is-active { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold), 0 10px 28px rgba(0, 0, 0, 0.28); }
+.area-card.is-active .area-card__body em::after { content: " \2193"; }
+
+.ac-head { display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; padding: 12px 14px 12px 18px; border: 1px solid var(--gold); border-radius: 14px; background: var(--bg-raise); }
+.ac-head__text { flex: 1 1 220px; min-width: 0; display: flex; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; }
+.ac-title { margin: 0; font-family: var(--serif); font-weight: 500; font-size: clamp(1.3rem, 2.4vw, 1.7rem); letter-spacing: -0.02em; }
+.ac-count { color: var(--gold-2); font-weight: 700; font-size: 0.92rem; }
+.ac-head__ctrl { display: flex; align-items: center; gap: 10px; flex: none; }
+.ac-btn {
+  flex: none; width: 40px; height: 40px; border-radius: 50%; padding: 0; cursor: pointer;
+  border: 1px solid var(--gold); background: transparent; color: var(--gold-2);
+  font: 700 1.6rem/1 var(--sans, system-ui, sans-serif); display: grid; place-items: center;
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.ac-btn:hover { background: var(--gold); color: var(--gold-ink); box-shadow: 0 0 0 4px rgba(200, 146, 90, 0.16); }
+.ac-btn:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.ac-btn--prev, .ac-btn--next { padding-bottom: 4px; }
+.ac-btn--close { font-size: 1.5rem; margin-left: 6px; border-color: var(--line); color: var(--muted); }
+.ac-btn--close:hover { border-color: var(--gold); }
+.ac-head:has(+ .ac-car.is-static) .ac-btn--prev, .ac-head:has(+ .ac-car.is-static) .ac-btn--next { display: none; }
+
+.ac-car { position: relative; min-width: 0; }
+.ac-track {
+  position: relative; display: flex; flex-wrap: nowrap; gap: 18px; min-width: 0;
+  overflow-x: auto; overflow-y: hidden; scroll-behavior: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  padding-block: 6px; margin-block: -6px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+}
+.ac-track::-webkit-scrollbar { display: none; }
+.ac-track > .project-card { flex: 0 0 min(360px, 84%); min-width: 0; }
+.ac-track > .project-card[data-search-miss="true"] { display: none !important; }
+.ac-car.is-static .ac-track { -webkit-mask-image: none; mask-image: none; overflow-x: hidden; }
+.ac-car.is-static .ac-track > .project-card { flex-basis: min(360px, 100%); }
+@media (max-width: 640px) {
+  .ac-head { padding: 10px 12px 10px 14px; }
+  .ac-btn { width: 36px; height: 36px; font-size: 1.45rem; }
+  .ac-track > .project-card { flex-basis: min(340px, 86%); }
+}
+
+/* long values in the area facts must wrap instead of pushing the page wider than the screen */
+html.ac-on .area-section.ac-open .area-data dd { white-space: normal; overflow-wrap: anywhere; }
+html.ac-on .area-section.ac-open .area-intro > * { min-width: 0; }
