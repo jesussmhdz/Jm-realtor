@@ -154,6 +154,163 @@
     window.addEventListener("load", function () { if (location.hash) go(location.hash, false); });
   }
 
+
+  /* ===== Project carousels: every .cards grid on the home becomes a seamless horizontal auto-passing row =====
+     Real cards stay the only indexable/interactive-by-keyboard ones; aria-hidden clones (rebuilt whenever an original changes,
+     so EN/ES text, prices and share data stay in sync) make the loop endless. Pauses on hover / focus / touch, resumes after a pause. */
+  var REDUCED = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var SPEED = 42;          // px per second, right to left
+  var IDLE_MS = 2600;      // resume after touch / click / wheel
+  var LABELS = { en: ["Previous projects", "Next projects"], es: ["Proyectos anteriores", "Siguientes proyectos"] };
+  var carousels = [];
+
+  function lang() { return document.documentElement.lang === "es" ? "es" : "en"; }
+
+  function Carousel(track, idx) {
+    var self = this;
+    var originals = Array.prototype.slice.call(track.children);
+    var K = 0, setW = 0, step = 0;
+    var pos = 0, lastRead = 0, last = 0, raf = 0;
+    var hover = false, focus = false, touching = false, lastInput = 0, smoothUntil = 0, visible = false, normTimer = 0, syncTimer = 0;
+
+    var car = document.createElement("div");
+    car.className = "hc-car";
+    var ctrl = document.createElement("div");
+    ctrl.className = "hc-car__ctrl";
+    var prev = document.createElement("button"), next = document.createElement("button");
+    [prev, next].forEach(function (b, i) {
+      b.type = "button";
+      b.className = "hc-car__btn hc-car__btn--" + (i ? "next" : "prev");
+      ctrl.appendChild(b);
+    });
+    function labels() { var L = LABELS[lang()]; prev.setAttribute("aria-label", L[0]); next.setAttribute("aria-label", L[1]); }
+    labels();
+    new MutationObserver(labels).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
+    track.parentNode.insertBefore(car, track);
+    car.appendChild(ctrl);
+    car.appendChild(track);
+    track.classList.add("hc-track");
+    track.setAttribute("role", "group");
+    if (!track.getAttribute("aria-label")) track.setAttribute("aria-label", lang() === "es" ? "Proyectos" : "Projects");
+
+    function makeClone(src) {
+      var c = src.cloneNode(true);
+      c.classList.add("hc-clone");
+      c.setAttribute("aria-hidden", "true");
+      c.removeAttribute("id");
+      Array.prototype.forEach.call(c.querySelectorAll("[id]"), function (n) { n.removeAttribute("id"); });
+      Array.prototype.forEach.call(c.querySelectorAll("a, button, input, select, textarea, [tabindex]"), function (n) { n.setAttribute("tabindex", "-1"); });
+      return c;
+    }
+    function clearClones() {
+      Array.prototype.forEach.call(track.querySelectorAll(":scope > .hc-clone"), function (n) { n.remove(); });
+    }
+    function build() {
+      var oldSetW = setW, sl = track.scrollLeft;
+      clearClones();
+      var first = originals[0];
+      if (!first || !track.clientWidth) return;
+      var stepNow = originals.length > 1 ? originals[1].offsetLeft - first.offsetLeft : first.offsetWidth + 18;
+      var sw = stepNow * originals.length;
+      if (!(sw > 0)) return;
+      K = Math.ceil(track.clientWidth / sw) + 3;     // 1 set before + enough after to cover the viewport and a manual step
+      var before = document.createDocumentFragment(), after = document.createDocumentFragment(), i, k;
+      for (i = 0; i < originals.length; i++) before.appendChild(makeClone(originals[i]));
+      track.insertBefore(before, first);
+      for (k = 0; k < K - 2; k++) for (i = 0; i < originals.length; i++) after.appendChild(makeClone(originals[i]));
+      track.appendChild(after);
+      step = stepNow; setW = sw;
+      var frac = oldSetW ? (((sl - oldSetW) % oldSetW) + oldSetW) % oldSetW / oldSetW : 0;
+      pos = setW * (1 + frac);
+      track.scrollLeft = pos; lastRead = track.scrollLeft;
+    }
+    function normalize() {
+      if (!setW) return;
+      var sl = track.scrollLeft, n = sl;
+      while (n >= 2 * setW) n -= setW;
+      while (n < setW) n += setW;
+      if (n !== sl) { track.scrollLeft = n; pos = n; lastRead = track.scrollLeft; }
+    }
+    function input() { lastInput = Date.now(); }
+    function canRun() {
+      if (REDUCED || !setW || !visible || document.hidden || hover || focus || touching) return false;
+      if (Date.now() - lastInput < IDLE_MS || Date.now() < smoothUntil) return false;
+      var sec = track.closest("main > section");
+      return !sec || !sec.classList.contains("hc-ready") || sec.classList.contains("hc-open");
+    }
+    function frame(t) {
+      raf = requestAnimationFrame(frame);
+      var dt = Math.min(0.05, (t - last) / 1000); last = t;
+      if (!canRun()) { pos = track.scrollLeft; lastRead = pos; return; }
+      var cur = track.scrollLeft;
+      if (Math.abs(cur - lastRead) > 1.5) pos = cur;           // someone else scrolled it
+      pos += SPEED * dt;
+      if (pos >= 2 * setW) pos -= setW;
+      track.scrollLeft = pos; lastRead = track.scrollLeft;
+    }
+    function startLoop() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+
+    function stepBy(dir) {
+      input();
+      var idx = track.scrollLeft / step, target;
+      target = dir > 0 ? (Math.floor(idx + 0.02) + 1) * step : (Math.ceil(idx - 0.02) - 1) * step;
+      smoothUntil = Date.now() + 900;
+      try { track.scrollTo({ left: target, behavior: REDUCED ? "auto" : "smooth" }); } catch (e) { track.scrollLeft = target; }
+      clearTimeout(normTimer);
+      normTimer = setTimeout(normalize, 1000);
+    }
+    prev.addEventListener("click", function () { stepBy(-1); });
+    next.addEventListener("click", function () { stepBy(1); });
+
+    track.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hover = true; });
+    track.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") { hover = false; input(); lastInput -= IDLE_MS - 500; } });
+    car.addEventListener("focusin", function () { focus = true; });
+    car.addEventListener("focusout", function (e) { if (!car.contains(e.relatedTarget)) { focus = false; input(); } });
+    track.addEventListener("touchstart", function () { touching = true; input(); }, { passive: true });
+    track.addEventListener("touchend", function () { touching = false; input(); }, { passive: true });
+    track.addEventListener("touchcancel", function () { touching = false; input(); }, { passive: true });
+    track.addEventListener("wheel", input, { passive: true });
+    track.addEventListener("keydown", input);
+    track.addEventListener("scroll", function () {
+      if (touching || Date.now() < smoothUntil) return;
+      clearTimeout(normTimer);
+      normTimer = setTimeout(function () { if (!touching && Date.now() >= smoothUntil && (!raf || !canRun())) normalize(); }, 160);
+    }, { passive: true });
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { visible = es[es.length - 1].isIntersecting; }, { threshold: 0.05 }).observe(track);
+    } else visible = true;
+
+    // keep clones in sync with the originals (language toggle, currency toggle, share data)
+    var mo = new MutationObserver(function () {
+      clearTimeout(syncTimer);
+      syncTimer = setTimeout(build, 200);
+    });
+    originals.forEach(function (o) {
+      mo.observe(o, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["data-aed", "data-share-url", "data-share-title", "data-share-text", "href", "alt", "src"] });
+    });
+    var rt = 0, lastW = track.clientWidth;
+    window.addEventListener("resize", function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { if (track.clientWidth !== lastW) { lastW = track.clientWidth; build(); } }, 200);
+    });
+
+    build();
+    startLoop();
+    this.build = build; this.track = track;
+  }
+
+  function initCarousels() {
+    var grids = main.querySelectorAll(".cards");
+    for (var i = 0; i < grids.length; i++) {
+      if (grids[i].children.length >= 1 && !grids[i].classList.contains("hc-track")) carousels.push(new Carousel(grids[i], i));
+    }
+    if (window.JMChapters) window.JMChapters.carousels = carousels.length;
+  }
+  if (document.readyState === "complete") setTimeout(initCarousels, 0);
+  else window.addEventListener("load", function () { setTimeout(initCarousels, 0); });
+
   window.JMChapters = {
     open: function (id) { var t = document.getElementById(id), c = t && chapterOf(t); if (c) set(c, true); },
     close: function (id) { var t = document.getElementById(id), c = t && chapterOf(t); if (c) set(c, false); },
