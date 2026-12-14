@@ -8,8 +8,27 @@
     return typeof id === "string" && /^G-[A-Z0-9]+$/.test(id) && id !== "G-XXXXXXXXXX";
   }
 
+  // GA4 gate (same rules as the inline snippet in every page <head>): only on the production
+  // hosts, never for automated browsers (navigator.webdriver) and never when opted out.
+  function gaAllowedHere() {
+    if (typeof window.__jmGaAllowed === "boolean") return window.__jmGaAllowed;
+    try {
+      var h = location.hostname;
+      if (h !== "www.jm-realtor.com" && h !== "jm-realtor.com") return false;
+      if (navigator.webdriver === true) return false;
+      try { if (localStorage.getItem("jm-ga-optout") === "1") return false; } catch (e) {}
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
   function loadGoogleAnalytics() {
     if (!gaMeasurementIdIsReal(GA_MEASUREMENT_ID)) return;
+    if (!gaAllowedHere()) {
+      window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+      return;
+    }
     // Head already loads gtag. Skip a second injection so we do not send a duplicate page view.
     if (typeof window.gtag === "function") return;
     window.dataLayer = window.dataLayer || [];
@@ -24,6 +43,7 @@
 
   function track(name, data) {
     if (!gaMeasurementIdIsReal(GA_MEASUREMENT_ID) || typeof window.gtag !== "function") return;
+    if (!gaAllowedHere()) return;
     var allowed = {
       lead_form_submitted: true,
       whatsapp_click: true,
