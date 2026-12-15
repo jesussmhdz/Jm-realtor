@@ -64,7 +64,7 @@
   var DASH = "\u2014";
   function money(aed) { if (neutral) return DASH; var c = cur(); return c + " " + fmt(toC(aed), c === "AED"); }
   function pct(x) { return (Math.round(x * 100) / 100).toLocaleString(loc(), { maximumFractionDigits: 2 }); }
-  function inputVal(aed) { return String(Math.round(toC(aed) * 100) / 100); }
+  function inputVal(aed) { return window.jmNum.fmt(toC(aed), 2); }
 
   /* state: money in AED, premium % kept as a number */
   var S = { orig: 820000, sell: 836400, pct: 2, admin: 820, noc: 5250 };
@@ -177,10 +177,10 @@
 
   function setPremiumFromSell() { S.pct = S.orig ? (S.sell - S.orig) / S.orig * 100 : 0; }
   function onMoney(key) {
-    var v = Math.max(0, toA(num(el[key].value)));
+    var v = Math.max(0, toA(window.jmNum.parse(el[key].value)));
     if (key === "orig") { S.orig = v; S.sell = S.orig * (1 + S.pct / 100); paintMoneyInputs("orig"); }
     else if (key === "sell") { S.sell = v; setPremiumFromSell(); paintMoneyInputs("sell"); }
-    else if (key === "prem") { S.sell = Math.max(0, S.orig + toA(num(el.prem.value))); setPremiumFromSell(); paintMoneyInputs("prem"); }
+    else if (key === "prem") { S.sell = Math.max(0, S.orig + toA(window.jmNum.parse(el.prem.value))); setPremiumFromSell(); paintMoneyInputs("prem"); }
     else if (key === "prempct") { S.pct = Math.max(-100, num(el.prempct.value)); S.sell = S.orig * (1 + S.pct / 100); paintMoneyInputs("prempct"); }
     else if (key === "admin") S.admin = v;
     else if (key === "noc") S.noc = v;

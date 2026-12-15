@@ -39,6 +39,7 @@
 <script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2"></script>
+<script src="/js/num-format.js?v=20261216-sep1"></script>
 <script src="/js/area.js?v=20261129-fx2"></script>
 
 <!-- GA4 G-0FSP4HSYG3: loads only on www.jm-realtor.com / jm-realtor.com, not for automated browsers (navigator.webdriver) and not when opted out (?jm-ga=off / ?jm-ga=on) -->
@@ -131,10 +132,10 @@
 <section class="wrap tool" id="roi">
   <h2>Investment and ROI calculator</h2>
   <div class="tool-grid"><form class="form-grid tool-form" onsubmit="return false">
-    <div><label for="roi-price">Purchase price (<span data-cur-label>AED</span>)</label><input id="roi-price" type="number" inputmode="decimal" step="any" min="0" value="2000000" data-money></div>
-    <div><label for="roi-rent">Annual rent (<span data-cur-label>AED</span>)</label><input id="roi-rent" type="number" inputmode="decimal" step="any" min="0" value="140000" data-money></div>
-    <div><label for="roi-service">Service charges per year (<span data-cur-label>AED</span>)</label><input id="roi-service" type="number" inputmode="decimal" step="any" min="0" value="20000" data-money></div>
-    <div><label for="roi-other">Other one-off costs (<span data-cur-label>AED</span>)</label><input id="roi-other" type="number" inputmode="decimal" step="any" min="0" value="10000" data-money></div>
+    <div><label for="roi-price">Purchase price (<span data-cur-label>AED</span>)</label><input id="roi-price" type="text" inputmode="decimal" autocomplete="off" data-num value="2000000" data-money></div>
+    <div><label for="roi-rent">Annual rent (<span data-cur-label>AED</span>)</label><input id="roi-rent" type="text" inputmode="decimal" autocomplete="off" data-num value="140000" data-money></div>
+    <div><label for="roi-service">Service charges per year (<span data-cur-label>AED</span>)</label><input id="roi-service" type="text" inputmode="decimal" autocomplete="off" data-num value="20000" data-money></div>
+    <div><label for="roi-other">Other one-off costs (<span data-cur-label>AED</span>)</label><input id="roi-other" type="text" inputmode="decimal" autocomplete="off" data-num value="10000" data-money></div>
     <div><label for="roi-fee">Registration fee (%)</label><input id="roi-fee" type="number" inputmode="decimal" step="any" min="0" value="4"></div>
     <div><label for="roi-vacancy">Vacancy allowance (%)</label><input id="roi-vacancy" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
     <div><label for="roi-growth">Your assumed price growth per year (%)</label><input id="roi-growth" type="number" inputmode="decimal" step="any" min="0" value="3"></div>
@@ -146,11 +147,11 @@
 <section class="wrap tool" id="mortgage">
   <h2>Mortgage calculator</h2>
   <div class="tool-grid"><form class="form-grid tool-form" onsubmit="return false">
-    <div><label for="m-price">Property price (<span data-cur-label>AED</span>)</label><input id="m-price" type="number" inputmode="decimal" step="any" min="0" value="2000000" data-money></div>
+    <div><label for="m-price">Property price (<span data-cur-label>AED</span>)</label><input id="m-price" type="text" inputmode="decimal" autocomplete="off" data-num value="2000000" data-money></div>
     <div><label for="m-buyer">Buyer</label><select id="m-buyer"><option value="expat">Expatriate</option><option value="national">UAE national</option></select></div>
     <div><label for="m-first">First home in the UAE?</label><select id="m-first"><option value="yes">Yes</option><option value="no">No, second or later</option></select></div>
     <div class="check"><label><input id="m-offplan" type="checkbox"> Off-plan property</label></div>
-    <div><label for="m-loan">Loan you want (0 = maximum) (<span data-cur-label>AED</span>)</label><input id="m-loan" type="number" inputmode="decimal" step="any" min="0" value="0" data-money></div>
+    <div><label for="m-loan">Loan you want (0 = maximum) (<span data-cur-label>AED</span>)</label><input id="m-loan" type="text" inputmode="decimal" autocomplete="off" data-num value="0" data-money></div>
     <div><label for="m-rate">Interest rate (your bank’s offer) (% a year)</label><input id="m-rate" type="number" inputmode="decimal" step="any" min="0" value="4.5"></div>
     <div><label for="m-years">Term (years, max 25)</label><input id="m-years" type="number" inputmode="decimal" step="1" min="0" value="25" max="25"></div>
     <div class="tool-reset"><button type="button" class="btn btn-ghost" data-tool-reset>Reset</button></div>
@@ -160,11 +161,11 @@
 <section class="wrap tool" id="golden-visa">
   <h2>Golden Visa eligibility checker</h2>
   <div class="tool-grid"><form class="form-grid tool-form" onsubmit="return false">
-    <div><label for="gv-value">Total value of your UAE property (<span data-cur-label>AED</span>)</label><input id="gv-value" type="number" inputmode="decimal" step="any" min="0" value="2000000" data-money></div>
+    <div><label for="gv-value">Total value of your UAE property (<span data-cur-label>AED</span>)</label><input id="gv-value" type="text" inputmode="decimal" autocomplete="off" data-num value="2000000" data-money></div>
     <div><label for="gv-type">Property</label><select id="gv-type"><option value="ready">Completed, title deed in my name</option><option value="offplan">Off-plan</option></select></div>
     <div><label for="gv-emirate">Emirate</label><select id="gv-emirate"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Ras Al Khaimah</option><option>Other emirate</option></select></div>
-    <div><label for="gv-loan">Outstanding mortgage (0 if none) (<span data-cur-label>AED</span>)</label><input id="gv-loan" type="number" inputmode="decimal" step="any" min="0" value="0" data-money></div>
-    <div><label for="gv-paid">Paid to the developer so far (off-plan) (<span data-cur-label>AED</span>)</label><input id="gv-paid" type="number" inputmode="decimal" step="any" min="0" value="0" data-money></div>
+    <div><label for="gv-loan">Outstanding mortgage (0 if none) (<span data-cur-label>AED</span>)</label><input id="gv-loan" type="text" inputmode="decimal" autocomplete="off" data-num value="0" data-money></div>
+    <div><label for="gv-paid">Paid to the developer so far (off-plan) (<span data-cur-label>AED</span>)</label><input id="gv-paid" type="text" inputmode="decimal" autocomplete="off" data-num value="0" data-money></div>
     <div class="check"><label><input id="gv-dev" type="checkbox" checked> Bought from an approved local developer (off-plan)</label></div>
     <div class="check"><label><input id="gv-bank" type="checkbox" checked> Mortgage from an approved local bank</label></div>
     <div class="check"><label><input id="gv-ins" type="checkbox" checked> Health insurance for me and my family</label></div>
@@ -176,7 +177,7 @@
   <h2>Off-plan payment plan calculator</h2>
   <div class="chips" role="group" aria-label="Plan presets"><button type="button" class="chip" data-preset="10/40/50/0">10/40/50</button><button type="button" class="chip" data-preset="20/30/50/0">20/30/50</button><button type="button" class="chip" data-preset="50/0/50/0">50/50</button><button type="button" class="chip" data-preset="40/0/60/0">40/60</button><button type="button" class="chip" data-preset="5/30/65/0">35/65</button><button type="button" class="chip" data-preset="10/30/0/60">Post-handover 60%</button></div>
   <div class="tool-grid"><form class="form-grid tool-form" onsubmit="return false">
-    <div><label for="pp-price">Property price (<span data-cur-label>AED</span>)</label><input id="pp-price" type="number" inputmode="decimal" step="any" min="0" value="1500000" data-money></div>
+    <div><label for="pp-price">Property price (<span data-cur-label>AED</span>)</label><input id="pp-price" type="text" inputmode="decimal" autocomplete="off" data-num value="1500000" data-money></div>
     <div><label for="pp-booking">On booking (%)</label><input id="pp-booking" type="number" inputmode="decimal" step="any" min="0" value="10"></div>
     <div><label for="pp-constr">During construction (%)</label><input id="pp-constr" type="number" inputmode="decimal" step="any" min="0" value="40"></div>
     <div><label for="pp-handover">On handover (%)</label><input id="pp-handover" type="number" inputmode="decimal" step="any" min="0" value="50"></div>
@@ -194,10 +195,10 @@
   <p class="rc-contacts"><a href="https://wa.me/971526259218">WhatsApp +971 52 625 9218</a><span aria-hidden="true"> · </span><span>jm-realtor.com</span><span aria-hidden="true"> · </span><span>@jesusmrealtor</span></p>
   <div class="tool-grid rc-grid"><form class="form-grid tool-form rc-form" id="rc-form" onsubmit="return false">
     <h3 class="rc-h">Deal</h3>
-    <div><label for="rc-orig">Original price <span data-cur-label>AED</span></label><input id="rc-orig" type="number" inputmode="decimal" step="any" min="0" value="820000"></div>
-    <div><label for="rc-sell">Selling price <span data-cur-label>AED</span></label><input id="rc-sell" type="number" inputmode="decimal" step="any" min="0" value="836400"></div>
+    <div><label for="rc-orig">Original price <span data-cur-label>AED</span></label><input id="rc-orig" type="text" inputmode="decimal" autocomplete="off" data-num value="820000"></div>
+    <div><label for="rc-sell">Selling price <span data-cur-label>AED</span></label><input id="rc-sell" type="text" inputmode="decimal" autocomplete="off" data-num value="836400"></div>
     <div><label for="rc-prempct">Premium %</label><input id="rc-prempct" type="number" inputmode="decimal" step="any" value="2"></div>
-    <div><label for="rc-prem">Premium <span data-cur-label>AED</span></label><input id="rc-prem" type="number" inputmode="decimal" step="any" value="16400"></div>
+    <div><label for="rc-prem">Premium <span data-cur-label>AED</span></label><input id="rc-prem" type="text" inputmode="decimal" autocomplete="off" data-num data-neg value="16400"></div>
     <p class="rc-note" id="rc-premnote" aria-live="polite"></p>
     <div><label for="rc-paid">Already paid to developer %</label><input id="rc-paid" type="number" inputmode="decimal" step="any" min="0" max="100" value="25"></div>
     <div><label for="rc-thr">Resale policy threshold %</label><input id="rc-thr" type="number" inputmode="decimal" step="any" min="0" max="100" value="30"></div>
@@ -206,8 +207,8 @@
     <div><label for="rc-gov">Government fee % <small>on selling price</small></label><input id="rc-gov" type="number" inputmode="decimal" step="any" min="0" value="2"></div>
     <div><label for="rc-agency">Agency fee % <small>on selling price</small></label><input id="rc-agency" type="number" inputmode="decimal" step="any" min="0" value="2"></div>
     <div><label for="rc-vat">VAT on agency %</label><input id="rc-vat" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
-    <div><label for="rc-admin">Admin fee <span data-cur-label>AED</span></label><input id="rc-admin" type="number" inputmode="decimal" step="any" min="0" value="820"></div>
-    <div><label for="rc-noc">NOC fee <span data-cur-label>AED</span></label><input id="rc-noc" type="number" inputmode="decimal" step="any" min="0" value="5250"></div>
+    <div><label for="rc-admin">Admin fee <span data-cur-label>AED</span></label><input id="rc-admin" type="text" inputmode="decimal" autocomplete="off" data-num value="820"></div>
+    <div><label for="rc-noc">NOC fee <span data-cur-label>AED</span></label><input id="rc-noc" type="text" inputmode="decimal" autocomplete="off" data-num value="5250"></div>
     <div><label for="rc-eur">EUR rate (optional) <small>AED per 1 EUR</small></label><input id="rc-eur" type="number" inputmode="decimal" step="any" min="0" placeholder="4.0240"></div>
   <div class="tool-reset"><button type="button" class="btn btn-ghost" id="rc-reset">Reset</button></div>
   </form><div class="rc-out" id="rc-out" aria-live="polite"></div></div>
@@ -230,7 +231,7 @@
   function pct(x){ return (Math.round(x*100)/100).toLocaleString(es()?"es-ES":"en-GB")+"%"; }
   // money inputs keep their AED value in data-aed-val
   var mins=[].slice.call(root.querySelectorAll("input[data-money]"));
-  mins.forEach(function(i){ i.setAttribute("data-aed-val", i.value); i.addEventListener("input",function(){ i.setAttribute("data-aed-val", i.value===""?"":toA(parseFloat(i.value)||0)); }); });
+  mins.forEach(function(i){ i.setAttribute("data-aed-val", i.value); i.addEventListener("input",function(){ i.setAttribute("data-aed-val", i.value===""?"":toA(jmNum.parse(i.value))); }); });
   function A(id){ var i=document.getElementById(id); return parseFloat(i.getAttribute("data-aed-val"))||0; }
   function N(id){ return parseFloat(document.getElementById(id).value)||0; }
   function V(id){ return document.getElementById(id).value; }
@@ -243,7 +244,7 @@
   function dashRows(labels){ return labels.map(function(l){ return row(l,DASH); }).join(""); }
   function syncCurrency(){
     var c=cur();
-    mins.forEach(function(i){ if(i.getAttribute("data-aed-val")===""){ i.value=""; return; } var a=parseFloat(i.getAttribute("data-aed-val"))||0; i.value=Math.round(toC(a)); });
+    mins.forEach(function(i){ if(i.getAttribute("data-aed-val")===""){ i.value=""; return; } var a=parseFloat(i.getAttribute("data-aed-val"))||0; jmNum.set(i,Math.round(toC(a)),0); });
     root.querySelectorAll("[data-cur-label]").forEach(function(s){ s.textContent=c; });
     calcAll();
   }
@@ -466,7 +467,7 @@
   <span>WhatsApp</span>
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
-<script src="/js/resale-calc.js?v=20261215-wa2" defer></script>
+<script src="/js/resale-calc.js?v=20261216-sep1" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
