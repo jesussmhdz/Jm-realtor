@@ -151,6 +151,16 @@
     el.wa.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
   }
 
+  // Reset: back to the defaults written in the HTML (money values are AED there). Currency and language stay as they are.
+  var resetBtn = $("rc-reset");
+  if (resetBtn) resetBtn.addEventListener("click", function () {
+    S.orig = num(el.orig.defaultValue); S.sell = num(el.sell.defaultValue); S.pct = num(el.prempct.defaultValue);
+    S.admin = num(el.admin.defaultValue); S.noc = num(el.noc.defaultValue);
+    ["paid", "thr", "gov", "agency", "vat", "eur"].forEach(function (k) { el[k].value = el[k].defaultValue; });
+    [].forEach.call(el.emirate.options, function (o) { o.selected = o.defaultSelected; });
+    paintMoneyInputs(); render();
+  });
+
   function setPremiumFromSell() { S.pct = S.orig ? (S.sell - S.orig) / S.orig * 100 : 0; }
   function onMoney(key) {
     var v = Math.max(0, toA(num(el[key].value)));

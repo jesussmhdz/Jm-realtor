@@ -34,7 +34,7 @@
 <link rel="manifest" href="/favicon/manifest.json">
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
-<link rel="stylesheet" href="/css/resale-calc.css?v=20261215-rc1">
+<link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2"></script>
 <script src="/js/area.js?v=20261129-fx2"></script>
@@ -136,6 +136,7 @@
     <div><label for="roi-vacancy">Vacancy allowance (%)</label><input id="roi-vacancy" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
     <div><label for="roi-growth">Your assumed price growth per year (%)</label><input id="roi-growth" type="number" inputmode="decimal" step="any" min="0" value="3"></div>
     <div><label for="roi-years">Holding period (years)</label><input id="roi-years" type="number" inputmode="decimal" step="1" min="0" value="5"></div>
+    <div class="tool-reset"><button type="button" class="btn btn-ghost" data-tool-reset>Reset</button></div>
   </form><dl class="tool-out" id="roi-out"></dl></div>
   <p class="source-note">Your own assumptions. The Dubai Land Department registration fee is 4% of the price; change it for other emirates. Growth is an input, not a forecast.</p>
 </section>
@@ -149,6 +150,7 @@
     <div><label for="m-loan">Loan you want (0 = maximum) (<span data-cur-label>AED</span>)</label><input id="m-loan" type="number" inputmode="decimal" step="any" min="0" value="0" data-money></div>
     <div><label for="m-rate">Interest rate (your bank’s offer) (% a year)</label><input id="m-rate" type="number" inputmode="decimal" step="any" min="0" value="4.5"></div>
     <div><label for="m-years">Term (years, max 25)</label><input id="m-years" type="number" inputmode="decimal" step="1" min="0" value="25" max="25"></div>
+    <div class="tool-reset"><button type="button" class="btn btn-ghost" data-tool-reset>Reset</button></div>
   </form><dl class="tool-out" id="m-out"></dl></div>
   <p class="source-note">Loan-to-value caps follow the UAE Central Bank mortgage regulations: expatriates 80% on a first home up to AED 5 million and 70% above; UAE nationals 85% and 75%; 60% (expatriates) or 65% (nationals) on a second home; 50% on off-plan. Maximum term 25 years. Banks can lend less; the rate is your input.</p>
 </section>
@@ -163,6 +165,7 @@
     <div class="check"><label><input id="gv-dev" type="checkbox" checked> Bought from an approved local developer (off-plan)</label></div>
     <div class="check"><label><input id="gv-bank" type="checkbox" checked> Mortgage from an approved local bank</label></div>
     <div class="check"><label><input id="gv-ins" type="checkbox" checked> Health insurance for me and my family</label></div>
+    <div class="tool-reset"><button type="button" class="btn btn-ghost" data-tool-reset>Reset</button></div>
   </form><div class="tool-out" id="gv-out"></div></div>
   <p class="source-note">Rules as written by ICP (Federal Authority for Identity, Citizenship, Customs and Port Security), Golden Residency Guide, updated 10 September 2026: one or more properties worth at least AED 2,000,000 in total, fully owned and registered in your name, with any loan from an approved local bank; or one or more off-plan units worth at least AED 2,000,000 bought from an approved local real estate company authorised by the competent local authority; plus comprehensive health insurance. Residency: 10 years. For mortgaged property, Dubai Land Department asks for a bank letter showing AED 2 million paid; Abu Dhabi asks off-plan buyers for proof of AED 2 million paid to the developer. This is a guide, not a decision: the authorities decide.</p>
 </section>
@@ -178,6 +181,7 @@
     <div><label for="pp-inst">Construction instalments (number)</label><input id="pp-inst" type="number" inputmode="decimal" step="1" min="0" value="8"></div>
     <div><label for="pp-postm">Post-handover months (number)</label><input id="pp-postm" type="number" inputmode="decimal" step="1" min="0" value="24"></div>
     <div class="check"><label><input id="pp-dld" type="checkbox" checked> Add the 4% DLD fee at booking (Dubai)</label></div>
+    <div class="tool-reset"><button type="button" class="btn btn-ghost" data-tool-reset>Reset</button></div>
   </form><dl class="tool-out" id="pp-out"></dl></div>
   <p class="source-note">Use the developer’s official plan for the project you like; each project page on this site shows it. Confirm the schedule with Jesús before you reserve.</p>
 </section>
@@ -202,6 +206,7 @@
     <div><label for="rc-admin">Admin fee <span data-cur-label>AED</span></label><input id="rc-admin" type="number" inputmode="decimal" step="any" min="0" value="820"></div>
     <div><label for="rc-noc">NOC fee <span data-cur-label>AED</span></label><input id="rc-noc" type="number" inputmode="decimal" step="any" min="0" value="5250"></div>
     <div><label for="rc-eur">EUR rate (optional) <small>AED per 1 EUR</small></label><input id="rc-eur" type="number" inputmode="decimal" step="any" min="0" placeholder="4.0240"></div>
+  <div class="tool-reset"><button type="button" class="btn btn-ghost" id="rc-reset">Reset</button></div>
   </form><div class="rc-out" id="rc-out" aria-live="polite"></div></div>
   <div class="rc-wa">
     <h3 class="rc-h">WhatsApp summary</h3>
@@ -278,6 +283,16 @@
   }
   root.querySelectorAll("[data-preset]").forEach(function(btn){ btn.addEventListener("click",function(){ var v=btn.getAttribute("data-preset").split("/"); ["pp-booking","pp-constr","pp-handover","pp-post"].forEach(function(id,i){ document.getElementById(id).value=v[i]||0; }); plan(); }); });
   function calcAll(){ roi(); mort(); gv(); plan(); }
+  // Reset buttons: restore each calculator to the defaults written in the HTML, then recalculate. Currency, language and theme are not touched.
+  root.querySelectorAll("form.tool-form:not(#rc-form) [data-tool-reset]").forEach(function(btn){ btn.addEventListener("click",function(){
+    var f=btn.closest("form");
+    f.querySelectorAll("input,select").forEach(function(el){
+      if(el.tagName==="SELECT"){ [].forEach.call(el.options,function(o){ o.selected=o.defaultSelected; }); }
+      else if(el.type==="checkbox"){ el.checked=el.defaultChecked; }
+      else { el.value=el.defaultValue; if(el.hasAttribute("data-money")){ el.setAttribute("data-aed-val", el.defaultValue); el.value=Math.round(toC(parseFloat(el.defaultValue)||0)); } }
+    });
+    calcAll();
+  }); });
   root.addEventListener("input", calcAll); root.addEventListener("change", calcAll);
   new MutationObserver(function(m){ m.forEach(function(x){ if(x.attributeName==="data-currency") syncCurrency(); if(x.attributeName==="lang") calcAll(); }); }).observe(document.documentElement,{attributes:true});
   syncCurrency();
@@ -414,7 +429,7 @@
   <span>WhatsApp</span>
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
-<script src="/js/resale-calc.js?v=20261215-rc1" defer></script>
+<script src="/js/resale-calc.js?v=20261215-reset1" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>

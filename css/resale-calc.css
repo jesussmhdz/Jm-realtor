@@ -32,3 +32,8 @@
   #resale .rc-card--pink strong { font-size: 1.7rem; }
   #resale .rc-actions .btn { width: 100%; justify-content: center; text-align: center; }
 }
+
+/* Reset button shared by every calculator on tools.html */
+.tool-form .tool-reset { grid-column: 1 / -1; display: flex; }
+.tool-form .tool-reset .btn { width: auto; }
+@media (max-width: 800px) { .tool-form .tool-reset .btn { width: 100%; justify-content: center; text-align: center; } }
