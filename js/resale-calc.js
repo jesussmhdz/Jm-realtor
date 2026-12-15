@@ -61,7 +61,6 @@
     return v.toLocaleString(loc(), { minimumFractionDigits: d, maximumFractionDigits: d });
   }
   function money(aed) { var c = cur(); return c + " " + fmt(toC(aed), c === "AED"); }
-  function aedMoney(aed) { return "AED " + fmt(aed, true); }
   function pct(x) { return (Math.round(x * 100) / 100).toLocaleString(loc(), { maximumFractionDigits: 2 }); }
   function inputVal(aed) { return String(Math.round(toC(aed) * 100) / 100); }
 
@@ -87,28 +86,37 @@
   }
   function group(title, rows) { return '<dl class="tool-out rc-group"><h4>' + title + "</h4>" + rows + "</dl>"; }
 
-  function message(o, em, rate) {
-    var e = EMIRATES[em];
-    var up = o.premiumPct >= 0 ? "+" : "";
-    var lines = [
+  /* WhatsApp summary: always in AED, whole numbers with thousands commas, English, Jesus's format. */
+  function wn(x) { return Math.round(x).toLocaleString("en-US"); }
+  function wp(x) { return (Math.round(x * 100) / 100).toLocaleString("en-US", { maximumFractionDigits: 2 }); }
+  function message(o) {
+    var E = { tag: "\u{1F3F7}\uFE0F", up: "\u{1F4C8}", bag: "\u{1F4B0}", bld: "\u{1F3E2}", blue: "\u{1F537}", doc: "\u{1F4C4}", ok: "\u2705", cal: "\u{1F4C6}", phone: "\u{1F4F2}" };
+    var sign = o.premiumPct >= 0 ? "+" : "";
+    return [
       "*Resale Breakdown*",
-      L("Off-plan resale · ", "Reventa sobre plano · ") + L(e.en, e.es).split(",")[0],
       "",
-      L("Original price: ", "Precio original: ") + aedMoney(o.orig),
-      L("Resale price: ", "Precio de reventa: ") + aedMoney(o.sell) + " (" + up + pct(o.premiumPct) + "%)",
+      E.tag + " *Original price:* " + wn(o.orig) + " AED",
+      E.up + " *Resale price (" + sign + wp(o.premiumPct) + "%):* " + wn(o.sell) + " AED",
       "",
-      L("To owner: ", "Al propietario: ") + aedMoney(o.owner) + " (" + L("refund ", "reembolso ") + pct(o.paidPct) + "% " + aedMoney(o.refund) + " + " + L("premium ", "prima ") + aedMoney(o.premium) + ")",
-      L("To developer, top-up to ", "Al promotor, complemento hasta el ") + pct(o.thrPct) + "%: " + aedMoney(o.topUp),
-      L("Total to be paid: ", "Total a pagar: ") + aedMoney(o.toBePaid),
+      E.bag + " *To owner:* " + wn(o.owner) + " AED (" + wp(o.paidPct) + "% paid " + (o.premiumPct < 0 ? "- " + wp(-o.premiumPct) : "+ " + wp(o.premiumPct)) + "% premium)",
+      E.bld + " *To developer (" + wp(o.topUpPct) + "% + resale policy " + wp(o.thrPct) + "%):* " + wn(o.topUp) + " AED",
       "",
-      L("Fees (gov, agency + VAT, admin, NOC): ", "Tasas (gobierno, agencia + IVA, administración, NOC): ") + aedMoney(o.fees),
-      L("Total upfront at transfer: ", "Total a pagar en la transferencia: ") + aedMoney(o.upfront),
-      L("Total cost (selling price + fees): ", "Coste total (precio de venta + tasas): ") + aedMoney(o.totalCost),
-      L("Remaining to developer (", "Pendiente al promotor (") + pct(o.remainingPct) + L("%) per payment plan: ", "%) según el plan de pago: ") + aedMoney(o.remaining)
-    ];
-    if (rate) lines.push("", L("Approx. EUR at ", "EUR aprox. a ") + pct(rate) + " AED/EUR: " + L("upfront ", "a pagar ") + "EUR " + fmt(o.upfront / rate, false) + ", " + L("total cost ", "coste total ") + "EUR " + fmt(o.totalCost / rate, false));
-    lines.push("", L("Estimate only. Fees and the resale policy depend on the developer and the emirate.", "Solo una estimación. Las tasas y la política de reventa dependen del promotor y del emirato."), "JM Realtor · WhatsApp +971 52 625 9218 · jm-realtor.com · @jesusmrealtor");
-    return lines.join("\n");
+      E.blue + " *Total to be paid (owner + developer):* " + wn(o.toBePaid) + " AED",
+      "",
+      E.doc + " *Fees:* " + wn(o.fees) + " AED",
+      "\u2022 Government " + wp(num(el.gov.value)) + "%: " + wn(o.gov),
+      "\u2022 Agency " + wp(num(el.agency.value)) + "% + VAT: " + wn(o.agency + o.vat),
+      "\u2022 Admin: " + wn(o.admin),
+      "\u2022 NOC: " + wn(o.noc),
+      "",
+      E.ok + " *Total upfront:* " + wn(o.upfront) + " AED",
+      E.cal + " *Remaining " + wp(o.remainingPct) + "% to developer:* " + wn(o.remaining) + " AED (per payment plan)",
+      "",
+      "*Total cost:* " + wn(o.totalCost) + " AED",
+      "",
+      "Jes\u00FAs M \u2013 Real Estate Advisor",
+      E.phone + " +971 52 625 9218"
+    ].join("\n");
   }
 
   function render() {
@@ -146,7 +154,7 @@
     if (o.paidPct > o.thrPct) warn = '<p class="rc-msg-note">' + L("The amount already paid is above the threshold, so no top-up is needed.", "Lo ya pagado supera el umbral, así que no hace falta complemento.") + "</p>";
     el.out.innerHTML = hero + g1 + g2 + g3 + group(L("Summary", "Resumen"), sum) + warn;
 
-    var msg = message(o, em, rate);
+    var msg = message(o);
     el.msg.value = msg;
     el.wa.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
   }
