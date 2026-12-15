@@ -89,33 +89,34 @@
   }
   function group(title, rows) { return '<dl class="tool-out rc-group"><h4>' + title + "</h4>" + rows + "</dl>"; }
 
-  /* WhatsApp summary: always in AED, whole numbers with thousands commas, English, Jesus's format. */
-  function wn(x) { return Math.round(x).toLocaleString("en-US"); }
+  /* WhatsApp summary: Jesus's format, English, whole numbers with thousands commas. Amounts follow the selected site currency (same fx rates as the page outputs); AED text is unchanged. */
+  function wn(x) { return Math.round(toC(x)).toLocaleString("en-US"); }
   function wp(x) { return (Math.round(x * 100) / 100).toLocaleString("en-US", { maximumFractionDigits: 2 }); }
   function message(o) {
+    var C = " " + cur();
     var E = { tag: "\u{1F3F7}\uFE0F", up: "\u{1F4C8}", bag: "\u{1F4B0}", bld: "\u{1F3E2}", blue: "\u{1F537}", doc: "\u{1F4C4}", ok: "\u2705", cal: "\u{1F4C6}", phone: "\u{1F4F2}" };
     var sign = o.premiumPct >= 0 ? "+" : "";
     return [
       "*Resale Breakdown*",
       "",
-      E.tag + " *Original price:* " + wn(o.orig) + " AED",
-      E.up + " *Resale price (" + sign + wp(o.premiumPct) + "%):* " + wn(o.sell) + " AED",
+      E.tag + " *Original price:* " + wn(o.orig) + C,
+      E.up + " *Resale price (" + sign + wp(o.premiumPct) + "%):* " + wn(o.sell) + C,
       "",
-      E.bag + " *To owner:* " + wn(o.owner) + " AED (" + wp(o.paidPct) + "% paid " + (o.premiumPct < 0 ? "- " + wp(-o.premiumPct) : "+ " + wp(o.premiumPct)) + "% premium)",
-      E.bld + " *To developer (" + wp(o.topUpPct) + "% + resale policy " + wp(o.thrPct) + "%):* " + wn(o.topUp) + " AED",
+      E.bag + " *To owner:* " + wn(o.owner) + C + " (" + wp(o.paidPct) + "% paid " + (o.premiumPct < 0 ? "- " + wp(-o.premiumPct) : "+ " + wp(o.premiumPct)) + "% premium)",
+      E.bld + " *To developer (" + wp(o.topUpPct) + "% + resale policy " + wp(o.thrPct) + "%):* " + wn(o.topUp) + C,
       "",
-      E.blue + " *Total to be paid (owner + developer):* " + wn(o.toBePaid) + " AED",
+      E.blue + " *Total to be paid (owner + developer):* " + wn(o.toBePaid) + C,
       "",
-      E.doc + " *Fees:* " + wn(o.fees) + " AED",
+      E.doc + " *Fees:* " + wn(o.fees) + C,
       "\u2022 Government " + wp(num(el.gov.value)) + "%: " + wn(o.gov),
       "\u2022 Agency " + wp(num(el.agency.value)) + "% + VAT: " + wn(o.agency + o.vat),
       "\u2022 Admin: " + wn(o.admin),
       "\u2022 NOC: " + wn(o.noc),
       "",
-      E.ok + " *Total upfront:* " + wn(o.upfront) + " AED",
-      E.cal + " *Remaining " + wp(o.remainingPct) + "% to developer:* " + wn(o.remaining) + " AED (per payment plan)",
+      E.ok + " *Total upfront:* " + wn(o.upfront) + C,
+      E.cal + " *Remaining " + wp(o.remainingPct) + "% to developer:* " + wn(o.remaining) + C + " (per payment plan)",
       "",
-      "*Total cost:* " + wn(o.totalCost) + " AED",
+      "*Total cost:* " + wn(o.totalCost) + C,
       "",
       "Jes\u00FAs M \u2013 Real Estate Advisor",
       E.phone + " +971 52 625 9218"
