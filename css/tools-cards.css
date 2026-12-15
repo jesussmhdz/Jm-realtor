@@ -1,0 +1,14 @@
+/* tools.html: calculator cards. Only the cards show; a card opens its calculator below. Without JS (no .tools-js on <html>) every calculator stays visible. */
+.tools-hint { display: none; margin: 14px 0 0; color: var(--muted); font-size: 0.92rem; }
+.tools-js .tools-hint { display: block; }
+.tools-js .tool-card { position: relative; cursor: pointer; padding-right: 42px; -webkit-tap-highlight-color: transparent; touch-action: manipulation; transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; }
+.tools-js .tool-card::after { content: ""; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: translateY(-70%) rotate(45deg); transition: transform 0.2s ease, border-color 0.2s ease; }
+.tools-js .tool-card.is-active { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, var(--bg-raise)); box-shadow: 0 0 0 1px var(--gold); }
+.tools-js .tool-card.is-active::after { transform: translateY(-30%) rotate(-135deg); border-color: var(--gold-2); }
+.tools-js .tool-card.is-active strong { color: var(--gold-2); }
+.tool-card:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.tools-js #tools .tool { scroll-margin-top: 92px; }
+.tools-js #tools .tool:not(.is-open) { display: none; }
+.tools-js #tools .tool.is-open { animation: tool-open 0.28s ease both; }
+@keyframes tool-open { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tools-js #tools .tool.is-open { animation: none; } .tools-js .tool-card, .tools-js .tool-card::after { transition: none; } }

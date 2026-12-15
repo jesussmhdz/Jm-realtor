@@ -60,7 +60,9 @@
     var d = aedCents && Math.abs(v - Math.round(v)) > 0.004 ? 2 : 0;
     return v.toLocaleString(loc(), { minimumFractionDigits: d, maximumFractionDigits: d });
   }
-  function money(aed) { var c = cur(); return c + " " + fmt(toC(aed), c === "AED"); }
+  var neutral = false; // true while the price fields are blank (after Reset): amounts show a dash
+  var DASH = "\u2014";
+  function money(aed) { if (neutral) return DASH; var c = cur(); return c + " " + fmt(toC(aed), c === "AED"); }
   function pct(x) { return (Math.round(x * 100) / 100).toLocaleString(loc(), { maximumFractionDigits: 2 }); }
   function inputVal(aed) { return String(Math.round(toC(aed) * 100) / 100); }
 
@@ -73,8 +75,9 @@
   }
   function paintMoneyInputs(skip) {
     var map = { orig: S.orig, sell: S.sell, prem: S.sell - S.orig, admin: S.admin, noc: S.noc };
-    Object.keys(map).forEach(function (k) { if (k !== skip) el[k].value = inputVal(map[k]); });
-    if (skip !== "prempct") el.prempct.value = String(Math.round(S.pct * 100) / 100);
+    // a blank field whose value is 0 stays blank (so Reset leaves empty fields empty)
+    Object.keys(map).forEach(function (k) { if (k !== skip && !(el[k].value === "" && map[k] === 0)) el[k].value = inputVal(map[k]); });
+    if (skip !== "prempct" && !(el.prempct.value === "" && S.pct === 0)) el.prempct.value = String(Math.round(S.pct * 100) / 100);
   }
   function paintLabels() {
     var c = cur();
@@ -120,11 +123,13 @@
   }
 
   function render() {
+    neutral = el.orig.value === "" && el.sell.value === "";
     var o = calc(inputs()), em = el.emirate.value, e = EMIRATES[em], rate = eurRate();
     var govLabel = L("Government fee (", "Tasa del gobierno (") + L(e.en, e.es) + ") " + pct(num(el.gov.value)) + L("% on selling price", "% sobre el precio de venta");
     // premium note
     var pn;
-    if (Math.abs(o.premium) < 0.005) pn = L("No premium: selling at the original price", "Sin prima: se vende al precio original");
+    if (neutral) pn = "";
+    else if (Math.abs(o.premium) < 0.005) pn = L("No premium: selling at the original price", "Sin prima: se vende al precio original");
     else if (o.premium > 0) pn = L("Premium to owner: ", "Prima para el propietario: ") + money(o.premium) + " (" + pct(o.premiumPct) + L("% over original price)", "% sobre el precio original)");
     else pn = L("Discount to owner: ", "Descuento al propietario: ") + money(-o.premium) + " (" + pct(-o.premiumPct) + L("% under original price)", "% por debajo del precio original)");
     el.premnote.textContent = pn;
@@ -146,27 +151,27 @@
       row(L("NOC fee", "Tasa NOC"), money(o.noc), "", "noc", o.noc) +
       row(L("Total fees", "Total de tasas"), money(o.fees), "rc-total", "fees", o.fees));
     var sum = row(L("Total upfront at transfer", "Total a pagar en la transferencia"), money(o.upfront), "", "upfront2", o.upfront) +
-      row(L("Remaining to developer (", "Pendiente al promotor (") + pct(o.remainingPct) + L("%) per payment plan", "%) según el plan de pago"), money(o.remaining), "", "remaining", o.remaining) +
+      row(neutral ? L("Remaining to developer per payment plan", "Pendiente al promotor según el plan de pago") : L("Remaining to developer (", "Pendiente al promotor (") + pct(o.remainingPct) + L("%) per payment plan", "%) según el plan de pago"), money(o.remaining), "", "remaining", o.remaining) +
       row(L("Total cost (selling price + fees)", "Coste total (precio de venta + tasas)"), money(o.totalCost), "rc-total", "totalCost2", o.totalCost);
-    if (rate) sum += row(L("Upfront in EUR at ", "A pagar en EUR a ") + pct(rate), "EUR " + fmt(o.upfront / rate, false), "", "upfrontEur", o.upfront / rate) +
-      row(L("Total cost in EUR at ", "Coste total en EUR a ") + pct(rate), "EUR " + fmt(o.totalCost / rate, false), "", "totalCostEur", o.totalCost / rate);
+    if (rate) sum += row(L("Upfront in EUR at ", "A pagar en EUR a ") + pct(rate), neutral ? DASH : "EUR " + fmt(o.upfront / rate, false), "", "upfrontEur", o.upfront / rate) +
+      row(L("Total cost in EUR at ", "Coste total en EUR a ") + pct(rate), neutral ? DASH : "EUR " + fmt(o.totalCost / rate, false), "", "totalCostEur", o.totalCost / rate);
     var warn = "";
     if (o.paidPct > o.thrPct) warn = '<p class="rc-msg-note">' + L("The amount already paid is above the threshold, so no top-up is needed.", "Lo ya pagado supera el umbral, así que no hace falta complemento.") + "</p>";
     el.out.innerHTML = hero + g1 + g2 + g3 + group(L("Summary", "Resumen"), sum) + warn;
 
-    var msg = message(o);
+    var msg = neutral ? "" : message(o);
     el.msg.value = msg;
-    el.wa.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    el.wa.href = "https://wa.me/" + WA + (msg ? "?text=" + encodeURIComponent(msg) : "");
   }
 
-  // Reset: back to the defaults written in the HTML (money values are AED there). Currency and language stay as they are.
+  // Reset: empty every number field (blank, not the example values); the emirate goes back to its default option. Currency and language stay as they are.
   var resetBtn = $("rc-reset");
   if (resetBtn) resetBtn.addEventListener("click", function () {
-    S.orig = num(el.orig.defaultValue); S.sell = num(el.sell.defaultValue); S.pct = num(el.prempct.defaultValue);
-    S.admin = num(el.admin.defaultValue); S.noc = num(el.noc.defaultValue);
-    ["paid", "thr", "gov", "agency", "vat", "eur"].forEach(function (k) { el[k].value = el[k].defaultValue; });
-    [].forEach.call(el.emirate.options, function (o) { o.selected = o.defaultSelected; });
-    paintMoneyInputs(); render();
+    S.orig = 0; S.sell = 0; S.pct = 0; S.admin = 0; S.noc = 0;
+    ["orig", "sell", "prempct", "prem", "paid", "thr", "gov", "agency", "vat", "admin", "noc", "eur"].forEach(function (k) { el[k].value = ""; });
+    var d = 0; [].forEach.call(el.emirate.options, function (o, k) { if (o.defaultSelected) d = k; });
+    el.emirate.selectedIndex = d;
+    render();
   });
 
   function setPremiumFromSell() { S.pct = S.orig ? (S.sell - S.orig) / S.orig * 100 : 0; }
@@ -187,6 +192,7 @@
   function status(t) { el.status.textContent = t; setTimeout(function () { if (el.status.textContent === t) el.status.textContent = ""; }, 3500); }
   el.copy.addEventListener("click", function () {
     var text = el.msg.value;
+    if (!text) { status(L("Enter the prices first", "Introduce primero los precios")); return; }
     function fallback() {
       el.msg.focus(); el.msg.select();
       var ok = false; try { ok = document.execCommand("copy"); } catch (e) {}

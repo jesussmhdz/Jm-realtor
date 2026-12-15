@@ -35,6 +35,8 @@
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
 <link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
+<link rel="stylesheet" href="/css/tools-cards.css?v=20261215-cards1">
+<script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
 <script src="/js/fx.js?v=20261129-fx2"></script>
 <script src="/js/area.js?v=20261129-fx2"></script>
@@ -122,7 +124,8 @@
 <section class="wrap page-intro">
   <p class="eyebrow">Calculators that follow your currency choice</p>
   <div class="jm-share-heading"><h1>Tools</h1> <button type="button" class="jm-share-btn jm-share-btn--pill" data-jm-share data-share-kind="page" data-share-url="https://jm-realtor.com/tools.html" data-share-url-es="https://jm-realtor.com/tools.html" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this page"> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .2 1.09L8.7 8.3A3 3 0 0 0 6 8a3 3 0 1 0 2.83 4h.07a3 3 0 0 0-.2-1.09l6.5-3.2A3 3 0 0 0 15 8h.17A3 3 0 0 0 18 8zm-12 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm12-8a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm0 12a3 3 0 0 0-2.83 2h-.17a3 3 0 0 0 .2-1.09l-6.5-3.2A3 3 0 0 0 8.83 16H8.76A3 3 0 1 0 6 18a3 3 0 0 0 2.83-2h.17a3 3 0 0 0-.2 1.09l6.5 3.2A3 3 0 0 0 15.17 18H15.24A3 3 0 1 0 18 16z"/></svg><span data-share-label>Share this page</span> </button></div><p class="lede" data-i18n="tools.lede">Work out yield, a UAE mortgage, Golden Visa eligibility and an off-plan payment schedule. Everything runs in your browser and follows the AED / USD / EUR / GBP and sq ft / m² selectors at the top of the page.</p>
-  <div class="area-row"><a class="area-chip" href="#roi"><strong>Investment / ROI</strong><span>Yield and total return</span></a><a class="area-chip" href="#mortgage"><strong>Mortgage</strong><span>UAE loan-to-value rules</span></a><a class="area-chip" href="#golden-visa"><strong>Golden Visa</strong><span>Eligibility check</span></a><a class="area-chip" href="#payment-plan"><strong>Payment plan</strong><span>Off-plan schedule</span></a><a class="area-chip" href="#resale"><strong>Resale Calculator</strong><span>Off-plan resale breakdown</span></a></div>
+  <div class="area-row"><a class="area-chip tool-card" href="#roi" data-tool-card="roi" aria-controls="roi"><strong>Investment / ROI</strong><span>Yield and total return</span></a><a class="area-chip tool-card" href="#mortgage" data-tool-card="mortgage" aria-controls="mortgage"><strong>Mortgage</strong><span>UAE loan-to-value rules</span></a><a class="area-chip tool-card" href="#golden-visa" data-tool-card="golden-visa" aria-controls="golden-visa"><strong>Golden Visa</strong><span>Eligibility check</span></a><a class="area-chip tool-card" href="#payment-plan" data-tool-card="payment-plan" aria-controls="payment-plan"><strong>Payment plan</strong><span>Off-plan schedule</span></a><a class="area-chip tool-card" href="#resale" data-tool-card="resale" aria-controls="resale"><strong>Resale Calculator</strong><span>Off-plan resale breakdown</span></a></div>
+  <p class="tools-hint">Select a calculator to open it.</p>
 </section>
 <div id="tools">
 <section class="wrap tool" id="roi">
@@ -227,7 +230,7 @@
   function pct(x){ return (Math.round(x*100)/100).toLocaleString(es()?"es-ES":"en-GB")+"%"; }
   // money inputs keep their AED value in data-aed-val
   var mins=[].slice.call(root.querySelectorAll("input[data-money]"));
-  mins.forEach(function(i){ i.setAttribute("data-aed-val", i.value); i.addEventListener("input",function(){ i.setAttribute("data-aed-val", toA(parseFloat(i.value)||0)); }); });
+  mins.forEach(function(i){ i.setAttribute("data-aed-val", i.value); i.addEventListener("input",function(){ i.setAttribute("data-aed-val", i.value===""?"":toA(parseFloat(i.value)||0)); }); });
   function A(id){ var i=document.getElementById(id); return parseFloat(i.getAttribute("data-aed-val"))||0; }
   function N(id){ return parseFloat(document.getElementById(id).value)||0; }
   function V(id){ return document.getElementById(id).value; }
@@ -235,13 +238,17 @@
   function out(id,html){ document.getElementById(id).innerHTML=html; }
   function row(a,b){ return "<div><dt>"+a+"</dt><dd>"+b+"</dd></div>"; }
   function L(en,s){ return es()?s:en; }
+  function blank(id){ return document.getElementById(id).value===""; }
+  var DASH="\u2014";
+  function dashRows(labels){ return labels.map(function(l){ return row(l,DASH); }).join(""); }
   function syncCurrency(){
     var c=cur();
-    mins.forEach(function(i){ var a=parseFloat(i.getAttribute("data-aed-val"))||0; i.value=Math.round(toC(a)); });
+    mins.forEach(function(i){ if(i.getAttribute("data-aed-val")===""){ i.value=""; return; } var a=parseFloat(i.getAttribute("data-aed-val"))||0; i.value=Math.round(toC(a)); });
     root.querySelectorAll("[data-cur-label]").forEach(function(s){ s.textContent=c; });
     calcAll();
   }
   function roi(){
+    if(blank("roi-price")){ out("roi-out", dashRows([L("Gross yield","Rentabilidad bruta"),L("Net yield (after costs)","Rentabilidad neta"),L("Net income per year","Ingreso neto anual"),L("Total cash in","Inversión total"),L("Value after the holding period","Valor tras el periodo"),L("Total return","Retorno total"),L("Payback from rent","Recuperación con el alquiler")])); return; }
     var p=A("roi-price"), rent=A("roi-rent"), sc=A("roi-service"), fee=N("roi-fee")/100, other=A("roi-other"), vac=N("roi-vacancy")/100, g=N("roi-growth")/100, yrs=N("roi-years");
     var cost=p*(1+fee)+other, inc=rent*(1-vac)-sc;
     var gy=p?rent/p*100:0, ny=cost?inc/cost*100:0, fut=p*Math.pow(1+g,yrs);
@@ -249,6 +256,7 @@
     out("roi-out", row(L("Gross yield","Rentabilidad bruta"),pct(gy))+row(L("Net yield (after costs)","Rentabilidad neta"),pct(ny))+row(L("Net income per year","Ingreso neto anual"),money(inc))+row(L("Total cash in","Inversión total"),money(cost))+row(L("Value after ","Valor tras ")+yrs+L(" years"," años"),money(fut))+row(L("Total return over ","Retorno total en ")+yrs+L(" years"," años"),money(total)+" ("+pct(roiP)+")")+row(L("Payback from rent","Recuperación con el alquiler"),inc>0?(Math.round(cost/inc*10)/10)+L(" years"," años"):"—"));
   }
   function mort(){
+    if(blank("m-price")){ out("m-out", dashRows([L("Maximum loan-to-value","Financiación máxima (LTV)"),L("Maximum loan","Préstamo máximo"),L("Loan used","Préstamo usado"),L("Minimum down payment","Entrada mínima"),L("Monthly payment","Cuota mensual"),L("Total interest","Intereses totales")])); return; }
     var p=A("m-price"), nat=V("m-buyer")==="national", first=V("m-first")==="yes", off=C("m-offplan"), r=N("m-rate")/100/12, yrs=Math.min(25,Math.max(1,N("m-years")));
     var ltv;
     if(off) ltv=0.5; else if(!first) ltv=nat?0.65:0.6; else if(p<=5e6) ltv=nat?0.85:0.8; else ltv=nat?0.75:0.7;
@@ -258,6 +266,7 @@
     out("m-out", row(L("Maximum loan-to-value","Financiación máxima (LTV)"),Math.round(ltv*100)+"%")+row(L("Maximum loan","Préstamo máximo"),money(loanMax))+row(L("Loan used","Préstamo usado"),money(loan))+row(L("Minimum down payment","Entrada mínima"),money(p-loan))+row(L("Monthly payment","Cuota mensual"),money(pay))+row(L("Total interest","Intereses totales"),money(pay*n-loan)));
   }
   function gv(){
+    if(blank("gv-value")){ out("gv-out", "<p class=\"muted\">"+L("Enter the property value to check eligibility.","Introduce el valor del inmueble para comprobar si cumples.")+"</p>"); return; }
     var v=A("gv-value"), type=V("gv-type"), em=V("gv-emirate"), loan=A("gv-loan"), paid=A("gv-paid"), dev=C("gv-dev"), bank=C("gv-bank"), ins=C("gv-ins");
     var ok=true, notes=[];
     if(v<2e6){ ok=false; notes.push(L("The total property value must be at least AED 2,000,000.","El valor total del inmueble debe ser de al menos AED 2.000.000.")); }
@@ -273,6 +282,7 @@
     out("gv-out", head+(notes.length?"<ul>"+notes.map(function(n){return "<li>"+n+"</li>";}).join("")+"</ul>":""));
   }
   function plan(){
+    if(blank("pp-price")){ out("pp-out", dashRows([L("Booking (with fee)","Reserva (con tasa)"),L("Each construction instalment","Cada pago en obra"),L("On handover","A la entrega"),L("Total price","Precio total")])); return; }
     var p=A("pp-price"), b=N("pp-booking")/100, c=N("pp-constr")/100, h=N("pp-handover")/100, ph=N("pp-post")/100, k=Math.max(1,Math.round(N("pp-inst"))), pm=Math.max(1,Math.round(N("pp-postm"))), fee=C("pp-dld")?0.04:0;
     var sum=b+c+h+ph;
     var html=row(L("Booking (with fee)","Reserva (con tasa)"),money(p*b+p*fee))+row(L("Each of ","Cada uno de ")+k+L(" construction instalments"," pagos en obra"),money(p*c/k))+row(L("On handover","A la entrega"),money(p*h));
@@ -283,19 +293,46 @@
   }
   root.querySelectorAll("[data-preset]").forEach(function(btn){ btn.addEventListener("click",function(){ var v=btn.getAttribute("data-preset").split("/"); ["pp-booking","pp-constr","pp-handover","pp-post"].forEach(function(id,i){ document.getElementById(id).value=v[i]||0; }); plan(); }); });
   function calcAll(){ roi(); mort(); gv(); plan(); }
-  // Reset buttons: restore each calculator to the defaults written in the HTML, then recalculate. Currency, language and theme are not touched.
+  // Reset buttons: EMPTY every number field of that calculator (blank, not the example values), put selects and ticks back to their first/default option, then recalculate (outputs show a dash). Currency, language and theme are not touched.
   root.querySelectorAll("form.tool-form:not(#rc-form) [data-tool-reset]").forEach(function(btn){ btn.addEventListener("click",function(){
     var f=btn.closest("form");
     f.querySelectorAll("input,select").forEach(function(el){
-      if(el.tagName==="SELECT"){ [].forEach.call(el.options,function(o){ o.selected=o.defaultSelected; }); }
+      if(el.tagName==="SELECT"){ var d=0; [].forEach.call(el.options,function(o,k){ if(o.defaultSelected) d=k; }); el.selectedIndex=d; }
       else if(el.type==="checkbox"){ el.checked=el.defaultChecked; }
-      else { el.value=el.defaultValue; if(el.hasAttribute("data-money")){ el.setAttribute("data-aed-val", el.defaultValue); el.value=Math.round(toC(parseFloat(el.defaultValue)||0)); } }
+      else { el.value=""; if(el.hasAttribute("data-money")) el.setAttribute("data-aed-val",""); }
     });
     calcAll();
   }); });
   root.addEventListener("input", calcAll); root.addEventListener("change", calcAll);
   new MutationObserver(function(m){ m.forEach(function(x){ if(x.attributeName==="data-currency") syncCurrency(); if(x.attributeName==="lang") calcAll(); }); }).observe(document.documentElement,{attributes:true});
   syncCurrency();
+})();
+</script>
+<script>
+/* Calculator cards: only the cards show; a card opens its calculator below, switching and closing included. Without JS every calculator stays visible. */
+(function(){
+  var root=document.getElementById("tools"); if(!root) return;
+  var secs=[].slice.call(root.querySelectorAll("section.tool"));
+  var cards=[].slice.call(document.querySelectorAll("[data-tool-card]"));
+  var current=null;
+  function byId(id){ for(var i=0;i<secs.length;i++){ if(secs[i].id===id) return secs[i]; } return null; }
+  function reduced(){ try{ return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){ return false; } }
+  function setHash(id){ try{ history.replaceState(null,"",id?"#"+id:location.pathname+location.search); }catch(e){} }
+  function show(id,how){
+    var sec=id?byId(id):null; current=sec?sec.id:null;
+    secs.forEach(function(x){ x.classList.toggle("is-open",x===sec); });
+    cards.forEach(function(c){ var on=!!sec&&c.getAttribute("data-tool-card")===sec.id; c.classList.toggle("is-active",on); c.setAttribute("aria-expanded",on?"true":"false"); });
+    if(how.hash!==false) setHash(current);
+    if(sec&&how.scroll!==false){ var go=function(){ try{ sec.scrollIntoView({behavior:(how.scroll==="smooth"&&!reduced())?"smooth":"auto",block:"start"}); }catch(e){ sec.scrollIntoView(); } }; if(window.requestAnimationFrame) requestAnimationFrame(go); else go(); }
+  }
+  cards.forEach(function(c){
+    c.setAttribute("role","button"); c.setAttribute("aria-expanded","false");
+    c.addEventListener("click",function(e){ e.preventDefault(); var id=c.getAttribute("data-tool-card"); if(current===id) show(null,{}); else show(id,{scroll:"smooth"}); });
+    c.addEventListener("keydown",function(e){ if(e.key===" "||e.key==="Spacebar"){ e.preventDefault(); c.click(); } });
+  });
+  function fromHash(how){ var id=""; try{ id=decodeURIComponent(location.hash.replace(/^#/,"")); }catch(e){} if(id&&byId(id)){ show(id,how); return true; } return false; }
+  window.addEventListener("hashchange",function(){ fromHash({scroll:"smooth",hash:false}); });
+  if(!fromHash({scroll:"auto",hash:false})) show(null,{hash:false,scroll:false});
 })();
 </script>
   <section id="enquiry" class="band">
@@ -429,7 +466,7 @@
   <span>WhatsApp</span>
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
-<script src="/js/resale-calc.js?v=20261215-wa1" defer></script>
+<script src="/js/resale-calc.js?v=20261215-reset2" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
