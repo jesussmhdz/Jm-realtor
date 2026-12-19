@@ -127,6 +127,7 @@
   "by Jesús M. Hernandez": "por Jesús M. Hernandez",
   "personally guided": "guiada personalmente",
   "Tell Jesús which new launch you want to hear about. This emails him directly.": "Dile a Jesús qué nuevo lanzamiento te interesa. Este formulario le escribe directamente.",
+  "Registration is protected by a security check and emailed to Jesús.": "El registro está protegido con una verificación de seguridad y se envía por correo a Jesús.",
   "Registration is emailed through the existing EmailJS setup. It is not written to the public database.": "El registro se envía por correo con el EmailJS que ya usa el sitio. No se escribe en la base de datos pública.",
   "Registration could not be sent. Please WhatsApp or call +971 52 625 9218.": "No se pudo enviar el registro. Escribe por WhatsApp o llama al +971 52 625 9218.",
   "Thank you. A confirmation email has been requested.": "Gracias. Se ha pedido un correo de confirmación.",
