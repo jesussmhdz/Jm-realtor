@@ -1,0 +1,13 @@
+{
+  "name": "JM Realtor · En vivo",
+  "short_name": "JM En vivo",
+  "start_url": "/live-monitor.html",
+  "scope": "/live-monitor.html",
+  "display": "standalone",
+  "background_color": "#0b1410",
+  "theme_color": "#0b1410",
+  "icons": [
+    { "src": "/favicon/android-icon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon/apple-icon-180x180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
