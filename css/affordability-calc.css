@@ -1,0 +1,124 @@
+/* Investment Affordability Calculator (tools.html#affordability). Uses the site tokens; sliders turn green when every
+   monthly payment fits the investment budget (and the share is <= 50%), red otherwise. */
+#affordability { --af-good: #2fbf71; --af-good-ink: var(--ok); --af-bad: #e0524f; --af-bad-ink: var(--danger); --af-constr: #c8925a; --af-hand: #5b8def; --af-rent: #b07ce8; }
+html[data-theme="light"] #affordability { --af-good: #1f9d57; --af-bad: #c8322f; --af-hand: #2f5fc4; --af-rent: #7a45b8; }
+#affordability .af-head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+#affordability .af-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 2px solid var(--gold); flex: none; }
+#affordability .af-tag { margin: 0; color: #e0524f; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; }
+html[data-theme="light"] #affordability .af-tag { color: #a8261f; }
+#affordability h2 { margin: 2px 0; }
+#affordability .af-headline { margin: 0; font-family: var(--serif); font-size: 1.25rem; color: var(--gold-2); }
+#affordability .af-intro { margin: 8px 0 18px; color: var(--muted); max-width: 80ch; }
+#affordability .af-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+#affordability .af-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+#affordability .af-form > div { min-width: 0; }
+#affordability .af-form label { display: block; font-weight: 600; margin-bottom: 4px; }
+#affordability .af-form label output { float: right; color: var(--gold-2); font-weight: 700; }
+#affordability .af-wide { grid-column: 1 / -1; }
+#affordability .af-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--bg-raise); gap: 2px; max-width: 100%; flex-wrap: wrap; }
+#affordability .af-seg button { border: 0; background: transparent; color: var(--text); border-radius: 999px; padding: 7px 16px; cursor: pointer; font-weight: 600; }
+#affordability .af-seg button.is-on { background: var(--gold); color: var(--gold-ink); }
+#affordability .af-seg button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+#affordability input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 28px; background: transparent; padding: 0; border: 0; cursor: pointer; --af-c: var(--gold); }
+#affordability input[type="range"]::-webkit-slider-runnable-track { height: 8px; border-radius: 999px; background: linear-gradient(to right, var(--af-c) 0 var(--af-p, 50%), var(--track, #2a2f37) var(--af-p, 50%) 100%); }
+#affordability input[type="range"]::-moz-range-track { height: 8px; border-radius: 999px; background: var(--track, #2a2f37); }
+#affordability input[type="range"]::-moz-range-progress { height: 8px; border-radius: 999px; background: var(--af-c); }
+#affordability input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; margin-top: -7px; border-radius: 50%; background: var(--af-c); border: 3px solid var(--bg-raise); box-shadow: 0 0 0 1px var(--af-c); }
+#affordability input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--af-c); border: 3px solid var(--bg-raise); }
+#affordability input[type="range"]:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; border-radius: 6px; }
+#affordability[data-af-state="good"] input[type="range"] { --af-c: var(--af-good); }
+#affordability[data-af-state="bad"] input[type="range"] { --af-c: var(--af-bad); }
+#affordability .af-ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.8rem; margin-top: -2px; }
+#affordability .af-note { margin: 6px 0 0; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+#affordability .af-note--ok { color: var(--af-good-ink); }
+#affordability .af-note--bad { color: var(--af-bad-ink); }
+#affordability .af-actions-top { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; }
+#affordability .af-actions-top .btn { width: auto; }
+#affordability .af-side { display: grid; gap: 14px; min-width: 0; }
+#affordability .af-h { margin: 0 0 6px; font-size: 1rem; font-family: var(--serif); font-weight: 500; color: var(--gold-2); }
+#affordability .af-rec { border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; background: var(--bg-raise); }
+#affordability .af-rec-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+#affordability .af-rec-big { margin: 0; font-family: var(--serif); font-size: 2rem; font-weight: 600; }
+#affordability .af-rec-big small { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+#affordability .af-use { width: auto; }
+#affordability .af-rec-limit { margin: 6px 0 0; font-size: 0.92rem; color: var(--muted); }
+#affordability .af-ok { color: var(--af-good-ink); font-weight: 700; }
+#affordability .af-bad { color: var(--af-bad-ink); font-weight: 700; }
+#affordability .af-planrow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+#affordability .af-planchip { border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 10px; padding: 6px 2px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 1px; font-size: 0.8rem; }
+#affordability .af-planchip strong { font-size: 0.95rem; }
+#affordability .af-planchip.is-on { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+#affordability .af-planchip.is-on strong { color: var(--gold-2); }
+#affordability .af-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+#affordability .af-card { border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; border: 1px solid var(--line); background: var(--bg-raise); min-width: 0; }
+#affordability .af-card span { font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+#affordability .af-card strong { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+#affordability .af-card small { color: var(--muted); font-size: 0.84rem; }
+#affordability .af-card--main { grid-column: 1 / -1; border-color: var(--gold); background: linear-gradient(135deg, color-mix(in srgb, var(--gold) 22%, var(--bg-raise)), var(--bg-raise)); }
+#affordability .af-card--main strong { font-size: 2rem; }
+#affordability .af-card--bad { border-color: var(--af-bad); }
+#affordability .af-card--bad strong { color: var(--af-bad-ink); }
+#affordability .af-verdict { border-radius: 14px; padding: 12px 16px; border: 1px solid var(--line); background: var(--bg-raise); }
+#affordability .af-verdict p { margin: 0; font-weight: 700; }
+#affordability .af-verdict--ok { border-color: var(--af-good); }
+#affordability .af-verdict--ok p { color: var(--af-good-ink); }
+#affordability .af-verdict--bad { border-color: var(--af-bad); }
+#affordability .af-verdict--bad p { color: var(--af-bad-ink); }
+#affordability .af-verdict .af-verdict-warn { margin-top: 6px; color: var(--af-bad-ink); font-weight: 600; font-size: 0.92rem; }
+#affordability .af-charts { display: grid; gap: 16px; margin-top: 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#affordability .af-chart { position: relative; margin: 0; border: 1px solid var(--line); border-radius: 16px; padding: 14px 14px 10px; background: var(--bg-raise); min-width: 0; }
+#affordability .af-chart:first-child { grid-column: 1 / -1; }
+#affordability.af-ready .af-chart:last-child { grid-column: 1 / -1; }
+#affordability .af-chart figcaption { font-family: var(--serif); font-size: 1.05rem; color: var(--gold-2); margin-bottom: 6px; }
+#affordability .af-svg { display: block; width: 100%; height: auto; overflow: visible; }
+#affordability .af-grid { stroke: var(--line); stroke-width: 1; }
+#affordability .af-axis { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
+#affordability .af-axis--sel { fill: var(--gold-2); font-weight: 700; }
+#affordability .af-barval { fill: var(--text); font-weight: 700; }
+#affordability .af-lbl { fill: var(--text); font-size: 12px; font-weight: 600; font-family: var(--sans); }
+#affordability .af-bar--constr { fill: var(--af-constr); }
+#affordability .af-bar--hand { fill: var(--af-hand); }
+#affordability .af-bar--over { fill: var(--af-bad); }
+#affordability .af-bar--plan { fill: color-mix(in srgb, var(--gold) 55%, var(--bg-raise)); }
+#affordability .af-bar--plan.is-sel { fill: var(--gold); stroke: var(--gold-2); stroke-width: 1.5; }
+#affordability .af-budget { stroke: var(--text); stroke-width: 1.6; stroke-dasharray: 6 4; }
+#affordability .af-rent { stroke: var(--af-rent); stroke-width: 2; stroke-dasharray: 2 3; }
+#affordability .af-handover { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 3 3; }
+#affordability .af-price { stroke: var(--text); stroke-width: 2; }
+#affordability .af-seg--down { fill: #c8925a; } #affordability .af-seg--fee { fill: #e0b07a; }
+#affordability .af-seg--constr { fill: #5b8def; } #affordability .af-seg--hand { fill: #2fbf71; } #affordability .af-seg--int { fill: #b07ce8; }
+#affordability .af-seglbl { fill: #0e1116; font-size: 13px; font-weight: 700; font-family: var(--sans); }
+#affordability .af-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: 0.84rem; color: var(--muted); }
+#affordability .af-legend span { display: inline-flex; align-items: center; gap: 6px; }
+#affordability .af-sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; }
+#affordability .af-sw--constr { background: var(--af-constr); } #affordability .af-sw--hand { background: var(--af-hand); }
+#affordability .af-sw--over { background: var(--af-bad); }
+#affordability .af-sw--budget { background: transparent; border-top: 2px dashed var(--text); height: 0; border-radius: 0; }
+#affordability .af-sw--rent { background: transparent; border-top: 2px dotted var(--af-rent); height: 0; border-radius: 0; }
+#affordability .af-sw--plan { background: color-mix(in srgb, var(--gold) 55%, var(--bg-raise)); }
+#affordability .af-sw--sel { background: var(--gold); }
+#affordability .af-sw--price { background: var(--text); height: 3px; border-radius: 0; }
+#affordability .af-costlegend { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: 0.9rem; }
+#affordability .af-costlegend li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto auto; gap: 8px; align-items: center; }
+#affordability .af-costlegend em { font-style: normal; color: var(--muted); min-width: 48px; text-align: right; }
+#affordability .af-costtotal { border-top: 1px solid var(--line); padding-top: 4px; font-weight: 700; }
+#affordability .af-costtotal span { grid-column: 1 / 3; }
+#affordability .af-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--bg); color: var(--text); border: 1px solid var(--gold); border-radius: 10px; padding: 6px 10px; font-size: 0.84rem; box-shadow: var(--shadow); max-width: 260px; }
+#affordability .af-empty { color: var(--muted); font-size: 1.4rem; }
+#affordability .af-share { margin-top: 22px; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; background: var(--bg-raise); }
+#affordability .af-share textarea { width: 100%; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88rem; line-height: 1.45; min-height: 300px; }
+#affordability .af-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+#affordability .af-actions .btn { width: auto; }
+@media (max-width: 900px) {
+  #affordability .af-layout, #affordability .af-charts { grid-template-columns: 1fr; }
+  #affordability .af-chart { grid-column: auto; }
+}
+@media (max-width: 600px) {
+  #affordability .af-form { grid-template-columns: 1fr; }
+  #affordability .af-results { grid-template-columns: 1fr; }
+  #affordability .af-planrow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #affordability .af-actions .btn, #affordability .af-actions-top .btn { width: 100%; justify-content: center; text-align: center; }
+  #affordability .af-card--main strong { font-size: 1.7rem; }
+}
+
+#affordability [data-income-label] { margin: 0; font-size: inherit; display: inline; }
