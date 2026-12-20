@@ -1063,7 +1063,7 @@
     if (found) sel.value = want;
   }
   function reviewTitle(name) {
-    return name ? L("PDF Study Ready for Jes\u00fas \u2014 ", "Estudio PDF listo para Jes\u00fas \u2014 ") + name : L("PDF Study Ready for Jes\u00fas", "Estudio PDF listo para Jes\u00fas");
+    return name ? L("PDF Study Ready for ", "Estudio PDF listo para ") + name : L("PDF Study Ready", "Estudio PDF listo");
   }
   function applyReview() {
     var raw = reviewParam();
