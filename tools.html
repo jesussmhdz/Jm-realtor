@@ -35,6 +35,7 @@
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
 <link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
+<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff1">
 <link rel="stylesheet" href="/css/tools-cards.css?v=20261215-cards1">
 <script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
@@ -125,7 +126,7 @@
 <section class="wrap page-intro">
   <p class="eyebrow">Calculators that follow your currency choice</p>
   <div class="jm-share-heading"><h1>Tools</h1> <button type="button" class="jm-share-btn jm-share-btn--pill" data-jm-share data-share-kind="page" data-share-url="https://jm-realtor.com/tools.html" data-share-url-es="https://jm-realtor.com/tools.html" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this page"> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .2 1.09L8.7 8.3A3 3 0 0 0 6 8a3 3 0 1 0 2.83 4h.07a3 3 0 0 0-.2-1.09l6.5-3.2A3 3 0 0 0 15 8h.17A3 3 0 0 0 18 8zm-12 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm12-8a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm0 12a3 3 0 0 0-2.83 2h-.17a3 3 0 0 0 .2-1.09l-6.5-3.2A3 3 0 0 0 8.83 16H8.76A3 3 0 1 0 6 18a3 3 0 0 0 2.83-2h.17a3 3 0 0 0-.2 1.09l6.5 3.2A3 3 0 0 0 15.17 18H15.24A3 3 0 1 0 18 16z"/></svg><span data-share-label>Share this page</span> </button></div><p class="lede" data-i18n="tools.lede">Work out yield, a UAE mortgage, Golden Visa eligibility and an off-plan payment schedule. Everything runs in your browser and follows the AED / USD / EUR / GBP and sq ft / m² selectors at the top of the page.</p>
-  <div class="area-row"><a class="area-chip tool-card" href="#roi" data-tool-card="roi" aria-controls="roi"><strong>Investment / ROI</strong><span>Yield and total return</span></a><a class="area-chip tool-card" href="#mortgage" data-tool-card="mortgage" aria-controls="mortgage"><strong>Mortgage</strong><span>UAE loan-to-value rules</span></a><a class="area-chip tool-card" href="#golden-visa" data-tool-card="golden-visa" aria-controls="golden-visa"><strong>Golden Visa</strong><span>Eligibility check</span></a><a class="area-chip tool-card" href="#payment-plan" data-tool-card="payment-plan" aria-controls="payment-plan"><strong>Payment plan</strong><span>Off-plan schedule</span></a><a class="area-chip tool-card" href="#resale" data-tool-card="resale" aria-controls="resale"><strong>Resale Calculator</strong><span>Off-plan resale breakdown</span></a></div>
+  <div class="area-row"><a class="area-chip tool-card" href="#roi" data-tool-card="roi" aria-controls="roi"><strong>Investment / ROI</strong><span>Yield and total return</span></a><a class="area-chip tool-card" href="#mortgage" data-tool-card="mortgage" aria-controls="mortgage"><strong>Mortgage</strong><span>UAE loan-to-value rules</span></a><a class="area-chip tool-card" href="#golden-visa" data-tool-card="golden-visa" aria-controls="golden-visa"><strong>Golden Visa</strong><span>Eligibility check</span></a><a class="area-chip tool-card" href="#payment-plan" data-tool-card="payment-plan" aria-controls="payment-plan"><strong>Payment plan</strong><span>Off-plan schedule</span></a><a class="area-chip tool-card" href="#resale" data-tool-card="resale" aria-controls="resale"><strong>Resale Calculator</strong><span>Off-plan resale breakdown</span></a><a class="area-chip tool-card" href="#affordability" data-tool-card="affordability" aria-controls="affordability"><strong>Investment Affordability</strong><span>How much one salary can carry</span></a></div>
   <p class="tools-hint">Select a calculator to open it.</p>
 </section>
 <div id="tools">
@@ -218,6 +219,49 @@
     <div class="cta-row rc-actions"><button type="button" class="btn btn-ghost" id="rc-copy">Copy message</button><a class="btn btn-wa" id="rc-wa" href="https://wa.me/971526259218" target="_blank" rel="noopener">Open in WhatsApp</a><span class="form-status" id="rc-status" role="status"></span></div>
   </div>
   <p class="source-note">An estimate to plan with, not a quote. The government fee (Abu Dhabi 2% ADREC, Dubai 4% DLD, Ras Al Khaimah 2% buyer share) and the admin and NOC fees depend on the emirate, the developer and the unit, so every default can be changed. The resale policy threshold is set by each developer. Confirm the figures with the developer and Jesús before you sign anything. This calculator does not promise any return.</p>
+</section>
+<section class="wrap tool" id="affordability">
+  <div class="af-head">
+    <img class="af-photo" src="/img/jesus.webp" alt="Jesús M, JM Realtor" width="64" height="64" loading="lazy">
+    <div>
+      <p class="af-tag">JM Realtor · Investment planner</p>
+      <h2>Investment Affordability Calculator</h2>
+      <p class="af-headline">How much investment can one salary safely carry?</p>
+    </div>
+  </div>
+  <p class="af-intro">Half the income goes to investment, half stays with the family. Choose off-plan or ready, the payment plan and the mortgage, and see whether every monthly payment fits inside that half.</p>
+  <div class="af-layout">
+    <form class="af-form" id="af-form" onsubmit="return false">
+      <div><label for="af-project">Project name (optional)</label><input id="af-project" type="text" autocomplete="off" maxlength="80"></div>
+      <div><label for="af-client">Prepared for (optional)</label><input id="af-client" type="text" autocomplete="off" maxlength="80"></div>
+      <div class="af-wide"><span class="af-label" id="af-status-lbl">Property status</span><div class="af-seg" role="group" aria-labelledby="af-status-lbl"><button type="button" data-af-seg="status" data-val="offplan" aria-pressed="true">Off-plan</button><button type="button" data-af-seg="status" data-val="ready" aria-pressed="false">Ready (completed)</button></div></div>
+      <div><label for="af-salary">Monthly salary (<span data-cur-label>AED</span>)</label><input id="af-salary" type="text" inputmode="decimal" autocomplete="off" data-num value="20000"></div>
+      <div><label for="af-rent">Expected monthly rent (<span data-cur-label>AED</span>) <small>optional, illustrative</small></label><input id="af-rent" type="text" inputmode="decimal" autocomplete="off" data-num value="0"></div>
+      <div class="af-wide"><label for="af-share">Share of income for investment <output id="af-share-val" for="af-share"></output></label><input id="af-share" type="range" min="10" max="70" step="1" value="50"><div class="af-ends"><span>10%</span><span>70%</span></div><p class="af-note" id="af-share-note" aria-live="polite"></p></div>
+      <div class="af-wide"><label for="af-mult">Salary multiple (×) <output id="af-mult-val" for="af-mult"></output></label><input id="af-mult" type="range" min="10" max="150" step="1" value="75"><div class="af-ends"><span>×10</span><span>×150</span></div><p class="af-note" id="af-mult-note" aria-live="polite"></p></div>
+      <div class="af-wide"><label for="af-down">Down payment % <output id="af-down-val" for="af-down"></output></label><input id="af-down" type="range" min="10" max="50" step="1" value="20"><div class="af-ends"><span>10%</span><span>50%</span></div><p class="af-note" id="af-down-note" aria-live="polite"></p></div>
+      <div><label for="af-fee">Registration fee</label><select id="af-fee"><option value="2">Abu Dhabi ADM 2%</option><option value="4" selected>Dubai DLD 4%</option><option value="0">No fee</option></select></div>
+      <div data-af-offplan><label for="af-plan">Payment plan</label><select id="af-plan"><option value="20">20/80</option><option value="30">30/70</option><option value="40">40/60</option><option value="50" selected>50/50</option><option value="60">60/40</option><option value="70">70/30</option><option value="80">80/20</option></select></div>
+      <div data-af-offplan><label for="af-constr">Construction period</label><select id="af-constr"><option value="1">1 year</option><option value="1.5">1.5 years</option><option value="2">2 years</option><option value="2.5">2.5 years</option><option value="3">3 years</option><option value="3.5">3.5 years</option><option value="4" selected>4 years</option><option value="5">5 years</option></select></div>
+      <div class="af-wide" data-af-offplan><span class="af-label" id="af-fin-lbl">Handover balance financing</span><div class="af-seg" role="group" aria-labelledby="af-fin-lbl"><button type="button" data-af-seg="fin" data-val="bank" aria-pressed="true">Bank mortgage</button><button type="button" data-af-seg="fin" data-val="post" aria-pressed="false">Post-handover plan (0% interest)</button></div></div>
+      <div data-af-offplan data-af-post hidden><label for="af-post">Post-handover period</label><select id="af-post"><option value="1">1 year</option><option value="2">2 years</option><option value="3" selected>3 years</option><option value="4">4 years</option><option value="5">5 years</option><option value="6">6 years</option><option value="7">7 years</option><option value="8">8 years</option><option value="9">9 years</option><option value="10">10 years</option></select></div>
+      <div data-af-bank><label for="af-rate">Bank interest rate (% a year)</label><input id="af-rate" type="number" inputmode="decimal" step="0.05" min="0" value="3.75"></div>
+      <div data-af-bank><label for="af-term">Mortgage term (years, 3 to 25)</label><input id="af-term" type="number" inputmode="numeric" step="1" min="3" max="25" value="8"></div>
+      <div class="af-actions-top"><button type="button" class="btn btn-ghost" id="af-reset">Reset</button><button type="button" class="btn btn-ghost" id="af-example">Load example</button></div>
+    </form>
+    <div class="af-side">
+      <div class="af-results" id="af-results" aria-live="polite"></div>
+      <div class="af-verdict" id="af-verdict" aria-live="polite"></div>
+      <div class="af-rec" id="af-rec"></div>
+    </div>
+  </div>
+  <div class="af-charts" id="af-charts"></div>
+  <div class="af-share">
+    <h3 class="af-h">Summary</h3>
+    <textarea id="af-summary" readonly rows="16" aria-label="Affordability summary"></textarea>
+    <div class="af-actions"><a class="btn btn-wa" id="af-wa" href="https://wa.me/971526259218" target="_blank" rel="noopener">Share on WhatsApp</a><button type="button" class="btn btn-ghost" id="af-copy">Copy summary</button><button type="button" class="btn btn-gold" id="af-pdf">Download PDF report</button><span class="form-status" id="af-status" role="status"></span></div>
+  </div>
+  <p class="source-note">An estimate to plan with, not a quote. Construction instalments are spread evenly over the construction period; the mortgage uses the annuity formula with your rate and term. UAE banks cap total debt payments at 50% of income. Rent is an illustrative estimate. This calculator does not promise any return.</p>
 </section>
 </div>
 <script>
@@ -468,6 +512,7 @@
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
 <script src="/js/resale-calc.js?v=20261216-sep1" defer></script>
+<script src="/js/affordability-calc.js?v=20261220-aff1" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
