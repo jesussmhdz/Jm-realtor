@@ -35,7 +35,7 @@
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
 <link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
-<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff1">
+<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff2">
 <link rel="stylesheet" href="/css/tools-cards.css?v=20261215-cards1">
 <script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
@@ -512,9 +512,23 @@
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
 <script src="/js/resale-calc.js?v=20261216-sep1" defer></script>
-<script src="/js/affordability-calc.js?v=20261220-aff1" defer></script>
+<script src="/js/affordability-calc.js?v=20261220-aff2" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
+<dialog class="af-gate" id="af-gate" aria-labelledby="af-gate-title" aria-describedby="af-gate-sub">
+  <form class="af-gate-form" id="af-gate-form" novalidate>
+    <button type="button" class="af-gate-close" id="af-gate-close" aria-label="Close">&times;</button>
+    <p class="af-gate-kicker">PDF study</p>
+    <h2 id="af-gate-title">Download your PDF study</h2>
+    <p class="af-gate-sub" id="af-gate-sub">Enter your name and WhatsApp to unlock and download the one-page A4 report.</p>
+    <div class="af-gate-field"><label for="af-gate-name">Full name</label><input id="af-gate-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="af-gate-name-err"><p class="af-gate-err" id="af-gate-name-err" role="alert" hidden></p></div>
+    <div class="af-gate-field"><label for="af-gate-wa">WhatsApp number</label><input id="af-gate-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="+971 50 123 4567" required aria-describedby="af-gate-wa-err"><p class="af-gate-err" id="af-gate-wa-err" role="alert" hidden></p></div>
+    <div class="af-gate-hp" aria-hidden="true"><label for="af-gate-hp">Company</label><input id="af-gate-hp" name="_hp" type="text" tabindex="-1" autocomplete="off"></div>
+    <p class="af-gate-consent">By downloading, you agree that Jes&uacute;s M. may contact you on WhatsApp regarding this study.</p>
+    <button type="submit" class="btn btn-gold af-gate-submit" id="af-gate-submit">Download PDF</button>
+    <p class="af-gate-status" id="af-gate-status" role="status"></p>
+  </form>
+</dialog>
 </body>
 </html>

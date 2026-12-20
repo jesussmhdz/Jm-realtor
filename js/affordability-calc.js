@@ -696,7 +696,7 @@
     if (neutral || !last) { status(L("Enter a salary first", "Introduce primero un salario")); return; }
     status(L("Preparing the PDF\u2026", "Preparando el PDF\u2026"));
     var o = last, i = lastI;
-    Promise.all([
+    return Promise.all([
       loadImg("/img/jesus.jpg"),
       svgImage(chartTimeline(o, i, true).svg),
       ready() ? Promise.resolve(null) : svgImage(chartPlans(o, i, true).svg),
@@ -713,7 +713,137 @@
       status(L("PDF report downloaded", "Informe PDF descargado"));
     }).catch(function () { status(L("The PDF could not be created", "No se pudo crear el PDF")); });
   }
-  $("af-pdf").addEventListener("click", downloadReport);
+  $("af-pdf").addEventListener("click", function () { requestPdf(); });
+
+  /* ---------- PDF lead gate: ask for name + WhatsApp once per tab, store the lead via the
+     "calculator-lead" Edge Function, then download the PDF. If the lead cannot be saved
+     (offline, timeout), the PDF is still downloaded so the visitor is never blocked. ---------- */
+  var LEAD_ENDPOINT = "https://olvqaqixypuasommmzbo.supabase.co/functions/v1/calculator-lead";
+  var LEAD_KEY = "jm-af-pdf-lead";
+  var LEAD_TIMEOUT = 5000;
+  var gate = $("af-gate"), gateForm = $("af-gate-form"), gateName = $("af-gate-name"), gateWa = $("af-gate-wa"),
+      gateHp = $("af-gate-hp"), gateSubmit = $("af-gate-submit"), gateStatus = $("af-gate-status");
+  var gateOpener = null, gateBusy = false;
+
+  function savedLead() {
+    try { var v = JSON.parse(sessionStorage.getItem(LEAD_KEY) || "null"); return v && v.name && v.whatsapp ? v : null; } catch (e) { return null; }
+  }
+  function saveLead(v) { try { sessionStorage.setItem(LEAD_KEY, JSON.stringify({ name: v.name, whatsapp: v.whatsapp })); } catch (e) {} }
+  function digits(s) { return String(s || "").replace(/\D/g, "").length; }
+  function waValue() {
+    var v = gateWa.value.trim();
+    if (window.jmPhone && typeof window.jmPhone.getE164 === "function") { var e = window.jmPhone.getE164(gateWa); if (e) return e; }
+    return v;
+  }
+  function setErr(input, id, msg) {
+    var box = $(id);
+    if (msg) { box.textContent = msg; box.hidden = false; input.setAttribute("aria-invalid", "true"); }
+    else { box.textContent = ""; box.hidden = true; input.removeAttribute("aria-invalid"); }
+  }
+  function validateGate() {
+    var ok = true, first = null;
+    var name = gateName.value.trim();
+    if (!name) { setErr(gateName, "af-gate-name-err", L("Please enter your name.", "Indica tu nombre, por favor.")); ok = false; first = gateName; }
+    else setErr(gateName, "af-gate-name-err", "");
+    var wa = waValue();
+    if (!wa) { setErr(gateWa, "af-gate-wa-err", L("Please enter your WhatsApp number.", "Indica tu n\u00famero de WhatsApp, por favor.")); ok = false; first = first || gateWa; }
+    else if (digits(wa) < 7 || wa.length > 30) { setErr(gateWa, "af-gate-wa-err", L("Please enter a valid WhatsApp number with country code, e.g. +971 50 123 4567.", "Introduce un n\u00famero de WhatsApp v\u00e1lido con prefijo de pa\u00eds, p. ej. +971 50 123 4567.")); ok = false; first = first || gateWa; }
+    else setErr(gateWa, "af-gate-wa-err", "");
+    if (first) first.focus();
+    return ok;
+  }
+  function leadPayload(lead, hp) {
+    var i = lastI || inputs(), o = last;
+    return {
+      name: lead.name, whatsapp: lead.whatsapp, _hp: hp || "",
+      project_name: el.project.value.trim(),
+      property_status: i.status,
+      salary_aed: Math.round(i.salary),
+      property_price_aed: o ? Math.round(o.price) : null,
+      payment_plan: i.status === "ready" ? "ready" : planLabel(i.plan),
+      savings_needed_aed: o ? Math.round(o.savings) : null,
+      lang: es() ? "es" : "en",
+      page_url: location.origin + location.pathname
+    };
+  }
+  function sendLead(lead, hp) {
+    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, LEAD_TIMEOUT);
+    var opts = { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(leadPayload(lead, hp)), keepalive: true };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(LEAD_ENDPOINT, opts).then(function (r) { clearTimeout(timer); return r.ok; }, function () { clearTimeout(timer); return false; });
+  }
+  function personalize(name) {
+    if (el.client && !el.client.value.trim() && name) {
+      el.client.value = name.slice(0, el.client.maxLength > 0 ? el.client.maxLength : 80);
+      render();
+    }
+  }
+  function openGate() {
+    if (!gate || typeof gate.showModal !== "function") { downloadReport(); return; }
+    gateOpener = document.activeElement;
+    var prepared = el.client ? el.client.value.trim() : "";
+    if (prepared && !gateName.value.trim()) gateName.value = prepared;
+    setErr(gateName, "af-gate-name-err", ""); setErr(gateWa, "af-gate-wa-err", "");
+    gateStatus.textContent = "";
+    gateSubmit.disabled = false; gateSubmit.textContent = L("Download PDF", "Descargar PDF");
+    gate.showModal();
+    setTimeout(function () { (gateName.value.trim() ? gateWa : gateName).focus(); }, 30);
+  }
+  function closeGate() { if (gate && gate.open) gate.close(); }
+  function finishDownload(saved) {
+    return Promise.resolve(downloadReport()).then(function () {
+      status(saved === false ? L("PDF report downloaded", "Informe PDF descargado") : L("Thank you! Your PDF study is downloading.", "\u00a1Gracias! Tu estudio en PDF se est\u00e1 descargando."));
+    });
+  }
+  function requestPdf() {
+    if (neutral || !last) { status(L("Enter a salary first", "Introduce primero un salario")); return; }
+    var prev = savedLead();
+    if (prev) {
+      personalize(prev.name);
+      sendLead(prev, "");
+      finishDownload(true);
+      return;
+    }
+    openGate();
+  }
+  if (gate && gateForm) {
+    gateForm.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (gateBusy) return;
+      if (!validateGate()) return;
+      var lead = { name: gateName.value.trim().slice(0, 120), whatsapp: waValue().slice(0, 30) };
+      var hp = gateHp ? gateHp.value : "";
+      gateBusy = true;
+      gateSubmit.disabled = true;
+      gateSubmit.textContent = L("Preparing your PDF\u2026", "Preparando tu PDF\u2026");
+      gateStatus.textContent = L("Preparing your PDF\u2026", "Preparando tu PDF\u2026");
+      personalize(lead.name);
+      if (!hp) saveLead(lead);
+      sendLead(lead, hp).then(function (saved) {
+        closeGate();
+        gateBusy = false;
+        gateSubmit.disabled = false;
+        gateSubmit.textContent = L("Download PDF", "Descargar PDF");
+        gateStatus.textContent = "";
+        return finishDownload(saved);
+      });
+    });
+    $("af-gate-close").addEventListener("click", closeGate);
+    gate.addEventListener("click", function (ev) {
+      if (ev.target !== gate) return;
+      var r = gate.getBoundingClientRect();
+      if (ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom) closeGate();
+    });
+    gate.addEventListener("close", function () { if (gateOpener && gateOpener.focus) { try { gateOpener.focus(); } catch (e) {} } });
+    [gateName, gateWa].forEach(function (inp) {
+      inp.addEventListener("input", function () { if (inp.getAttribute("aria-invalid") === "true") validateGateSoft(inp); });
+    });
+  }
+  function validateGateSoft(inp) {
+    if (inp === gateName && gateName.value.trim()) setErr(gateName, "af-gate-name-err", "");
+    if (inp === gateWa && digits(waValue()) >= 7) setErr(gateWa, "af-gate-wa-err", "");
+  }
 
   var lastCur = cur();
   new MutationObserver(function (m) {
