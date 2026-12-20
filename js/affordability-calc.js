@@ -697,7 +697,7 @@
     status(L("Preparing the PDF\u2026", "Preparando el PDF\u2026"));
     var o = last, i = lastI;
     return Promise.all([
-      loadImg("/img/jesus.jpg"),
+      loadImg("/img/jesus.jpg?v=20261221"),
       svgImage(chartTimeline(o, i, true).svg),
       ready() ? Promise.resolve(null) : svgImage(chartPlans(o, i, true).svg),
       svgImage(chartCost(o, i, true).svg)
