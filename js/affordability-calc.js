@@ -730,7 +730,132 @@
   }
   function saveLead(v) { try { sessionStorage.setItem(LEAD_KEY, JSON.stringify({ name: v.name, whatsapp: v.whatsapp })); } catch (e) {} }
   function digits(s) { return String(s || "").replace(/\D/g, "").length; }
+  /* ---------- WhatsApp number: strict per-country mobile validation + fake-number blocking ----------
+     Keyed by dial code (shared codes such as +1, +7, +44 use the same rule). Each rule: local length,
+     mobile pattern, example for the placeholder, and the EN/ES description used in the error message. */
+  var WA_RULES = {
+    "971": { min: 9, max: 9, re: /^5[024568]\d{7}$/, ph: "50 123 4567", en: "9 digits starting with 5", es: "9 dígitos empezando por 5", ex: "50 482 1930", cen: "UAE", ces: "de EAU" },
+    "34": { min: 9, max: 9, re: /^[67]\d{8}$/, ph: "612 345 678", en: "9 digits starting with 6 or 7", es: "9 dígitos empezando por 6 o 7", ex: "648 291 034", cen: "Spanish", ces: "de España" },
+    "351": { min: 9, max: 9, re: /^9\d{8}$/, ph: "912 345 678", en: "9 digits starting with 9", es: "9 dígitos empezando por 9", ex: "932 481 706", cen: "Portuguese", ces: "de Portugal" },
+    "44": { min: 10, max: 10, re: /^7\d{9}$/, ph: "7700 900123", en: "10 digits starting with 7", es: "10 dígitos empezando por 7", ex: "7700 900412", cen: "UK", ces: "del Reino Unido" },
+    "1": { min: 10, max: 10, re: /^[2-9]\d{2}[2-9]\d{6}$/, ph: "555 234 5678", en: "10 digits", es: "10 dígitos", ex: "415 867 5309", cen: "US/Canada", ces: "de EE. UU./Canadá" },
+    "33": { min: 9, max: 9, re: /^[67]\d{8}$/, ph: "6 12 34 56 78", en: "9 digits starting with 6 or 7", es: "9 dígitos empezando por 6 o 7", ex: "6 48 29 10 34", cen: "French", ces: "de Francia" },
+    "49": { min: 10, max: 11, re: /^1[5-7]\d{8,9}$/, ph: "1512 3456789", en: "10–11 digits starting with 15, 16 or 17", es: "10–11 dígitos empezando por 15, 16 o 17", ex: "1512 8730496", cen: "German", ces: "de Alemania" },
+    "39": { min: 9, max: 10, re: /^3\d{8,9}$/, ph: "312 345 6789", en: "9–10 digits starting with 3", es: "9–10 dígitos empezando por 3", ex: "347 291 8034", cen: "Italian", ces: "de Italia" },
+    "41": { min: 9, max: 9, re: /^7\d{8}$/, ph: "78 123 45 67", en: "9 digits starting with 7", es: "9 dígitos empezando por 7", ex: "78 419 2036", cen: "Swiss", ces: "de Suiza" },
+    "966": { min: 9, max: 9, re: /^5\d{8}$/, ph: "50 123 4567", en: "9 digits starting with 5", es: "9 dígitos empezando por 5", ex: "53 482 1907", cen: "Saudi", ces: "de Arabia Saudí" },
+    "974": { min: 8, max: 8, re: /^[3567]\d{7}$/, ph: "3312 3456", en: "8 digits starting with 3, 5, 6 or 7", es: "8 dígitos empezando por 3, 5, 6 o 7", ex: "5512 8473", cen: "Qatari", ces: "de Catar" },
+    "973": { min: 8, max: 8, re: /^[36]\d{7}$/, ph: "3612 3456", en: "8 digits starting with 3 or 6", es: "8 dígitos empezando por 3 o 6", ex: "3612 8473", cen: "Bahraini", ces: "de Baréin" },
+    "965": { min: 8, max: 8, re: /^[569]\d{7}$/, ph: "5123 4567", en: "8 digits starting with 5, 6 or 9", es: "8 dígitos empezando por 5, 6 o 9", ex: "6512 8473", cen: "Kuwaiti", ces: "de Kuwait" },
+    "968": { min: 8, max: 8, re: /^[79]\d{7}$/, ph: "9123 4567", en: "8 digits starting with 7 or 9", es: "8 dígitos empezando por 7 o 9", ex: "9212 8473", cen: "Omani", ces: "de Omán" },
+    "91": { min: 10, max: 10, re: /^[6-9]\d{9}$/, ph: "98123 45670", en: "10 digits starting with 6, 7, 8 or 9", es: "10 dígitos empezando por 6, 7, 8 o 9", ex: "98204 71536", cen: "Indian", ces: "de India" },
+    "92": { min: 10, max: 10, re: /^3\d{9}$/, ph: "301 2345678", en: "10 digits starting with 3", es: "10 dígitos empezando por 3", ex: "301 4829173", cen: "Pakistani", ces: "de Pakistán" },
+    "20": { min: 10, max: 10, re: /^1\d{9}$/, ph: "100 123 4567", en: "10 digits starting with 1", es: "10 dígitos empezando por 1", ex: "101 482 9173", cen: "Egyptian", ces: "de Egipto" },
+    "7": { min: 10, max: 10, re: /^[79]\d{9}$/, ph: "912 345 67 89", en: "10 digits starting with 9 or 7", es: "10 dígitos empezando por 9 o 7", ex: "916 482 9173", cen: "Russian/Kazakh", ces: "de Rusia/Kazajistán" },
+    "52": { min: 10, max: 10, re: /^[1-9]\d{9}$/, ph: "55 1234 5678", en: "10 digits", es: "10 dígitos", ex: "55 4821 9073", cen: "Mexican", ces: "de México" },
+    "55": { min: 11, max: 11, re: /^[1-9][1-9]9\d{8}$/, ph: "11 91234 5678", en: "11 digits: area code + 9 + 8 digits", es: "11 dígitos: código de área + 9 + 8 dígitos", ex: "11 98421 9073", cen: "Brazilian", ces: "de Brasil" },
+    "57": { min: 10, max: 10, re: /^3\d{9}$/, ph: "301 2345678", en: "10 digits starting with 3", es: "10 dígitos empezando por 3", ex: "301 4829173", cen: "Colombian", ces: "de Colombia" },
+    "54": { min: 10, max: 11, re: /^\d{10,11}$/, ph: "11 2345 6789", en: "10–11 digits", es: "10–11 dígitos", ex: "11 4821 9073", cen: "Argentine", ces: "de Argentina" },
+    "61": { min: 9, max: 9, re: /^4\d{8}$/, ph: "412 345 678", en: "9 digits starting with 4", es: "9 dígitos empezando por 4", ex: "412 873 906", cen: "Australian", ces: "de Australia" },
+    "86": { min: 11, max: 11, re: /^1[3-9]\d{9}$/, ph: "131 2345 6789", en: "11 digits starting with 1", es: "11 dígitos empezando por 1", ex: "138 4821 9073", cen: "Chinese", ces: "de China" }
+  };
+  var WA_FALLBACK = { min: 6, max: 12, re: null, ph: "712 480 396", en: "", es: "" };
+  var WA_COUNTRIES = (window.jmPhone && window.jmPhone.countries) || [];
+  var WA_DIALS = WA_COUNTRIES.map(function (c) { return c.dial; }).filter(function (d, i, a) { return a.indexOf(d) === i; })
+    .sort(function (a, b) { return b.length - a.length; });
+
+  function waDialOfIso(iso) {
+    for (var i = 0; i < WA_COUNTRIES.length; i++) if (WA_COUNTRIES[i].iso === iso) return WA_COUNTRIES[i].dial;
+    return "971";
+  }
+  function waSelectedDial() {
+    var wrap = gateWa && gateWa.closest && gateWa.closest(".phone-prefix");
+    return waDialOfIso((wrap && wrap.getAttribute("data-iso")) || "AE");
+  }
+  function waRule(dial) { return WA_RULES[dial] || WA_FALLBACK; }
+  function waCountryNames(dial) {
+    var en = [], esn = [];
+    WA_COUNTRIES.forEach(function (c) { if (c.dial === dial) { en.push(c.en); esn.push(c.es); } });
+    return { en: en.join(" / "), es: esn.join(" / ") };
+  }
+  function waLocalOk(rule, dial, n) {
+    if (!/^\d+$/.test(n) || n.length < rule.min || n.length > rule.max) return false;
+    if (rule.re && !rule.re.test(n)) return false;
+    var total = dial.length + n.length;
+    return total >= 7 && total <= 15;
+  }
+  function waFake(n, dial) {
+    if (/^(\d)\1+$/.test(n)) return true;                       // all same digit
+    if (/(\d)\1{5,}/.test(n)) return true;                      // 6+ identical digits in a row
+    var up = 1, down = 1;
+    for (var i = 1; i < n.length; i++) {
+      var a = +n.charAt(i - 1), b = +n.charAt(i);
+      up = b === (a + 1) % 10 ? up + 1 : 1;
+      down = b === (a + 9) % 10 ? down + 1 : 1;
+      if (up >= 6 || down >= 6) return true;                    // 123456..., 987654..., wrapping 901234 / 109876
+    }
+    if (n.length >= 4 && n.charAt(0) !== n.charAt(1)) {
+      var rep = true;
+      for (var j = 2; j < n.length; j++) if (n.charAt(j) !== n.charAt(j % 2)) { rep = false; break; }
+      if (rep) return true;                                     // 505050505, 525252525
+    }
+    if (dial === "1" && n.length === 10 && n.slice(3, 6) === "555" && n.slice(6, 8) === "01") return true; // 555-01xx fiction block
+    return false;
+  }
+  /* Normalise what the visitor typed into { dial, local } and validate it.
+     Returns { ok, e164, reason: "empty" | "invalid" | "fake" }. */
+  function checkWhatsApp() {
+    var dial = waSelectedDial();
+    var raw = String(gateWa.value || "").replace(/[\s\-().\/ ‐-―]/g, "");
+    if (!raw.replace(/\D/g, "")) return { ok: false, e164: "", reason: "empty", dial: dial };
+    if (/[^\d+]/.test(raw) || raw.indexOf("+", 1) !== -1) return { ok: false, e164: "", reason: "invalid", dial: dial };
+    var intl = false;
+    if (raw.indexOf("00") === 0) { raw = raw.slice(2); intl = true; }
+    else if (raw.charAt(0) === "+") { raw = raw.slice(1); intl = true; }
+    var n = raw;
+    if (intl) {
+      if (n.indexOf(dial) === 0) n = n.slice(dial.length);
+      else {
+        var other = null;
+        for (var k = 0; k < WA_DIALS.length; k++) if (n.indexOf(WA_DIALS[k]) === 0) { other = WA_DIALS[k]; break; }
+        if (other) { dial = other; n = n.slice(other.length); }
+      }
+    } else if (n.indexOf(dial) === 0 && n.length > dial.length) {
+      // country code typed again without "+": only strip it when the rest looks like the local number
+      var rule0 = waRule(dial), rest = n.slice(dial.length), rest0 = rest.replace(/^0/, "");
+      if (!waLocalOk(rule0, dial, n) && (waLocalOk(rule0, dial, rest) || waLocalOk(rule0, dial, rest0) || n.length - dial.length >= rule0.min)) n = rest;
+    }
+    var rule = waRule(dial);
+    if (n.charAt(0) === "0" && n.length > 1 && dial !== "39") {
+      // national trunk "0" (050..., 07700..., 06..., 0151..., 05...): drop it. Italy (+39) keeps its leading 0.
+      n = n.slice(1);
+    }
+    if (!waLocalOk(rule, dial, n)) return { ok: false, e164: "", reason: "invalid", dial: dial };
+    if (waFake(n, dial)) return { ok: false, e164: "+" + dial + n, reason: "fake", dial: dial };
+    return { ok: true, e164: "+" + dial + n, reason: "", dial: dial };
+  }
+  function waErrorMessage(res) {
+    if (res.reason === "empty") return L("Please enter your WhatsApp number.", "Indica tu número de WhatsApp, por favor.");
+    if (res.reason === "fake") return L("Please enter a real WhatsApp number.", "Introduce un número de WhatsApp real.");
+    var rule = waRule(res.dial);
+    if (rule !== WA_FALLBACK) {
+      return es()
+        ? "Introduce un móvil válido " + rule.ces + " (" + rule.es + ", ej. " + rule.ex + ")."
+        : "Enter a valid " + rule.cen + " mobile number (" + rule.en + ", e.g. " + rule.ex + ").";
+    }
+    var nm = waCountryNames(res.dial);
+    return es()
+      ? "Introduce un móvil válido de " + (nm.es || ("+" + res.dial)) + " (" + rule.min + "–" + rule.max + " dígitos, sin el prefijo +" + res.dial + ")."
+      : "Enter a valid " + (nm.en || ("+" + res.dial)) + " mobile number (" + rule.min + "–" + rule.max + " digits, without the +" + res.dial + " prefix).";
+  }
+  function updateWaPlaceholder() {
+    if (!gateWa) return;
+    var ph = waRule(waSelectedDial()).ph;
+    gateWa.setAttribute("placeholder", ph);
+  }
   function waValue() {
+    var res = checkWhatsApp();
+    if (res.ok) return res.e164;
     var v = gateWa.value.trim();
     if (window.jmPhone && typeof window.jmPhone.getE164 === "function") { var e = window.jmPhone.getE164(gateWa); if (e) return e; }
     return v;
@@ -745,9 +870,8 @@
     var name = gateName.value.trim();
     if (!name) { setErr(gateName, "af-gate-name-err", L("Please enter your name.", "Indica tu nombre, por favor.")); ok = false; first = gateName; }
     else setErr(gateName, "af-gate-name-err", "");
-    var wa = waValue();
-    if (!wa) { setErr(gateWa, "af-gate-wa-err", L("Please enter your WhatsApp number.", "Indica tu n\u00famero de WhatsApp, por favor.")); ok = false; first = first || gateWa; }
-    else if (digits(wa) < 7 || wa.length > 30) { setErr(gateWa, "af-gate-wa-err", L("Please enter a valid WhatsApp number with country code, e.g. +971 50 123 4567.", "Introduce un n\u00famero de WhatsApp v\u00e1lido con prefijo de pa\u00eds, p. ej. +971 50 123 4567.")); ok = false; first = first || gateWa; }
+    var waRes = checkWhatsApp();
+    if (!waRes.ok) { setErr(gateWa, "af-gate-wa-err", waErrorMessage(waRes)); ok = false; first = first || gateWa; }
     else setErr(gateWa, "af-gate-wa-err", "");
     if (first) first.focus();
     return ok;
@@ -779,32 +903,96 @@
       render();
     }
   }
+  /* ---------- PDF request (approval flow): validate name + WhatsApp, save the lead in the background,
+     then open WhatsApp to Jesús with the request and a 1-click PDF review link (?aff_pdf=...).
+     The PDF is NOT downloaded on the visitor's device. ---------- */
+  var REVIEW_BASE = "https://www.jm-realtor.com/tools.html";
+  var JESUS_WA = "971526259218";
+  var reviewMode = false;
+
+  function b64urlEncode(obj) {
+    var bytes = new TextEncoder().encode(JSON.stringify(obj)), bin = "";
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function b64urlDecode(s) {
+    s = String(s || "").replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    var bin = atob(s), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+  function snapshotInputs(lead) {
+    var i = inputs();
+    return {
+      v: 1, p: el.project.value.trim().slice(0, 80), c: (el.client.value.trim() || (lead && lead.name) || "").slice(0, 80),
+      n: lead ? lead.name : "", w: lead ? lead.whatsapp : "",
+      st: i.status, fi: i.fin, s: Math.round(i.salary * 100) / 100, re: Math.round(i.rent * 100) / 100,
+      sh: i.share, m: i.mult, d: i.down, f: i.fee, pl: i.plan, co: i.constr, po: i.post, r: i.rate, t: i.term,
+      cur: cur(), lg: es() ? "es" : "en"
+    };
+  }
+  function reviewLink(lead) { return REVIEW_BASE + "?aff_pdf=" + encodeURIComponent(b64urlEncode(snapshotInputs(lead))) + "#affordability"; }
+  function waRequestText(lead) {
+    var i = lastI || inputs(), o = last, lines = [];
+    var proj = el.project.value.trim();
+    lines.push(L("Hello Jes\u00fas, I would like to request my PDF study from the Investment Affordability Calculator.",
+                 "Hola Jes\u00fas, me gustar\u00eda solicitar mi estudio en PDF de la Calculadora de capacidad de inversi\u00f3n."));
+    lines.push("");
+    lines.push(L("Name: ", "Nombre: ") + lead.name);
+    lines.push("WhatsApp: " + lead.whatsapp);
+    if (proj) lines.push(L("Project: ", "Proyecto: ") + proj);
+    lines.push(L("Property: ", "Inmueble: ") + (i.status === "ready" ? L("Ready", "Listo") : L("Off-plan", "Sobre plano")));
+    if (o) {
+      lines.push(L("Property price: ", "Precio del inmueble: ") + pair(o.price) + " (" + multTxt(i.mult) + L(" salary)", " salario)"));
+      if (i.status !== "ready") lines.push(L("Payment plan: ", "Plan de pago: ") + planLabel(i.plan) + (postPlan() ? L(", post-handover ", ", tras la entrega ") + yearsTxt(i.post) : L(", bank mortgage", ", hipoteca bancaria")));
+      else lines.push(L("Financing: ", "Financiaci\u00f3n: ") + L("bank mortgage, ", "hipoteca bancaria, ") + pct(100 - i.down) + L(" of the price", " del precio"));
+      lines.push(L("Savings needed now: ", "Ahorro necesario ahora: ") + money(o.savings));
+      var mp = [];
+      if (i.status !== "ready" && o.constrMonthly > 0) mp.push(L("construction ", "construcci\u00f3n ") + money(o.constrMonthly) + L("/month", "/mes"));
+      mp.push((i.status !== "ready" && postPlan() ? L("post-handover ", "tras la entrega ") : L("mortgage ", "hipoteca ")) + money(o.handMonthly) + L("/month", "/mes"));
+      lines.push(L("Monthly payments: ", "Pagos mensuales: ") + mp.join(" + "));
+    }
+    lines.push("");
+    lines.push(L("PDF link for Jes\u00fas: ", "Enlace del PDF para Jes\u00fas: ") + reviewLink(lead));
+    return lines.join("\n");
+  }
+  function waRequestUrl(lead) { return "https://wa.me/" + JESUS_WA + "?text=" + encodeURIComponent(waRequestText(lead)); }
+
+  var gateDone = $("af-gate-done"), gateOpenWa = $("af-gate-openwa");
+  function showGateForm() {
+    if (gateForm) gateForm.hidden = false;
+    if (gateDone) gateDone.hidden = true;
+  }
+  function showGateDone(url) {
+    if (gateOpenWa) gateOpenWa.href = url;
+    if (gateForm) gateForm.hidden = true;
+    if (gateDone) {
+      gateDone.hidden = false;
+      setTimeout(function () { if (gateOpenWa) gateOpenWa.focus(); }, 30);
+    }
+  }
+  function openWhatsApp(url) {
+    var w = null;
+    try { w = window.open(url, "_blank"); } catch (e) { w = null; }
+    if (w) { try { w.opener = null; } catch (e) {} }
+    return !!w;
+  }
   function openGate() {
-    if (!gate || typeof gate.showModal !== "function") { downloadReport(); return; }
+    if (!gate || typeof gate.showModal !== "function") { status(L("Please contact Jesús on WhatsApp to request your PDF study.", "Contacta con Jesús por WhatsApp para solicitar tu estudio en PDF.")); return; }
     gateOpener = document.activeElement;
+    showGateForm();
     var prepared = el.client ? el.client.value.trim() : "";
     if (prepared && !gateName.value.trim()) gateName.value = prepared;
     setErr(gateName, "af-gate-name-err", ""); setErr(gateWa, "af-gate-wa-err", "");
     gateStatus.textContent = "";
-    gateSubmit.disabled = false; gateSubmit.textContent = L("Download PDF", "Descargar PDF");
+    gateSubmit.disabled = false; gateSubmit.textContent = L("Send request on WhatsApp", "Enviar solicitud por WhatsApp");
     gate.showModal();
     setTimeout(function () { (gateName.value.trim() ? gateWa : gateName).focus(); }, 30);
   }
   function closeGate() { if (gate && gate.open) gate.close(); }
-  function finishDownload(saved) {
-    return Promise.resolve(downloadReport()).then(function () {
-      status(saved === false ? L("PDF report downloaded", "Informe PDF descargado") : L("Thank you! Your PDF study is downloading.", "\u00a1Gracias! Tu estudio en PDF se est\u00e1 descargando."));
-    });
-  }
   function requestPdf() {
     if (neutral || !last) { status(L("Enter a salary first", "Introduce primero un salario")); return; }
-    var prev = savedLead();
-    if (prev) {
-      personalize(prev.name);
-      sendLead(prev, "");
-      finishDownload(true);
-      return;
-    }
     openGate();
   }
   if (gate && gateForm) {
@@ -812,23 +1000,18 @@
       ev.preventDefault();
       if (gateBusy) return;
       if (!validateGate()) return;
-      var lead = { name: gateName.value.trim().slice(0, 120), whatsapp: waValue().slice(0, 30) };
+      var lead = { name: gateName.value.trim().slice(0, 120), whatsapp: checkWhatsApp().e164.slice(0, 30) };
       var hp = gateHp ? gateHp.value : "";
-      gateBusy = true;
-      gateSubmit.disabled = true;
-      gateSubmit.textContent = L("Preparing your PDF\u2026", "Preparando tu PDF\u2026");
-      gateStatus.textContent = L("Preparing your PDF\u2026", "Preparando tu PDF\u2026");
       personalize(lead.name);
       if (!hp) saveLead(lead);
-      sendLead(lead, hp).then(function (saved) {
-        closeGate();
-        gateBusy = false;
-        gateSubmit.disabled = false;
-        gateSubmit.textContent = L("Download PDF", "Descargar PDF");
-        gateStatus.textContent = "";
-        return finishDownload(saved);
-      });
+      sendLead(lead, hp); // background, 5 s timeout, never blocks the WhatsApp request
+      var url = waRequestUrl(lead);
+      window.jmAffordabilityCalc.lastRequestUrl = url;
+      openWhatsApp(url);
+      showGateDone(url);
+      status(L("Your PDF study request is ready to send on WhatsApp.", "Tu solicitud del estudio en PDF está lista para enviar por WhatsApp."));
     });
+    if ($("af-gate-done-close")) $("af-gate-done-close").addEventListener("click", closeGate);
     $("af-gate-close").addEventListener("click", closeGate);
     gate.addEventListener("click", function (ev) {
       if (ev.target !== gate) return;
@@ -840,10 +1023,102 @@
       inp.addEventListener("input", function () { if (inp.getAttribute("aria-invalid") === "true") validateGateSoft(inp); });
     });
   }
+  function refreshWaError() {
+    var res = checkWhatsApp();
+    if (res.ok) setErr(gateWa, "af-gate-wa-err", "");
+    else if (gateWa.value.trim()) setErr(gateWa, "af-gate-wa-err", waErrorMessage(res));
+    else setErr(gateWa, "af-gate-wa-err", "");
+  }
   function validateGateSoft(inp) {
     if (inp === gateName && gateName.value.trim()) setErr(gateName, "af-gate-name-err", "");
-    if (inp === gateWa && digits(waValue()) >= 7) setErr(gateWa, "af-gate-wa-err", "");
+    if (inp === gateWa && checkWhatsApp().ok) setErr(gateWa, "af-gate-wa-err", "");
   }
+
+  if (gate && gateWa) {
+    updateWaPlaceholder();
+    var waWrap = gateWa.closest && gateWa.closest(".phone-prefix");
+    if (waWrap) {
+      new MutationObserver(function () {
+        updateWaPlaceholder();
+        if (gateWa.getAttribute("aria-invalid") === "true") refreshWaError();
+      }).observe(waWrap, { attributes: true, attributeFilter: ["data-iso"] });
+    }
+    // site.js restores the original placeholder when the language changes: re-apply the country example afterwards
+    new MutationObserver(function () {
+      setTimeout(function () {
+        updateWaPlaceholder();
+        if (gateWa.getAttribute("aria-invalid") === "true") refreshWaError();
+      }, 0);
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  }
+
+  /* ---------- Jesús's 1-click PDF review mode: tools.html?aff_pdf=<base64url JSON>#affordability ---------- */
+  function reviewParam() {
+    try { return new URLSearchParams(location.search).get("aff_pdf"); } catch (e) { return null; }
+  }
+  function setOption(sel, v) {
+    if (v == null || !isFinite(+v)) return;
+    var want = String(+v), found = false;
+    for (var i = 0; i < sel.options.length; i++) if (+sel.options[i].value === +v) { want = sel.options[i].value; found = true; break; }
+    if (found) sel.value = want;
+  }
+  function reviewTitle(name) {
+    return name ? L("PDF Study Ready for Jes\u00fas \u2014 ", "Estudio PDF listo para Jes\u00fas \u2014 ") + name : L("PDF Study Ready for Jes\u00fas", "Estudio PDF listo para Jes\u00fas");
+  }
+  function applyReview() {
+    var raw = reviewParam();
+    if (!raw) return;
+    var d;
+    try { d = b64urlDecode(raw); } catch (e) { return; }
+    if (!d || typeof d !== "object") return;
+    var numOk = function (x) { return typeof x === "number" && isFinite(x); };
+    S.status = d.st === "ready" ? "ready" : "offplan";
+    S.fin = d.fi === "post" ? "post" : "bank";
+    if (numOk(d.s)) S.salaryAed = Math.max(0, d.s);
+    if (numOk(d.re)) S.rentAed = Math.max(0, d.re);
+    if (numOk(d.sh)) el.share.value = String(d.sh);
+    if (numOk(d.m)) el.mult.value = String(d.m);
+    if (numOk(d.d)) el.down.value = String(d.d);
+    setOption(el.fee, d.f); setOption(el.plan, d.pl); setOption(el.constr, d.co); setOption(el.post, d.po);
+    if (numOk(d.r)) el.rate.value = String(d.r);
+    if (numOk(d.t)) el.term.value = String(d.t);
+    el.project.value = typeof d.p === "string" ? d.p.slice(0, 80) : "";
+    var clientName = (typeof d.c === "string" && d.c.trim()) || (typeof d.n === "string" && d.n.trim()) || "";
+    el.client.value = clientName.slice(0, 80);
+    setSeg("status", S.status); setSeg("fin", S.fin);
+    showMoney(el.salary, S.salaryAed); showMoney(el.rent, S.rentAed);
+    render();
+    // currency + language switches are wired by site.js, which loads after this script: apply them once the page has finished loading
+    var applyUi = function () {
+      if (d.cur && fx && fx.CURRENCIES && fx.CURRENCIES.indexOf(d.cur) >= 0 && d.cur !== cur()) {
+        var cb = document.querySelector('[data-set-currency="' + d.cur + '"]');
+        if (cb) cb.click();
+      }
+      if ((d.lg === "es" || d.lg === "en") && (d.lg === "es") !== es()) {
+        var lb = document.querySelector('button[data-set-lang="' + d.lg + '"]');
+        if (lb) lb.click();
+      }
+      showMoney(el.salary, S.salaryAed); showMoney(el.rent, S.rentAed);
+      render();
+    };
+    if (document.readyState === "complete") setTimeout(applyUi, 0);
+    else window.addEventListener("load", function () { setTimeout(applyUi, 0); });
+    reviewMode = true;
+    var banner = $("af-review"), title = $("af-review-title");
+    if (banner) {
+      banner.hidden = false;
+      var refresh = function () { if (title) title.textContent = reviewTitle(clientName); };
+      refresh();
+      new MutationObserver(function () { setTimeout(refresh, 0); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+      $("af-review-dl").addEventListener("click", function () {
+        var st = $("af-review-status");
+        Promise.resolve(downloadReport()).then(function () { if (st) st.textContent = L("PDF downloaded", "PDF descargado"); });
+      });
+      if (location.hash !== "#affordability") { try { location.hash = "#affordability"; } catch (e) {} }
+      setTimeout(function () { try { banner.scrollIntoView({ block: "start" }); } catch (e) {} }, 400);
+    }
+  }
+  applyReview();
 
   var lastCur = cur();
   new MutationObserver(function (m) {

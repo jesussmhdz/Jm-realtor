@@ -35,7 +35,7 @@
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
 <link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
-<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff2">
+<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff3">
 <link rel="stylesheet" href="/css/tools-cards.css?v=20261215-cards1">
 <script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
@@ -221,6 +221,12 @@
   <p class="source-note">An estimate to plan with, not a quote. The government fee (Abu Dhabi 2% ADREC, Dubai 4% DLD, Ras Al Khaimah 2% buyer share) and the admin and NOC fees depend on the emirate, the developer and the unit, so every default can be changed. The resale policy threshold is set by each developer. Confirm the figures with the developer and Jesús before you sign anything. This calculator does not promise any return.</p>
 </section>
 <section class="wrap tool" id="affordability">
+  <div class="af-review" id="af-review" hidden role="region" aria-live="polite">
+    <p class="af-review-title" id="af-review-title">PDF Study Ready for Jes&uacute;s</p>
+    <p class="af-review-sub" id="af-review-sub">The calculator below shows exactly what the client entered. Tap the button to download the one-page A4 PDF.</p>
+    <button type="button" class="btn btn-gold af-review-btn" id="af-review-dl">Download A4 PDF now</button>
+    <span class="form-status" id="af-review-status" role="status"></span>
+  </div>
   <div class="af-head">
     <img class="af-photo" src="/img/jesus.webp" alt="Jesús M, JM Realtor" width="64" height="64" loading="lazy">
     <div>
@@ -259,7 +265,7 @@
   <div class="af-share">
     <h3 class="af-h">Summary</h3>
     <textarea id="af-summary" readonly rows="16" aria-label="Affordability summary"></textarea>
-    <div class="af-actions"><a class="btn btn-wa" id="af-wa" href="https://wa.me/971526259218" target="_blank" rel="noopener">Share on WhatsApp</a><button type="button" class="btn btn-ghost" id="af-copy">Copy summary</button><button type="button" class="btn btn-gold" id="af-pdf">Download PDF report</button><span class="form-status" id="af-status" role="status"></span></div>
+    <div class="af-actions"><a class="btn btn-wa" id="af-wa" href="https://wa.me/971526259218" target="_blank" rel="noopener">Share on WhatsApp</a><button type="button" class="btn btn-ghost" id="af-copy">Copy summary</button><button type="button" class="btn btn-gold" id="af-pdf">Request PDF study</button><span class="form-status" id="af-status" role="status"></span></div>
   </div>
   <p class="source-note">An estimate to plan with, not a quote. Construction instalments are spread evenly over the construction period; the mortgage uses the annuity formula with your rate and term. UAE banks cap total debt payments at 50% of income. Rent is an illustrative estimate. This calculator does not promise any return.</p>
 </section>
@@ -512,7 +518,7 @@
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
 <script src="/js/resale-calc.js?v=20261216-sep1" defer></script>
-<script src="/js/affordability-calc.js?v=20261220-aff2" defer></script>
+<script src="/js/affordability-calc.js?v=20261220-aff3" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>
@@ -520,15 +526,22 @@
   <form class="af-gate-form" id="af-gate-form" novalidate>
     <button type="button" class="af-gate-close" id="af-gate-close" aria-label="Close">&times;</button>
     <p class="af-gate-kicker">PDF study</p>
-    <h2 id="af-gate-title">Download your PDF study</h2>
-    <p class="af-gate-sub" id="af-gate-sub">Enter your name and WhatsApp to unlock and download the one-page A4 report.</p>
+    <h2 id="af-gate-title">Request your PDF study</h2>
+    <p class="af-gate-sub" id="af-gate-sub">Enter your name and WhatsApp. Your request will open in WhatsApp to Jes&uacute;s M., who will review and send you the one-page A4 report.</p>
     <div class="af-gate-field"><label for="af-gate-name">Full name</label><input id="af-gate-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="af-gate-name-err"><p class="af-gate-err" id="af-gate-name-err" role="alert" hidden></p></div>
-    <div class="af-gate-field"><label for="af-gate-wa">WhatsApp number</label><input id="af-gate-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="+971 50 123 4567" required aria-describedby="af-gate-wa-err"><p class="af-gate-err" id="af-gate-wa-err" role="alert" hidden></p></div>
+    <div class="af-gate-field"><label for="af-gate-wa">WhatsApp number</label><input id="af-gate-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="50 123 4567" required aria-describedby="af-gate-wa-err"><p class="af-gate-err" id="af-gate-wa-err" role="alert" hidden></p></div>
     <div class="af-gate-hp" aria-hidden="true"><label for="af-gate-hp">Company</label><input id="af-gate-hp" name="_hp" type="text" tabindex="-1" autocomplete="off"></div>
-    <p class="af-gate-consent">By downloading, you agree that Jes&uacute;s M. may contact you on WhatsApp regarding this study.</p>
-    <button type="submit" class="btn btn-gold af-gate-submit" id="af-gate-submit">Download PDF</button>
+    <p class="af-gate-consent">By continuing, you agree that Jes&uacute;s M. may contact you on WhatsApp regarding this study.</p>
+    <button type="submit" class="btn btn-gold af-gate-submit" id="af-gate-submit">Send request on WhatsApp</button>
     <p class="af-gate-status" id="af-gate-status" role="status"></p>
   </form>
+  <div class="af-gate-form af-gate-done" id="af-gate-done" hidden>
+    <button type="button" class="af-gate-close" id="af-gate-done-close" aria-label="Close">&times;</button>
+    <p class="af-gate-kicker">PDF study</p>
+    <h2 id="af-gate-done-title">Your request is ready</h2>
+    <p class="af-gate-sub" id="af-gate-done-sub">WhatsApp should open with your request to Jes&uacute;s M. If it did not open, tap the button below. Jes&uacute;s will review your study and send you the one-page A4 report on WhatsApp.</p>
+    <a class="btn btn-wa af-gate-submit" id="af-gate-openwa" href="https://wa.me/971526259218" target="_blank" rel="noopener">Open WhatsApp</a>
+  </div>
 </dialog>
 </body>
 </html>
