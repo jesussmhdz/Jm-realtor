@@ -2133,5 +2133,11 @@
   "Open WhatsApp": "Abrir WhatsApp",
   "PDF Study Ready": "Estudio PDF listo",
   "The calculator below shows exactly what the client entered. Tap the button to download the one-page A4 PDF.": "La calculadora de abajo muestra exactamente lo que introdujo el cliente. Pulsa el botón para descargar el PDF A4 de una página.",
-  "Download A4 PDF now": "Descargar PDF A4 ahora"
+  "Download A4 PDF now": "Descargar PDF A4 ahora",
+  "Client age (years)": "Edad del cliente (años)",
+  "Client age slider": "Barra de edad del cliente",
+  "Client age": "Edad del cliente",
+  "UAE bank mortgages must be repaid by age 65.": "Las hipotecas bancarias en EAU deben estar pagadas antes de los 65 años.",
+  "Mortgage term (years)": "Plazo de la hipoteca (años)",
+  "Mortgage term slider": "Barra del plazo de la hipoteca"
 }

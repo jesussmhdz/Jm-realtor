@@ -170,3 +170,14 @@ html[data-theme="light"] .af-gate .af-gate-err { color: #a8261f; }
   #affordability .af-review-title { font-size: 1.25rem; }
   #affordability .af-review-btn { width: 100%; justify-content: center; }
 }
+
+/* Client age + mortgage term: range slider ("barra") beside a typed number ("a dedo"), with the age-65 cap note */
+#affordability .af-slider-num { display: grid; grid-template-columns: minmax(0, 1fr) 92px; gap: 14px; align-items: center; }
+#affordability .af-slider-num input[type="number"] { width: 100%; min-width: 0; text-align: center; font-weight: 700; }
+#affordability .af-agecap .af-ends { padding-right: 106px; }
+#affordability .af-capnote { border-left: 3px solid var(--gold); padding: 4px 0 4px 10px; }
+#affordability .af-capnote--active { border-left-color: var(--af-bad); color: var(--text); }
+@media (max-width: 480px) {
+  #affordability .af-slider-num { grid-template-columns: minmax(0, 1fr) 78px; gap: 10px; }
+  #affordability .af-agecap .af-ends { padding-right: 88px; }
+}
