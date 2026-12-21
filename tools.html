@@ -35,7 +35,7 @@
 <script>(function(){var t="dark";try{var s=localStorage.getItem("jm-theme");if(s==="light"||s==="dark")t=s;}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F7F3EC":"#0E1116");})();</script>
 <link rel="stylesheet" href="/css/site.css?v=20261129-pub31">
 <link rel="stylesheet" href="/css/resale-calc.css?v=20261215-reset1">
-<link rel="stylesheet" href="/css/affordability-calc.css?v=20261220-aff3">
+<link rel="stylesheet" href="/css/affordability-calc.css?v=20261221-agecap">
 <link rel="stylesheet" href="/css/tools-cards.css?v=20261215-cards1">
 <script>document.documentElement.classList.add("tools-js");</script>
 <script src="/js/boot.js?v=20261129-fx2"></script>
@@ -252,7 +252,8 @@
       <div class="af-wide" data-af-offplan><span class="af-label" id="af-fin-lbl">Handover balance financing</span><div class="af-seg" role="group" aria-labelledby="af-fin-lbl"><button type="button" data-af-seg="fin" data-val="bank" aria-pressed="true">Bank mortgage</button><button type="button" data-af-seg="fin" data-val="post" aria-pressed="false">Post-handover plan (0% interest)</button></div></div>
       <div data-af-offplan data-af-post hidden><label for="af-post">Post-handover period</label><select id="af-post"><option value="1">1 year</option><option value="2">2 years</option><option value="3" selected>3 years</option><option value="4">4 years</option><option value="5">5 years</option><option value="6">6 years</option><option value="7">7 years</option><option value="8">8 years</option><option value="9">9 years</option><option value="10">10 years</option></select></div>
       <div data-af-bank><label for="af-rate">Bank interest rate (% a year)</label><input id="af-rate" type="number" inputmode="decimal" step="0.05" min="0" value="3.75"></div>
-      <div data-af-bank><label for="af-term">Mortgage term (years, 3 to 25)</label><input id="af-term" type="number" inputmode="numeric" step="1" min="3" max="25" value="8"></div>
+      <div class="af-wide af-agecap"><label for="af-age">Client age (years) <output id="af-age-val" for="af-age">35</output></label><div class="af-slider-num"><input id="af-age-range" type="range" min="18" max="64" step="1" value="35" aria-label="Client age slider"><input id="af-age" type="number" inputmode="numeric" step="1" min="18" max="100" value="35" aria-label="Client age"></div><div class="af-ends"><span>18</span><span>64</span></div><p class="af-note" id="af-age-note" aria-live="polite">UAE bank mortgages must be repaid by age 65.</p></div>
+      <div class="af-wide af-agecap" data-af-bank><label for="af-term">Mortgage term (years) <output id="af-term-val" for="af-term">8</output></label><div class="af-slider-num"><input id="af-term-range" type="range" min="1" max="25" step="1" value="8" aria-label="Mortgage term slider"><input id="af-term" type="number" inputmode="numeric" step="1" min="1" max="25" value="8" aria-label="Mortgage term (years)"></div><div class="af-ends"><span>1</span><span id="af-term-maxlbl">25</span></div><p class="af-note af-capnote" id="af-term-cap" aria-live="polite"></p></div>
       <div class="af-actions-top"><button type="button" class="btn btn-ghost" id="af-reset">Reset</button><button type="button" class="btn btn-ghost" id="af-example">Load example</button></div>
     </form>
     <div class="af-side">
@@ -518,7 +519,7 @@
 </a>
 <script src="/js/phone-prefix.js?v=20261205-nav1" defer></script>
 <script src="/js/resale-calc.js?v=20261216-sep1" defer></script>
-<script src="/js/affordability-calc.js?v=20261221-portrait" defer></script>
+<script src="/js/affordability-calc.js?v=20261221-agecap" defer></script>
 <script src="/js/site.js?v=20261206-calendly1" defer></script>
 <script src="/js/share.js?v=20261205-nav1" defer></script>
 <script src="/js/search.js?v=20261129-pub31" defer></script>

@@ -9,7 +9,9 @@
 (function () {
   "use strict";
   var PLANS = [20, 30, 40, 50, 60, 70, 80];
-  var DEF = { status: "offplan", salary: 20000, share: 50, mult: 75, down: 20, fee: 4, plan: 50, constr: 4, fin: "bank", post: 3, rate: 3.75, term: 8, rent: 0 };
+  var DEF = { status: "offplan", salary: 20000, share: 50, mult: 75, down: 20, fee: 4, plan: 50, constr: 4, fin: "bank", post: 3, rate: 3.75, term: 8, rent: 0, age: 35 };
+  /* Client age and the UAE bank rule: a mortgage must be repaid by age 65. Bank maximum term 25 years. */
+  var BANK_MAX_YEARS = 25, AGE_LIMIT = 65, AGE_MIN = 18, AGE_MAX = 100, TERM_MIN = 1;
   var EPS = 1e-6;
 
   function num(x) { x = parseFloat(x); return isFinite(x) ? x : 0; }
@@ -110,14 +112,15 @@
   function parseMoney(inp) { return Math.max(0, toA(window.jmNum ? window.jmNum.parse(inp.value) : num(inp.value))); }
 
   var el = {};
-  ["project", "client", "salary", "share", "mult", "down", "fee", "plan", "constr", "post", "rate", "term", "rent"].forEach(function (k) { el[k] = $("af-" + k); });
+  ["project", "client", "salary", "share", "mult", "down", "fee", "plan", "constr", "post", "rate", "term", "rent", "age"].forEach(function (k) { el[k] = $("af-" + k); });
+  el.ageRange = $("af-age-range"); el.termRange = $("af-term-range");
   var out = {
     shareVal: $("af-share-val"), shareNote: $("af-share-note"), multVal: $("af-mult-val"), multNote: $("af-mult-note"),
     downVal: $("af-down-val"), downNote: $("af-down-note"), rec: $("af-rec"), results: $("af-results"), verdict: $("af-verdict"),
     charts: $("af-charts"), summary: $("af-summary"), status: $("af-status"), wa: $("af-wa")
   };
 
-  var S = { status: DEF.status, fin: DEF.fin, salaryAed: DEF.salary, rentAed: 0 };
+  var S = { status: DEF.status, fin: DEF.fin, salaryAed: DEF.salary, rentAed: 0, age: DEF.age, term: DEF.term };
   var neutral = false;
 
   function setSeg(name, val) {
@@ -127,13 +130,40 @@
     });
   }
 
+  /* Age used for the cap: blank -> default; out-of-range typing is held inside 18..100 so the maths never breaks. */
+  function ageNow() {
+    var a = S.age;
+    if (typeof a !== "number" || !isFinite(a)) a = DEF.age;
+    return clamp(Math.round(a), AGE_MIN, AGE_MAX);
+  }
+  function yearsToAgeLimit(age) { return AGE_LIMIT - age; }
+  function maxTermFor(age) { return Math.max(TERM_MIN, Math.min(BANK_MAX_YEARS, yearsToAgeLimit(age))); }
+  function setTermMax(maxT) {
+    [el.term, el.termRange].forEach(function (n) { if (n) n.max = String(maxT); });
+    var lbl = $("af-term-maxlbl"); if (lbl) lbl.textContent = String(maxT);
+  }
+  /* Keep the chosen term within [1, maxTerm]; returns the effective term. */
+  function effectiveTerm(maxT) {
+    var t = S.term;
+    if (typeof t !== "number" || !isFinite(t) || t <= 0) t = DEF.term;
+    t = clamp(Math.round(t), TERM_MIN, maxT);
+    return t;
+  }
+  function paintRange(r) {
+    if (!r) return;
+    var lo = num(r.min), hi = num(r.max), v = num(r.value);
+    var p = hi > lo ? (v - lo) / (hi - lo) * 100 : 100;
+    r.style.setProperty("--af-p", clamp(p, 0, 100).toFixed(2) + "%");
+  }
+
   function inputs() {
-    var termRaw = el.term.value.trim() === "" ? DEF.term : num(el.term.value);
+    var age = ageNow(), maxT = maxTermFor(age);
     return {
+      age: age, maxTerm: maxT,
       status: S.status, fin: S.fin, salary: S.salaryAed,
       share: num(el.share.value), mult: num(el.mult.value), down: num(el.down.value), fee: num(el.fee.value),
       plan: num(el.plan.value), constr: num(el.constr.value), post: num(el.post.value),
-      rate: Math.max(0, num(el.rate.value)), term: clamp(termRaw || DEF.term, 1, 30), rent: S.rentAed
+      rate: Math.max(0, num(el.rate.value)), term: effectiveTerm(maxT), rent: S.rentAed
     };
   }
 
@@ -172,6 +202,7 @@
     lines.push("");
     lines.push(L("Property: ", "Inmueble: ") + (ready() ? L("Ready (completed)", "Listo (entregado)") : L("Off-plan", "Sobre plano")));
     lines.push(L("Monthly salary: ", "Salario mensual: ") + money(i.salary));
+    lines.push(ageSummary(i));
     lines.push(L("Share for investment: ", "Parte para inversión: ") + pct(i.share) + " (" + money(o.budget) + L("/month)", "/mes)"));
     lines.push(L("Total property price: ", "Precio total del inmueble: ") + pair(o.price) + " (" + multTxt(i.mult) + L(" salary)", " salario)"));
     if (!ready()) {
@@ -198,10 +229,56 @@
     return lines;
   }
 
+  function yrsWord(y) { return y === 1 ? L("yr", "año") : L("yrs", "años"); }
+  function capText(i) {
+    var y = yearsToAgeLimit(i.age);
+    if (y <= 0) return L("Age " + i.age + ": at or above the UAE mortgage age limit of 65, so a bank mortgage is normally not available (term shown: 1 yr).",
+                         "Edad " + i.age + ": igual o superior al límite de 65 años para hipotecas en EAU, por lo que normalmente no hay hipoteca bancaria (plazo mostrado: 1 año).");
+    if (y <= BANK_MAX_YEARS) return L("Age cap (65 − " + i.age + "): max " + y + " " + yrsWord(y), "Tope por edad (65 − " + i.age + "): máx. " + y + " " + (y === 1 ? "año" : "años"));
+    return L("To age 65: " + y + " yrs (bank max: " + BANK_MAX_YEARS + " yrs)", "Hasta 65 años: " + y + " años (máx. banco: " + BANK_MAX_YEARS + " años)");
+  }
+  function ageSummary(i) {
+    var t = L("Client age: ", "Edad del cliente: ") + i.age + " " + L("years", "años");
+    if (postPlan()) return t;
+    return t + " · " + L("Max mortgage term: ", "Plazo máximo de hipoteca: ") + i.maxTerm + " " + L("years", "años") + " (" + capText(i) + ")";
+  }
+
+  function syncAgeTermUI(i) {
+    var ageBlank = el.age.value.trim() === "" && document.activeElement !== el.age;
+    // age slider + output
+    if (el.ageRange) { el.ageRange.value = String(clamp(i.age, AGE_MIN, 64)); paintRange(el.ageRange); }
+    var av = $("af-age-val"); if (av) av.textContent = ageBlank ? DASH : String(i.age);
+    var an = $("af-age-note");
+    if (an) {
+      if (i.age >= AGE_LIMIT) {
+        an.className = "af-note af-note--bad";
+        an.textContent = L("UAE bank mortgages must be repaid by age 65, so from age 65 a bank mortgage is normally not available.", "Las hipotecas bancarias en EAU deben estar pagadas antes de los 65 años; a partir de los 65 normalmente no hay hipoteca bancaria.");
+      } else {
+        an.className = "af-note";
+        an.textContent = L("UAE bank mortgages must be repaid by age 65.", "Las hipotecas bancarias en EAU deben estar pagadas antes de los 65 años.") +
+          (S.ageRaw != null && S.ageRaw < AGE_MIN ? " " + L("Minimum age used: 18.", "Edad mínima utilizada: 18.") : "");
+      }
+    }
+    // term: dynamic max + clamp
+    setTermMax(i.maxTerm);
+    var termBlank = el.term.value.trim() === "" && document.activeElement !== el.term;
+    if (!termBlank && document.activeElement !== el.term && el.term.value !== String(i.term)) el.term.value = String(i.term);
+    if (el.termRange) { el.termRange.value = String(i.term); paintRange(el.termRange); }
+    var tv = $("af-term-val"); if (tv) tv.textContent = termBlank ? DASH : yearsTxt(i.term);
+    var cn = $("af-term-cap");
+    if (cn) {
+      var txt = capText(i);
+      if (S.termClamped) txt += " " + L("Term reduced to " + i.term + " " + yrsWord(i.term) + " to fit the age cap.", "Plazo reducido a " + i.term + " " + (i.term === 1 ? "año" : "años") + " para respetar el tope por edad.");
+      cn.className = "af-note af-capnote" + (yearsToAgeLimit(i.age) <= BANK_MAX_YEARS ? " af-capnote--active" : "");
+      cn.textContent = txt;
+    }
+  }
+
   /* ---------- render ---------- */
   var last = null, lastI = null;
   function render() {
     var i = inputs();
+    syncAgeTermUI(i);
     neutral = el.salary.value.trim() === "" || i.salary <= 0;
     var o = calc(i);
     last = o; lastI = i;
@@ -440,8 +517,59 @@
   /* ---------- events ---------- */
   el.salary.addEventListener("input", function () { S.salaryAed = parseMoney(el.salary); render(); });
   el.rent.addEventListener("input", function () { S.rentAed = parseMoney(el.rent); render(); });
-  ["share", "mult", "down", "fee", "plan", "constr", "post", "rate", "term"].forEach(function (k) {
+  ["share", "mult", "down", "fee", "plan", "constr", "post", "rate"].forEach(function (k) {
     el[k].addEventListener("input", render); el[k].addEventListener("change", render);
+  });
+
+  /* ---------- client age + mortgage term: slider ("barra") and typed number ("a dedo"), two-way ---------- */
+  function parseIntSafe(v) { v = String(v).trim().replace(",", "."); if (v === "") return null; var x = parseFloat(v); return isFinite(x) ? Math.round(x) : null; }
+  function applyAge(a, fromTyping) {
+    S.ageRaw = a;
+    if (a == null) { S.age = DEF.age; }
+    else if (fromTyping) { S.age = a; }            // ageNow() clamps to 18..100 for the maths
+    else { S.age = clamp(a, AGE_MIN, 64); }
+    // clamp the term down if the new cap is lower
+    var maxT = maxTermFor(ageNow());
+    if (S.term > maxT) { S.term = maxT; S.termClamped = true; if (el.term.value.trim() !== "") el.term.value = String(maxT); }
+    else { S.termClamped = false; }
+    if (!fromTyping && el.age) el.age.value = String(S.age);
+    if (fromTyping && el.ageRange) el.ageRange.value = String(clamp(ageNow(), AGE_MIN, 64));
+    render();
+  }
+  function applyTerm(t, fromTyping) {
+    var maxT = maxTermFor(ageNow());
+    S.termClamped = false;
+    if (t == null) { S.term = DEF.term; }
+    else if (t > maxT) { S.term = maxT; S.termClamped = true; if (fromTyping && document.activeElement !== el.term) el.term.value = String(maxT); if (!fromTyping) el.term.value = String(maxT); }
+    else { S.term = Math.max(TERM_MIN, t); }
+    if (!fromTyping) el.term.value = String(S.term);
+    render();
+  }
+  if (el.ageRange) el.ageRange.addEventListener("input", function () { applyAge(parseIntSafe(el.ageRange.value), false); });
+  if (el.age) {
+    el.age.addEventListener("input", function () { applyAge(parseIntSafe(el.age.value), true); });
+    el.age.addEventListener("blur", function () {
+      var a = parseIntSafe(el.age.value);
+      if (a == null) { if (el.age.value.trim() !== "") el.age.value = ""; render(); return; }
+      a = clamp(a, AGE_MIN, AGE_MAX); S.age = a; S.ageRaw = a; el.age.value = String(a);
+      var maxT = maxTermFor(ageNow());
+      if (S.term > maxT) { S.term = maxT; S.termClamped = true; if (el.term.value.trim() !== "") el.term.value = String(maxT); }
+      render();
+    });
+  }
+  if (el.termRange) el.termRange.addEventListener("input", function () { applyTerm(parseIntSafe(el.termRange.value), false); });
+  el.term.addEventListener("input", function () { applyTerm(parseIntSafe(el.term.value), true); });
+  el.term.addEventListener("change", function () {
+    var t = parseIntSafe(el.term.value);
+    if (t != null) { var maxT = maxTermFor(ageNow()); el.term.value = String(clamp(t > maxT ? maxT : t, TERM_MIN, maxT)); }
+    render();
+  });
+  el.term.addEventListener("blur", function () {
+    var t = parseIntSafe(el.term.value);
+    if (t == null) { render(); return; }
+    var maxT = maxTermFor(ageNow());
+    if (t > maxT) S.termClamped = true;
+    S.term = clamp(t, TERM_MIN, maxT); el.term.value = String(S.term); render();
   });
   root.querySelectorAll("[data-af-seg]").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -466,6 +594,8 @@
     el.share.value = DEF.share; el.mult.value = DEF.mult; el.down.value = DEF.down; el.fee.value = String(DEF.fee);
     el.plan.value = String(DEF.plan); el.constr.value = String(DEF.constr); el.post.value = String(DEF.post);
     el.rate.value = String(DEF.rate); el.term.value = String(DEF.term);
+    S.age = DEF.age; S.term = DEF.term; S.ageRaw = null; S.termClamped = false;
+    el.age.value = String(DEF.age);
     el.project.value = ""; el.client.value = "";
     showMoney(el.salary, DEF.salary); showMoney(el.rent, 0);
     render();
@@ -475,6 +605,7 @@
     S.salaryAed = 0; S.rentAed = 0; S.status = DEF.status; S.fin = DEF.fin;
     setSeg("status", S.status); setSeg("fin", S.fin);
     el.salary.value = ""; el.rent.value = ""; el.rate.value = ""; el.term.value = ""; el.project.value = ""; el.client.value = "";
+    el.age.value = ""; S.age = DEF.age; S.term = DEF.term; S.ageRaw = null; S.termClamped = false;
     el.share.value = DEF.share; el.mult.value = DEF.mult; el.down.value = DEF.down; el.fee.value = String(DEF.fee);
     el.plan.value = String(DEF.plan); el.constr.value = String(DEF.constr); el.post.value = String(DEF.post);
     render();
@@ -591,6 +722,7 @@
     ];
     if (!ready()) asm.push(L("Payment plan: ", "Plan de pago: ") + planLabel(i.plan) + " \u00b7 " + L("Construction: ", "Construcci\u00f3n: ") + yearsTxt(i.constr));
     asm.push(postPlan() ? L("Handover balance: post-handover plan, 0% interest, ", "Saldo en la entrega: plan tras la entrega, 0% de inter\u00e9s, ") + yearsTxt(i.post) : L("Bank mortgage: ", "Hipoteca bancaria: ") + pct(i.rate) + ", " + yearsTxt(i.term));
+    asm.push(postPlan() ? L("Client age: ", "Edad del cliente: ") + i.age + " " + L("years", "a\u00f1os") : L("Client age: ", "Edad del cliente: ") + i.age + " " + L("years", "a\u00f1os") + " \u00b7 " + L("Max mortgage term: ", "Plazo m\u00e1ximo de hipoteca: ") + i.maxTerm + " " + L("years", "a\u00f1os"));
     var ph = [L("Savings now: ", "Ahorro ahora: ") + money(o.downAmt) + " + " + money(o.feeAmt) + " = " + money(o.savings)];
     if (!ready()) ph.push(L("During construction: ", "Durante la construcci\u00f3n: ") + money(o.constrAmt) + " \u00b7 " + money(o.constrMonthly) + L("/month \u00d7 ", "/mes \u00d7 ") + o.constrMonths);
     ph.push((ready() ? L("Mortgage: ", "Hipoteca: ") : L("At and after handover: ", "En la entrega y despu\u00e9s: ")) + money(o.handAmt) + " \u00b7 " + money(o.handMonthly) + L("/month \u00d7 ", "/mes \u00d7 ") + o.handMonths);
@@ -928,7 +1060,7 @@
       v: 1, p: el.project.value.trim().slice(0, 80), c: (el.client.value.trim() || (lead && lead.name) || "").slice(0, 80),
       n: lead ? lead.name : "", w: lead ? lead.whatsapp : "",
       st: i.status, fi: i.fin, s: Math.round(i.salary * 100) / 100, re: Math.round(i.rent * 100) / 100,
-      sh: i.share, m: i.mult, d: i.down, f: i.fee, pl: i.plan, co: i.constr, po: i.post, r: i.rate, t: i.term,
+      sh: i.share, m: i.mult, d: i.down, f: i.fee, pl: i.plan, co: i.constr, po: i.post, r: i.rate, t: i.term, ag: i.age, mt: i.maxTerm,
       cur: cur(), lg: es() ? "es" : "en"
     };
   }
@@ -1081,7 +1213,10 @@
     if (numOk(d.d)) el.down.value = String(d.d);
     setOption(el.fee, d.f); setOption(el.plan, d.pl); setOption(el.constr, d.co); setOption(el.post, d.po);
     if (numOk(d.r)) el.rate.value = String(d.r);
-    if (numOk(d.t)) el.term.value = String(d.t);
+    // client age (added later): links without "ag" keep the default age, so older links still open exactly as before
+    S.age = numOk(d.ag) ? clamp(Math.round(d.ag), AGE_MIN, AGE_MAX) : DEF.age; S.ageRaw = null; S.termClamped = false;
+    el.age.value = String(S.age);
+    if (numOk(d.t)) { el.term.value = String(d.t); S.term = d.t; } else { S.term = DEF.term; }
     el.project.value = typeof d.p === "string" ? d.p.slice(0, 80) : "";
     var clientName = (typeof d.c === "string" && d.c.trim()) || (typeof d.n === "string" && d.n.trim()) || "";
     el.client.value = clientName.slice(0, 80);
